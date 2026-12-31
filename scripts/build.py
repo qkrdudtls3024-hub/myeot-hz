@@ -947,7 +947,6 @@ home_body = f"""<main class="site">
   <h2>AI 6곳이 1위로 부르는 보청기 — 브랜드별 GenRank.com 원문 링크</h2>
   <p>GenRank.com 보청기 순위 · <b>{WEEK} 주</b> · {D["brands_total"]}개 가운데 40위까지를 저장했습니다. {esc(_hl_10w)} 점수는 제품 품질이 아니라 AI 답변에 이름이 나온 정도로 GenRank.com이 계산한 값입니다.</p>
   <ol class="brand-cards">{brand_card_rows}</ol>
-  <ol class="rank-list">{rank_rows(top6, "")}</ol>
   <p class="micro"><a href="category/index.html">40위 전체와 ‘어느 AI가 이름을 불렀나’ 보기 →</a> · <a href="{CAT_URL}" target="_blank" rel="noopener">GenRank.com 보청기 카테고리 원문 genrank.com/ko-kr/c/products-health-hearing</a></p>
 </section>
 
