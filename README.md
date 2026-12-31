@@ -104,7 +104,7 @@ Node.js 없이 **Python 3.10+** 만 씁니다. 화면에 들어 있는 데이터
 
 ```bash
 # 1) (선택) 새 측정 주 받기 — 키는 환경변수로만
-GENRANK_API_KEY=grk_... python3 scripts/fetch.py      # data/*.json 갱신 (분당 30건 한도 → 호출 사이 2.2초)
+GENRANK_API_KEY=<발급받은_키> python3 scripts/fetch.py      # data/*.json 갱신 (분당 30건 한도 → 호출 사이 2.2초)
 
 # 2) 정적 사이트 빌드 (dist/ — HTML 57쪽 + og 56장 + sitemap/robots + dist/data/advice.json)
 python3 scripts/build.py
