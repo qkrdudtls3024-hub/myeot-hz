@@ -1,7 +1,7 @@
 # 몇 헤르츠 — AI가 1위로 뽑은 보청기, 부모님은 몇 Hz부터 안 들리는가
 
 - **사이트**: https://myeot-hz.deed.page/
-- **시연 영상**: https://myeot-hz.deed.page/demo.mp4 (1280×720 · H.264 · 소리 포함, 홈에 `<video>` 내장)
+- **시연 영상**: https://myeot-hz.deed.page/demo.mp4 (91초 · 1280×720 · H.264 · 소리 포함, 홈에 `<video>` 내장)
 - **데이터 출처**: GenRank.com API v2 · **2026-12-27 측정 주** · 방법론 7.3 · 한국 지수(language=ko)
 - **GenRank.com 보청기 카테고리**: https://www.genrank.com/ko-kr/c/products-health-hearing
 - **반응형 스타일**: `static/style.css` — `@media (max-width: 768px)`(273행) · `@media (max-width: 480px)`(290행)
@@ -25,7 +25,7 @@
 |---|---|
 | 홈 첫 화면 (CTA·뉴스 발견 박스) | `docs/screens/01-home.jpg` |
 | 소리 없이 바로 보기 — 빠른 상황 버튼 + 8,000 Hz 상담 카드 | `docs/screens/02-quick-advice.jpg` |
-| 검사 중(8,000 Hz) | `docs/screens/03-test-8000hz.jpg` |
+| 검사 중(12,000 Hz) | `docs/screens/03-test-12000hz.jpg` |
 | 결과 — 고음 한계 + 맞춤 상담 카드 | `docs/screens/04-result-advice.jpg` |
 | 결과 뒤 할 일(보내기·상담 카드·.ics) | `docs/screens/05-result-actions.jpg` |
 | 발견 숫자 · 질문별 GenRank 원문 표 | `docs/screens/06-findings.jpg` |

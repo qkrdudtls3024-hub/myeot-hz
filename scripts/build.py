@@ -988,7 +988,7 @@ home_body = f"""<main class="site">
 </section>
 
 <section class="evidence" id="demo">
-  <h2>시연 영상 (88초)</h2>
+  <h2>시연 영상 (91초)</h2>
   <p class="micro">홈에서 검사를 하고, 결과·맞춤 상담 카드·부모님께 보내기·발견 숫자·순위·질문 페이지·390px 화면까지 실제 화면으로 담았습니다. 소리는 검사 장면의 4,000·8,000 Hz 두 고음뿐입니다.</p>
   <video controls preload="metadata" playsinline poster="og/home.png" width="1280" height="720" style="width:100%;height:auto;display:block;border:1px solid var(--line);background:#000">
     <source src="demo.mp4" type="video/mp4">
