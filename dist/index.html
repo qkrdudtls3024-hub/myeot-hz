@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>몇 헤르츠 — AI가 1위로 뽑은 보청기, 부모님은 몇 Hz부터 안 들리는가</title>
+<meta name="description" content="폰으로 60초 만에 고음 한계를 재고, AI 6곳이 &#x27;보청기&#x27;를 추천한 답 24편에서 찾은 사실(청력검사 14편, Hz 0편)과 GenRank.com 보청기 순위를 봅니다.">
+<link rel="canonical" href="https://myeot-hz.deed.page/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="몇 헤르츠">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="몇 헤르츠 — AI가 1위로 뽑은 보청기, 부모님은 몇 Hz부터 안 들리는가">
+<meta property="og:description" content="폰으로 60초 만에 고음 한계를 재고, AI 6곳이 &#x27;보청기&#x27;를 추천한 답 24편에서 찾은 사실(청력검사 14편, Hz 0편)과 GenRank.com 보청기 순위를 봅니다.">
+<meta property="og:url" content="https://myeot-hz.deed.page/">
+<meta property="og:image" content="https://myeot-hz.deed.page/og/home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="몇 헤르츠 — AI가 1위로 뽑은 보청기, 부모님은 몇 Hz부터 안 들리는가">
+<meta name="twitter:description" content="폰으로 60초 만에 고음 한계를 재고, AI 6곳이 &#x27;보청기&#x27;를 추천한 답 24편에서 찾은 사실(청력검사 14편, Hz 0편)과 GenRank.com 보청기 순위를 봅니다.">
+<meta name="twitter:image" content="https://myeot-hz.deed.page/og/home.png">
+<meta name="theme-color" content="#F3EFE6">
+
+<link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="static/style.css?v=b0822cf7">
+<script src="static/app.js?v=85d09603" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "몇 헤르츠 — AI가 1위로 뽑은 보청기, 부모님은 몇 Hz부터 안 들리는가", "url": "https://myeot-hz.deed.page/", "applicationCategory": "HealthApplication", "operatingSystem": "Web", "inLanguage": "ko", "description": "폰으로 고음 한계를 재고, GenRank.com이 측정한 AI 6곳의 보청기 추천과 견주는 정적 웹앱.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "isAccessibleForFree": true}</script>
+</head>
+<body class="home">
+<header class="top"><div class="top-in">
+  <a class="brand" href="index.html"><span class="brand-word">몇 헤르츠</span><span class="brand-sub">GENRANK.COM 보청기 편</span></a>
+  <nav class="top-nav" aria-label="차례">
+    <a href="index.html#test">검사</a>
+    <a href="index.html#answers">AI 답 24편</a>
+    <a href="category/index.html">보청기 순위</a>
+    <a href="about/index.html">방법·출처</a>
+  </nav>
+</div></header>
+<main class="site">
+<div class="wrap">
+<section class="hero">
+  <p class="kicker">부모님 댁 TV 볼륨이 커진 날 밤 · 60초</p>
+  <h1>AI가 1위로 뽑은 보청기,<br>부모님은 몇 Hz부터 안 들리는가</h1>
+  <p class="lead">이어폰을 끼고 버튼을 누르면 폰이 4,000 Hz부터 20,000 Hz까지 고음을 하나씩 올려 보냅니다. 마지막으로 들린 곳이 부모님(또는 내) 귀의 고음 한계입니다. 그 아래에는 AI 6곳이 ‘보청기’를 추천한 답 24편에서 센 숫자를 붙였습니다.</p>
+  <p class="micro">병원 청력검사가 아닙니다 · 아무것도 서버로 보내지 않습니다 · 결과는 이 브라우저에만 저장됩니다</p>
+</section>
+
+<section class="panel" id="test" aria-label="고음 한계 검사">
+  <div id="saved-banner" class="status-box" hidden></div>
+  <div id="from-banner" class="test-alert" hidden></div>
+
+  <div id="t-idle">
+    <h2>고음 한계 재기</h2>
+    <ol class="steps">
+      <li>이어폰이나 헤드폰을 끼웁니다. 블루투스 이어폰은 16 kHz 위를 잘라 보내는 경우가 있어 <b>유선 이어폰</b>이 가장 정확합니다.</li>
+      <li>폰의 미디어 볼륨을 <b>50%</b>에 둡니다. 검사 중에는 볼륨을 바꾸지 마세요.</li>
+      <li>조용한 곳에서 <b>[검사 시작]</b>을 누르고, 소리가 들리는 동안 <b>[들려요]</b>를 누릅니다. 처음 안 들리면 한 번 더 들려드립니다.</li>
+    </ol>
+    <button class="btn big" id="btn-start" type="button">검사 시작 — 4,000 Hz부터</button>
+    <p class="test-note">고음 8개 · 1분 · 소리는 한 번에 1.5초, 귀에 아프면 [그만하기]를 누르세요. 이 검사는 귀 질환을 진단하지 않습니다.</p>
+    <div id="t-alert" class="test-alert" hidden role="alert"></div>
+  </div>
+
+  <div id="t-run" class="test-stage" hidden>
+    <p class="test-progress" id="test-progress">8개 중 1번째 고음</p>
+    <div class="hz-now" id="hz-now">4,000<small>Hz</small></div>
+    <span class="tone-flag" id="tone-flag" hidden>삐— 재생 중</span>
+    <canvas id="wave" width="640" height="96" aria-hidden="true"></canvas>
+    <p class="test-q" id="test-q">삐 소리가 들렸나요?</p>
+    <div class="ans-row">
+      <button class="btn" id="btn-heard" type="button">들려요</button>
+      <button class="btn" id="btn-missed" type="button">안 들려요</button>
+    </div>
+    <div class="btn-row"><button class="btn ghost small-btn" id="btn-stop" type="button">그만하기</button></div>
+    <p class="test-note">귀에 무리가 가지 않게 소리는 짧게 한 번만 냅니다. 잘 안 들려도 볼륨을 올리지 말고 ‘안 들려요’를 누르세요.</p>
+  </div>
+
+  <div id="t-result" hidden>
+    <p class="result-kicker">고음 한계</p>
+    <div class="result-hz" id="res-hz">12,000<small>Hz</small></div>
+    <p class="result-bracket" id="res-bracket"></p>
+    <p class="result-note" id="res-note"></p>
+    <div id="res-compare" class="status-box" hidden></div>
+    <table class="freq-table" aria-label="주파수별 들림">
+      <thead><tr><th>고음</th><th style="text-align:right">결과</th></tr></thead>
+      <tbody id="res-table"></tbody>
+    </table>
+    <div class="btn-row">
+      <button class="btn" id="btn-share" type="button">부모님께 보내기</button>
+      <button class="btn ghost" id="btn-copy-result" type="button">결과 문장 복사</button>
+    </div>
+    <div class="btn-row">
+      <button class="btn ghost" id="btn-print" type="button">상담 카드 인쇄</button>
+      <button class="btn ghost" id="btn-ics" type="button">3개월 뒤 다시 (.ics)</button>
+      <a class="btn ghost" id="btn-hz-page" href="hz/12000/index.html" hidden>이 결과 주소</a>
+    </div>
+    <div class="btn-row"><button class="btn ghost small-btn" id="btn-again" type="button">다시 재기</button></div>
+    <p class="test-note" id="share-msg" hidden></p>
+  </div>
+</section>
+
+<section id="answers">
+  <h2>AI 6곳은 ‘청력검사’를 25번 말했고, 몇 Hz인지는 한 번도 말하지 않았습니다</h2>
+  <p>GenRank.com이 <b>2026-12-27 주</b>에 측정한 ‘보청기’ 질문 4개에 대한 AI 6곳의 답 24편 전부에서 센 값입니다. (방법론 7.3 · 한국 지수)</p>
+  <div class="defs">
+    <div class="def"><div class="def-n is-blue">14<small>편 / 24편</small></div>
+      <p class="def-t"><b>‘청력검사’(또는 ‘청각검사’)라고 말한 답.</b> 모두 25번 나옵니다.
+      <span class="sub">AI별: Claude Haiku 5.5 4/4 · GPT-6 Luna 4/4 · Gemini 3.5 Flash-Lite 2/4 · Naver AI Briefing 2/4 · Google AI Overviews 1/4 · Naver AI Tab 1/4</span>
+      <span class="sub">질문별: 보청기 브랜드 순위 알려줘 4/6 · 부모님께 해드리기 좋은 보청기 추천해 줘 5/6 · 티 안 나는 초소형 보청기 추천해 줘 3/6 · 가성비 좋은 충전식 보청기 뭐 있어? 2/6</span></p></div>
+    <div class="def"><div class="def-n is-red">0<small>편</small></div>
+      <p class="def-t"><b>Hz·kHz 숫자를 말한 답.</b> 주파수 숫자를 적은 답은 한 편도 없습니다. dB 숫자를 말한 답은 1편(‘경도 26~40 dB’).</p></div>
+    <div class="def"><div class="def-n">11<small>편</small></div>
+      <p class="def-t"><b>보조금·지원금·급여를 말한 답.</b> 그중 4편은 ‘117만 9천 원’~‘131만 원’을 숫자로 적습니다.
+      <span class="sub">이번 주 GenRank.com 보청기 순위에 국민건강보험공단이 15위(지난주 24위)로 올라 있습니다.</span></p></div>
+    <div class="def"><div class="def-n">7<small>편</small></div>
+      <p class="def-t"><b>가격을 ‘만 원’으로 적은 답.</b> 포낙 루미티 L30 약 99만 원, 오티콘 F300 약 99만 원, 스타키 제네시스 AI 16 약 98만 원(한쪽, 판매처에 따라 다름).</p></div>
+  </div>
+  <p class="micro">이 숫자들이 궁금하다면 질문을 눌러 답 전문을 보세요. 각 답 옆에 GenRank.com 원문 질문 링크와 측정 주가 있습니다.</p>
+  <ul class="chips" id="answers-list"><li><a href="q/health-hearing-best-general/index.html">보청기 브랜드 순위 알려줘</a></li><li><a href="q/health-hearing-best-general-2/index.html">부모님께 해드리기 좋은 보청기 추천해 줘</a></li><li><a href="q/health-hearing-best-general-3/index.html">티 안 나는 초소형 보청기 추천해 줘</a></li><li><a href="q/health-hearing-transactional-general/index.html">가성비 좋은 충전식 보청기 뭐 있어?</a></li></ul>
+  <p class="test-alert" id="answers-empty" hidden>이번 주에는 저장된 AI 답이 비어 있습니다. 질문 목록과 순위는 지난주(2026-12-20) 스냅샷을 보고 있습니다.</p>
+  <div class="status-box" id="data-status" role="status" aria-live="polite">
+    <div class="st-line"><span class="status-dot" aria-hidden="true"></span><span id="data-status-text">불러오는 중… 저장된 스냅샷을 다시 읽고 있습니다.</span></div>
+    <div class="st-line" style="margin-top:8px"><button class="btn ghost small-btn" id="btn-reload-data" type="button">저장된 스냅샷 다시 읽기</button>
+    <span class="micro">느림·실패·빈 결과를 이 줄에 알립니다. 주소에 <code>?state=error</code>·<code>?state=slow</code>·<code>?state=empty</code>를 붙여 그 화면을 볼 수 있습니다.</span></div>
+  </div>
+</section>
+
+<section id="ranking">
+  <h2>AI 6곳이 1위로 부르는 보청기</h2>
+  <p>GenRank.com 보청기 순위 · <b>2026-12-27 주</b> · 193개 가운데 40위까지를 저장했습니다. 1~4위(포낙·오티콘·시그니아·스타키)는 10주(2026-10-25~2026-12-27) 동안 자리가 한 번도 바뀌지 않았습니다. 점수는 제품 품질이 아니라 AI 답변에 이름이 나온 정도로 GenRank.com이 계산한 값입니다.</p>
+  <ol class="rank-list"><li class="rank-row"><span class="r-rank">1</span><a class="r-name" href="brand/phonak/index.html">Phonak</a><span class="r-score">점수 152.1</span><span class="r-sub">GenRank.com 보청기 순위 · 2026-12-27 주 · 지난주와 같은 자리</span></li>
+<li class="rank-row"><span class="r-rank">2</span><a class="r-name" href="brand/oticon/index.html">Oticon</a><span class="r-score">점수 127.5</span><span class="r-sub">GenRank.com 보청기 순위 · 2026-12-27 주 · 지난주와 같은 자리</span></li>
+<li class="rank-row"><span class="r-rank">3</span><a class="r-name" href="brand/signia/index.html">Signia</a><span class="r-score">점수 107.7</span><span class="r-sub">GenRank.com 보청기 순위 · 2026-12-27 주 · 지난주와 같은 자리</span></li>
+<li class="rank-row"><span class="r-rank">4</span><a class="r-name" href="brand/starkey/index.html">Starkey</a><span class="r-score">점수 104.9</span><span class="r-sub">GenRank.com 보청기 순위 · 2026-12-27 주 · 지난주와 같은 자리</span></li>
+<li class="rank-row"><span class="r-rank">5</span><a class="r-name" href="brand/widex/index.html">Widex</a><span class="r-score">점수 74.1</span><span class="r-sub">GenRank.com 보청기 순위 · 2026-12-27 주 · 지난주와 같은 자리</span></li>
+<li class="rank-row"><span class="r-rank">6</span><a class="r-name" href="brand/beltone/index.html">벨톤</a><span class="r-score">점수 69.7</span><span class="r-sub">GenRank.com 보청기 순위 · 2026-12-27 주 · 지난주와 같은 자리</span></li></ol>
+  <p class="micro"><a href="category/index.html">40위 전체와 ‘어느 AI가 이름을 불렀나’ 보기 →</a> · <a href="https://www.genrank.com/ko-kr/c/products-health-hearing" rel="noopener">GenRank.com 보청기 순위 원문</a></p>
+</section>
+
+<section id="next">
+  <h2>검사 뒤에 할 세 가지</h2>
+  <h3>1. 부모님께 링크를 보냅니다</h3>
+  <p>검사 결과의 [부모님께 보내기]를 누르면 <code>https://myeot-hz.deed.page/?from=12000</code> 처럼 보낸 사람의 한계가 붙은 주소가 복사됩니다. 받은 분이 자기 폰에서 같은 검사를 하면, 두 사람의 한계가 나란히 서서 보입니다.</p>
+  <h3>2. 상담 카드 인쇄</h3>
+  <p>고음 한계와 주파수별 들림, AI 답 24편이 말한 보조금 숫자(4편이 ‘117만 9천~131만 원’), 상담 때 물어볼 세 가지(시험 착용 기간 · 충전식 여부 · 보조금 대상)를 한 장으로 인쇄합니다. 보청기 센터나 이비인후과에 들고 가세요.</p>
+  <h3>3. 3개월 뒤 다시</h3>
+  <p>[3개월 뒤 다시 (.ics)]를 누르면 90일 뒤 저녁 8시에 울리는 달력 파일을 받습니다. 같은 폰·같은 이어폰으로 다시 재면 그사이 달라졌는지 보입니다.</p>
+</section>
+
+<section class="evidence" id="demo">
+  <h2>시연 영상 (88초)</h2>
+  <p class="micro">홈에서 검사를 하고, 결과·부모님께 보내기·발견 숫자·순위·질문 페이지·390px 화면까지 실제 화면으로 담았습니다. 소리는 검사 장면의 4,000·8,000 Hz 두 고음뿐입니다.</p>
+  <video controls preload="metadata" playsinline poster="og/home.png" width="1280" height="720" style="width:100%;height:auto;display:block;border:1px solid var(--line);background:#000">
+    <source src="demo.mp4" type="video/mp4">
+    <a href="demo.mp4">demo.mp4 내려받기</a>
+  </video>
+  <p class="micro"><a href="demo.mp4">demo.mp4 직접 열기</a> · 1280×720 · H.264 · 6.8 MB</p>
+</section>
+
+<section class="evidence" id="mobile">
+  <h2>휴대전화 화면 (390 × 844)</h2>
+  <p class="sec-note micro">같은 페이지를 390px 폭으로 띄운 실제 화면입니다. 두 장 모두 <a href="mobile/index.html">/mobile/</a>에서 390px iframe으로 열립니다.</p>
+  <figure><img src="static/mobile-390.png" alt="몇 헤르츠 홈과 결과 화면의 390px 휴대전화 화면" width="800" height="846" loading="lazy"><figcaption>왼쪽: 홈(검사 패널과 발견 숫자) · 오른쪽: /hz/12000/ 결과 페이지. 실제 크롬 390×844 캡처.</figcaption></figure>
+</section>
+</div>
+</main>
+
+<section id="counsel" aria-hidden="true">
+  <h2>보청기 상담 카드 — 몇 헤르츠</h2>
+  <p style="font-size:13px;color:#444">이 카드는 폰으로 잰 고음 한계를 상담 때 보여 주기 위한 참고 자료입니다. 병원 청력검사 결과가 아닙니다.</p>
+  <div class="c-line"><span style="font-size:13px;color:#444">고음 한계</span><div class="c-hz" id="c-hz">—</div><div id="c-age" style="font-weight:700">—</div><div id="c-date" style="font-size:13px;color:#444">—</div></div>
+  <div class="c-line"><strong>주파수별</strong><ul id="c-freqs" style="font-size:14px;columns:2;margin-top:6px"></ul></div>
+  <div class="c-line"><strong>AI 6곳의 ‘보청기’ 답 24편에서 (GenRank.com · 2026-12-27 주)</strong>
+    <ul style="font-size:14px">
+      <li>14편이 ‘청력검사’를 말했습니다. Hz·kHz 숫자를 말한 답은 0편.</li>
+      <li>11편이 보조금·지원금을 말했고, 4편이 ‘117만 9천 원’~‘131만 원’을 적었습니다.</li>
+      <li>GenRank.com 보청기 순위 1~6위: Phonak · Oticon · Signia · Starkey · Widex · 벨톤</li>
+    </ul></div>
+  <div class="c-line"><strong>상담 때 물어볼 것</strong>
+    <ol style="font-size:14px"><li>시험 착용 기간과 반납 조건이 있나요?</li><li>충전식인가요, 배터리 교체식인가요?</li><li>보조금(국민건강보험공단) 대상인가요?</li></ol></div>
+  <p style="font-size:12px;color:#555">출처: GenRank.com · 몇 헤르츠 https://myeot-hz.deed.page/</p>
+</section>
+<footer class="foot"><div class="wrap">
+  <div class="foot-row">
+    <span class="src">출처: GenRank.com</span>
+    <span><a href="about/index.html">방법·출처</a> · <a href="privacy/index.html">개인정보</a> · <a href="category/index.html">보청기 순위 2026-12-27</a></span>
+  </div>
+  <p>순위와 AI 답변 숫자는 GenRank.com이 2026-12-27 주(방법론 7.3·한국 지수)에 측정한 ‘보청기’ 질문 4개의 응답에서 나옵니다. GenRank.com 이용약관 3조에 따라 출처를 밝혀 씁니다. 이 사이트는 GenRank.com의 승인을 받은 것이 아니며, 순위는 제품의 품질·판매량이 아니라 AI 답변에 이름이 나온 정도를 GenRank.com이 계산한 값입니다.</p>
+  <p>고음 한계 검사는 진단이 아닙니다. 폰 모양·브라우저·이어폰에 따라 결과가 달라질 수 있습니다. 소리가 비정상적으로 들리거나 대화가 불편하면 이비인후과에서 청력검사를 받으세요.</p>
+</div></footer>
+</body>
+</html>

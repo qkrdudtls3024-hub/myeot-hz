@@ -1,0 +1,3984 @@
+{
+ "fetched_at": "2026-12-31T20:54:48+09:00",
+ "latest_run": {
+  "id": "e8c787a3-21b4-4abf-bd0e-cc07c11897cf",
+  "week_start": "2026-12-27",
+  "scope": "national",
+  "language": "ko",
+  "trigger_type": "scheduled",
+  "status": "completed",
+  "questions_total": 500,
+  "questions_completed": 500,
+  "started_at": "2026-12-27T13:00:13.007095+00:00",
+  "completed_at": "2026-12-27T13:15:17.011899+00:00",
+  "routes": {
+   "batch": 0,
+   "direct": 2500,
+   "openrouter": 500
+  }
+ },
+ "week_start": "2026-12-27",
+ "category": {
+  "key": "products-health-hearing",
+  "name_ko": "보청기",
+  "name_en": "Hearing Aids",
+  "name_ja": "補聴器・集音器",
+  "level": 3,
+  "geo_mode": null,
+  "parent_key": "products-health",
+  "questions": 4,
+  "regional_questions": 0,
+  "brands": 193,
+  "leaders": [
+   {
+    "id": "03164be4-adba-4b8e-9563-af20054048fd",
+    "slug": "phonak",
+    "name": "Phonak",
+    "score": 152.079
+   },
+   {
+    "id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+    "slug": "oticon",
+    "name": "Oticon",
+    "score": 127.4914
+   },
+   {
+    "id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+    "slug": "signia",
+    "name": "Signia",
+    "score": 107.7383
+   }
+  ],
+  "match": null
+ },
+ "ancestors": [
+  {
+   "key": "products",
+   "name_ko": "제품",
+   "name_en": "Products",
+   "name_ja": "製品",
+   "level": 1,
+   "geo_mode": null
+  },
+  {
+   "key": "products-health",
+   "name_ko": "건강 및 웰빙 제품",
+   "name_en": "Health & Wellness Products",
+   "name_ja": "ヘルスケア・健康用品",
+   "level": 2,
+   "geo_mode": null
+  }
+ ],
+ "rollup": {
+  "weeks_measured": 10,
+  "latest_week": "2026-12-27",
+  "methodology_version": "7.3"
+ },
+ "previous_week": "2026-12-20",
+ "methodology_version": "7.3",
+ "rankings": [
+  {
+   "id": "03164be4-adba-4b8e-9563-af20054048fd",
+   "slug": "phonak",
+   "name": "Phonak",
+   "rank": 1,
+   "score": 152.079,
+   "previous_rank": 1
+  },
+  {
+   "id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+   "slug": "oticon",
+   "name": "Oticon",
+   "rank": 2,
+   "score": 127.4914,
+   "previous_rank": 2
+  },
+  {
+   "id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+   "slug": "signia",
+   "name": "Signia",
+   "rank": 3,
+   "score": 107.7383,
+   "previous_rank": 3
+  },
+  {
+   "id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+   "slug": "starkey",
+   "name": "Starkey",
+   "rank": 4,
+   "score": 104.948,
+   "previous_rank": 4
+  },
+  {
+   "id": "e46e9d4a-23d7-4b9e-95da-d9de737b5114",
+   "slug": "widex",
+   "name": "Widex",
+   "rank": 5,
+   "score": 74.1408,
+   "previous_rank": 5
+  },
+  {
+   "id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+   "slug": "벨톤",
+   "name": "벨톤",
+   "rank": 6,
+   "score": 69.6953,
+   "previous_rank": 6
+  },
+  {
+   "id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+   "slug": "인텐트",
+   "name": "인텐트",
+   "rank": 7,
+   "score": 31.4659,
+   "previous_rank": 7
+  },
+  {
+   "id": "d581d68b-b191-4181-a40f-5e884b25fdff",
+   "slug": "포낙-오데오-l30-r",
+   "name": "포낙 오데오 L30-R",
+   "rank": 8,
+   "score": 27.131,
+   "previous_rank": 10
+  },
+  {
+   "id": "411714a4-3469-4411-b106-05bbe33c5d59",
+   "slug": "시그니아-실크-c-g-ix",
+   "name": "시그니아 실크 C&G IX",
+   "rank": 9,
+   "score": 26.3306,
+   "previous_rank": 9
+  },
+  {
+   "id": "19bfbd26-766c-42d3-b639-0102286534c6",
+   "slug": "포낙-인피니오-스피어-계열",
+   "name": "포낙 인피니오 스피어 계열",
+   "rank": 10,
+   "score": 22.822,
+   "previous_rank": 8
+  },
+  {
+   "id": "fa295dc7-647b-4188-9aea-6f564e93cfcd",
+   "slug": "오티콘-f300",
+   "name": "오티콘 F300",
+   "rank": 11,
+   "score": 22.5619,
+   "previous_rank": 12
+  },
+  {
+   "id": "255a8af6-1a6a-4ce0-a573-a720d6a8be09",
+   "slug": "포낙-루미티-l30",
+   "name": "포낙 루미티 L30",
+   "rank": 12,
+   "score": 22.475,
+   "previous_rank": 13
+  },
+  {
+   "id": "90c897ea-1eae-467c-8990-cc6d962d23c3",
+   "slug": "리사운드",
+   "name": "리사운드",
+   "rank": 13,
+   "score": 16.7795,
+   "previous_rank": 14
+  },
+  {
+   "id": "eecf6522-b206-43bd-867b-64d1b44a1364",
+   "slug": "signia-insio-ix-iic",
+   "name": "Signia Insio IX IIC",
+   "rank": 14,
+   "score": 15.8578,
+   "previous_rank": 15
+  },
+  {
+   "id": "3bde6362-15a0-47d2-af50-02e152653993",
+   "slug": "국민건강보험공단",
+   "name": "국민건강보험공단",
+   "rank": 15,
+   "score": 15.1748,
+   "previous_rank": 24
+  },
+  {
+   "id": "ed11f4c5-1ca1-4deb-8706-f819a3c6afc8",
+   "slug": "피스넷-히어링",
+   "name": "피스넷 히어링",
+   "rank": 16,
+   "score": 12,
+   "previous_rank": 18
+  },
+  {
+   "id": "34e95594-83a7-4790-a7fa-719a6395c34d",
+   "slug": "스타키-제네시스-ai-16",
+   "name": "스타키 제네시스 AI 16",
+   "rank": 17,
+   "score": 11.4432,
+   "previous_rank": 16
+  },
+  {
+   "id": "0c92ba0f-fd39-444a-826c-aed406e4520b",
+   "slug": "오티콘-베릿-verit",
+   "name": "오티콘 베릿(Verit)",
+   "rank": 18,
+   "score": 10.9306,
+   "previous_rank": 26
+  },
+  {
+   "id": "21132a5a-4ed5-4cab-aa91-1a1d8b8f7a21",
+   "slug": "오티콘-f400-oticon",
+   "name": "오티콘 F400 (Oticon)",
+   "rank": 19,
+   "score": 10.7749,
+   "previous_rank": 20
+  },
+  {
+   "id": "033f9856-f00c-435a-96d6-0c3b3ae47fbc",
+   "slug": "own-si-iic",
+   "name": "Own SI IIC",
+   "rank": 20,
+   "score": 10.4812,
+   "previous_rank": 11
+  },
+  {
+   "id": "edf675f9-826e-4f6e-983f-c2de7fe0fc97",
+   "slug": "starkey-genesis-ai",
+   "name": "Starkey Genesis AI",
+   "rank": 21,
+   "score": 10.2897,
+   "previous_rank": 17
+  },
+  {
+   "id": "37f3b847-3977-41b7-8c88-5620fe4369bd",
+   "slug": "오티콘-질-zeal",
+   "name": "오티콘 질 (Zeal)",
+   "rank": 22,
+   "score": 9.8763,
+   "previous_rank": 21
+  },
+  {
+   "id": "a2affe6d-ddfb-4257-b81e-cd4b3db9fa43",
+   "slug": "버나폰",
+   "name": "버나폰",
+   "rank": 23,
+   "score": 9.8143,
+   "previous_rank": 40
+  },
+  {
+   "id": "4eb679bb-3a5f-4b11-b6a3-a6930d40aaf6",
+   "slug": "올커뮤니케이션-스마트힐-cic",
+   "name": "올커뮤니케이션 스마트힐 CIC",
+   "rank": 24,
+   "score": 9.6994,
+   "previous_rank": 32
+  },
+  {
+   "id": "0dec5997-e8ce-4e12-89c1-6fbe6ab02025",
+   "slug": "starkey-genesis-ai-20",
+   "name": "Starkey Genesis AI 20",
+   "rank": 25,
+   "score": 9.604,
+   "previous_rank": 19
+  },
+  {
+   "id": "88c5e7e1-10c7-4a80-abcb-a1a18e94c75c",
+   "slug": "오티콘-own-시리즈",
+   "name": "오티콘 Own 시리즈",
+   "rank": 26,
+   "score": 9.5196,
+   "previous_rank": 37
+  },
+  {
+   "id": "5b90a170-4c42-433e-ba7e-f7563fcedfb8",
+   "slug": "phonak-lyric",
+   "name": "Phonak Lyric",
+   "rank": 27,
+   "score": 9.5,
+   "previous_rank": 60
+  },
+  {
+   "id": "a4f4bd4c-3339-49b0-9075-8be44a796bc5",
+   "slug": "시그니아-퓨어-c-g-3ax",
+   "name": "시그니아 퓨어 C&G 3AX",
+   "rank": 28,
+   "score": 9.2213,
+   "previous_rank": 145
+  },
+  {
+   "id": "89c6fc9d-2faf-4dee-9429-a96df8d15f0b",
+   "slug": "파라다이스-p30",
+   "name": "파라다이스 P30",
+   "rank": 29,
+   "score": 8.8569,
+   "previous_rank": 22
+  },
+  {
+   "id": "9646b541-64c5-4468-87e0-c673d3e1964a",
+   "slug": "시그니아-퓨어-2ax",
+   "name": "시그니아 퓨어 2AX",
+   "rank": 30,
+   "score": 8.8392,
+   "previous_rank": 63
+  },
+  {
+   "id": "78cc022f-2295-4718-8db7-50740cae340d",
+   "slug": "jabra-enhance-자브라-엔핸스",
+   "name": "Jabra Enhance (자브라 엔핸스)",
+   "rank": 31,
+   "score": 8.3621,
+   "previous_rank": 119
+  },
+  {
+   "id": "8ef07dde-140d-4112-8d86-e05969d9328f",
+   "slug": "올리브에어-베이직",
+   "name": "올리브에어 베이직",
+   "rank": 32,
+   "score": 7.9657,
+   "previous_rank": 38
+  },
+  {
+   "id": "78724dc2-1e7b-45b8-898e-ef58f7fc9131",
+   "slug": "mdhearing-neo-xs-pro",
+   "name": "MDHearing NEO XS PRO",
+   "rank": 33,
+   "score": 7.9631,
+   "previous_rank": 30
+  },
+  {
+   "id": "fb6bd293-b878-49f3-86b6-7257c66db1ce",
+   "slug": "파라다이스-p50",
+   "name": "파라다이스 P50",
+   "rank": 34,
+   "score": 7.9127,
+   "previous_rank": 27
+  },
+  {
+   "id": "5659e5b7-c5f8-44da-84a8-0ae16bea1177",
+   "slug": "스타키-evolv-ai-1200",
+   "name": "스타키 Evolv AI 1200",
+   "rank": 35,
+   "score": 7.7854,
+   "previous_rank": 74
+  },
+  {
+   "id": "6d40ac43-76b6-4072-b4c1-06d4bdd60d77",
+   "slug": "elehear-beyond-hearing-aid",
+   "name": "Elehear Beyond hearing aid",
+   "rank": 36,
+   "score": 7.7416,
+   "previous_rank": 29
+  },
+  {
+   "id": "c3c26488-077d-49c0-8d99-c0c7ba0ccb6c",
+   "slug": "포낙-오데오-루미티",
+   "name": "포낙 오데오 루미티",
+   "rank": 37,
+   "score": 7.458,
+   "previous_rank": 31
+  },
+  {
+   "id": "fbb09ebe-4c3c-450d-b62e-303b078c7c4b",
+   "slug": "포낙-virto-infinio",
+   "name": "포낙 Virto Infinio",
+   "rank": 38,
+   "score": 7.284,
+   "previous_rank": 107
+  },
+  {
+   "id": "1f439af9-0220-401d-8284-b3ce1a44b0a6",
+   "slug": "유니트론",
+   "name": "유니트론",
+   "rank": 39,
+   "score": 6.997,
+   "previous_rank": 59
+  },
+  {
+   "id": "ae12a23a-3bd3-4991-b971-9df285860c62",
+   "slug": "렉스톤",
+   "name": "렉스톤",
+   "rank": 40,
+   "score": 6.9707,
+   "previous_rank": 58
+  }
+ ],
+ "rankings_total": 193,
+ "questions": [
+  {
+   "id": "a818cab8-7145-4aff-9443-40c4c4be2b8f",
+   "slug": "health-hearing-best-general",
+   "text": "보청기 브랜드 순위 알려줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": null,
+    "search_component": null,
+    "estimate_component": null,
+    "basis": "none",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "id": "721978eb-ca12-4908-9e5b-6b502911e805",
+   "slug": "health-hearing-best-general-2",
+   "text": "부모님께 해드리기 좋은 보청기 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": null,
+    "search_component": null,
+    "estimate_component": null,
+    "basis": "none",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "id": "3c6901d9-8467-47f5-996c-f4bf46544610",
+   "slug": "health-hearing-best-general-3",
+   "text": "티 안 나는 초소형 보청기 추천해 줘",
+   "intent": "best",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": null,
+    "search_component": null,
+    "estimate_component": null,
+    "basis": "none",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10,
+   "gate": null
+  },
+  {
+   "id": "9a8691e8-9f91-4093-8ee7-a17ca52eb441",
+   "slug": "health-hearing-transactional-general",
+   "text": "가성비 좋은 충전식 보청기 뭐 있어?",
+   "intent": "transactional",
+   "topic": null,
+   "region_id": null,
+   "status": "active",
+   "retired_at": null,
+   "replaced_by": null,
+   "rank": {
+    "score": null,
+    "search_component": null,
+    "estimate_component": null,
+    "basis": "none",
+    "computed_at": "2026-12-09T05:02:46.076+00:00"
+   },
+   "signals": null,
+   "estimates": [],
+   "first_measured_week": "2026-10-25",
+   "weeks_measured": 10,
+   "gate": null
+  }
+ ],
+ "history": {
+  "weeks": [
+   "2026-10-25",
+   "2026-11-01",
+   "2026-11-08",
+   "2026-11-15",
+   "2026-11-22",
+   "2026-11-29",
+   "2026-12-06",
+   "2026-12-13",
+   "2026-12-20",
+   "2026-12-27"
+  ],
+  "entities": [
+   {
+    "id": "03164be4-adba-4b8e-9563-af20054048fd",
+    "slug": "phonak",
+    "name": "Phonak",
+    "current_rank": 1
+   },
+   {
+    "id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+    "slug": "oticon",
+    "name": "Oticon",
+    "current_rank": 2
+   },
+   {
+    "id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+    "slug": "signia",
+    "name": "Signia",
+    "current_rank": 3
+   },
+   {
+    "id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+    "slug": "starkey",
+    "name": "Starkey",
+    "current_rank": 4
+   },
+   {
+    "id": "e46e9d4a-23d7-4b9e-95da-d9de737b5114",
+    "slug": "widex",
+    "name": "Widex",
+    "current_rank": 5
+   },
+   {
+    "id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+    "slug": "벨톤",
+    "name": "벨톤",
+    "current_rank": 6
+   },
+   {
+    "id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+    "slug": "인텐트",
+    "name": "인텐트",
+    "current_rank": 7
+   },
+   {
+    "id": "d581d68b-b191-4181-a40f-5e884b25fdff",
+    "slug": "포낙-오데오-l30-r",
+    "name": "포낙 오데오 L30-R",
+    "current_rank": 8
+   },
+   {
+    "id": "411714a4-3469-4411-b106-05bbe33c5d59",
+    "slug": "시그니아-실크-c-g-ix",
+    "name": "시그니아 실크 C&G IX",
+    "current_rank": 9
+   },
+   {
+    "id": "19bfbd26-766c-42d3-b639-0102286534c6",
+    "slug": "포낙-인피니오-스피어-계열",
+    "name": "포낙 인피니오 스피어 계열",
+    "current_rank": 10
+   },
+   {
+    "id": "fa295dc7-647b-4188-9aea-6f564e93cfcd",
+    "slug": "오티콘-f300",
+    "name": "오티콘 F300",
+    "current_rank": 11
+   },
+   {
+    "id": "255a8af6-1a6a-4ce0-a573-a720d6a8be09",
+    "slug": "포낙-루미티-l30",
+    "name": "포낙 루미티 L30",
+    "current_rank": 12
+   },
+   {
+    "id": "90c897ea-1eae-467c-8990-cc6d962d23c3",
+    "slug": "리사운드",
+    "name": "리사운드",
+    "current_rank": 13
+   },
+   {
+    "id": "eecf6522-b206-43bd-867b-64d1b44a1364",
+    "slug": "signia-insio-ix-iic",
+    "name": "Signia Insio IX IIC",
+    "current_rank": 14
+   },
+   {
+    "id": "3bde6362-15a0-47d2-af50-02e152653993",
+    "slug": "국민건강보험공단",
+    "name": "국민건강보험공단",
+    "current_rank": 15
+   },
+   {
+    "id": "ed11f4c5-1ca1-4deb-8706-f819a3c6afc8",
+    "slug": "피스넷-히어링",
+    "name": "피스넷 히어링",
+    "current_rank": 16
+   },
+   {
+    "id": "34e95594-83a7-4790-a7fa-719a6395c34d",
+    "slug": "스타키-제네시스-ai-16",
+    "name": "스타키 제네시스 AI 16",
+    "current_rank": 17
+   },
+   {
+    "id": "0c92ba0f-fd39-444a-826c-aed406e4520b",
+    "slug": "오티콘-베릿-verit",
+    "name": "오티콘 베릿(Verit)",
+    "current_rank": 18
+   },
+   {
+    "id": "21132a5a-4ed5-4cab-aa91-1a1d8b8f7a21",
+    "slug": "오티콘-f400-oticon",
+    "name": "오티콘 F400 (Oticon)",
+    "current_rank": 19
+   },
+   {
+    "id": "033f9856-f00c-435a-96d6-0c3b3ae47fbc",
+    "slug": "own-si-iic",
+    "name": "Own SI IIC",
+    "current_rank": 20
+   },
+   {
+    "id": "edf675f9-826e-4f6e-983f-c2de7fe0fc97",
+    "slug": "starkey-genesis-ai",
+    "name": "Starkey Genesis AI",
+    "current_rank": 21
+   },
+   {
+    "id": "37f3b847-3977-41b7-8c88-5620fe4369bd",
+    "slug": "오티콘-질-zeal",
+    "name": "오티콘 질 (Zeal)",
+    "current_rank": 22
+   },
+   {
+    "id": "0dec5997-e8ce-4e12-89c1-6fbe6ab02025",
+    "slug": "starkey-genesis-ai-20",
+    "name": "Starkey Genesis AI 20",
+    "current_rank": 25
+   },
+   {
+    "id": "89c6fc9d-2faf-4dee-9429-a96df8d15f0b",
+    "slug": "파라다이스-p30",
+    "name": "파라다이스 P30",
+    "current_rank": 29
+   },
+   {
+    "id": "fb6bd293-b878-49f3-86b6-7257c66db1ce",
+    "slug": "파라다이스-p50",
+    "name": "파라다이스 P50",
+    "current_rank": 34
+   },
+   {
+    "id": "6d40ac43-76b6-4072-b4c1-06d4bdd60d77",
+    "slug": "elehear-beyond-hearing-aid",
+    "name": "Elehear Beyond hearing aid",
+    "current_rank": 36
+   },
+   {
+    "id": "ae12a23a-3bd3-4991-b971-9df285860c62",
+    "slug": "렉스톤",
+    "name": "렉스톤",
+    "current_rank": 40
+   },
+   {
+    "id": "0aa68e0b-4245-44d4-8918-2d33a64bbbc8",
+    "slug": "jabra-enhance-select-m3",
+    "name": "Jabra Enhance Select M3",
+    "current_rank": 49
+   },
+   {
+    "id": "4c39fa1e-fb01-49fb-ba16-0bd3b6a531cf",
+    "slug": "signia-pure-charge-go-ix",
+    "name": "Signia Pure Charge&Go IX",
+    "current_rank": 51
+   },
+   {
+    "id": "4c726423-2ef4-49db-b54e-1808221d6939",
+    "slug": "fortell-ai-hearing-aids",
+    "name": "Fortell AI Hearing Aids",
+    "current_rank": 75
+   },
+   {
+    "id": "6306c798-5851-4ee2-b9a2-dd9df0c7c40a",
+    "slug": "포낙-오데오-인피니오",
+    "name": "포낙 오데오 인피니오",
+    "current_rank": 92
+   },
+   {
+    "id": "58450610-bf24-4c63-89c4-f89a7a6217c2",
+    "slug": "필립스",
+    "name": "필립스",
+    "current_rank": 110
+   },
+   {
+    "id": "a1b3aa7b-3c84-4882-adb2-4346d1da65f8",
+    "slug": "audien-atom-x",
+    "name": "Audien Atom X",
+    "current_rank": 111
+   },
+   {
+    "id": "0a25a463-53a8-4f4f-9b4c-eb01f1744edd",
+    "slug": "mdhearing-volt-4",
+    "name": "MDHearing Volt 4",
+    "current_rank": 118
+   },
+   {
+    "id": "431dc74e-a0d8-42cb-bf83-618e3f965004",
+    "slug": "jabra-enhance-select-700",
+    "name": "Jabra Enhance Select 700",
+    "current_rank": 121
+   },
+   {
+    "id": "254d44bc-efe6-4ced-a5a0-ee14b4b24bca",
+    "slug": "oticon-f300-zircon-hearing-aid-entry-level-line",
+    "name": "Oticon F300 / Zircon hearing-aid entry-level line",
+    "current_rank": 135
+   },
+   {
+    "id": "3397bc53-d0c2-4f32-90db-b25732f549c9",
+    "slug": "audien-atom-pro-2-2",
+    "name": "Audien Atom Pro 2",
+    "current_rank": null
+   },
+   {
+    "id": "a2503772-5769-4617-b767-8adae5e91ab6",
+    "slug": "gn그룹",
+    "name": "GN그룹",
+    "current_rank": null
+   },
+   {
+    "id": "926f6000-3860-44b4-a480-b628f461ee79",
+    "slug": "lexie-b2-plus",
+    "name": "Lexie B2 Plus",
+    "current_rank": null
+   },
+   {
+    "id": "4a1d6e1a-c670-4966-976b-69e723b96ed4",
+    "slug": "디망트",
+    "name": "디망트",
+    "current_rank": null
+   },
+   {
+    "id": "1618b33f-1fd5-4d8c-9fef-14c588cb07b8",
+    "slug": "소노바",
+    "name": "소노바",
+    "current_rank": null
+   },
+   {
+    "id": "9139c4da-06ce-448e-ba0a-905043161564",
+    "slug": "오티콘-리얼",
+    "name": "오티콘 리얼",
+    "current_rank": null
+   },
+   {
+    "id": "d7f59ef5-4e52-4c9e-9efb-b3f1c9df88b8",
+    "slug": "코스트코-보청기센터",
+    "name": "코스트코 보청기센터",
+    "current_rank": null
+   }
+  ],
+  "points": [
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "03164be4-adba-4b8e-9563-af20054048fd",
+    "rank": 1,
+    "score": 194.2024
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+    "rank": 2,
+    "score": 159.5947
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+    "rank": 3,
+    "score": 141.0146
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+    "rank": 4,
+    "score": 121.1303
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "e46e9d4a-23d7-4b9e-95da-d9de737b5114",
+    "rank": 5,
+    "score": 105.6266
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+    "rank": 6,
+    "score": 65.8375
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "eecf6522-b206-43bd-867b-64d1b44a1364",
+    "rank": 7,
+    "score": 42.5845
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "411714a4-3469-4411-b106-05bbe33c5d59",
+    "rank": 8,
+    "score": 41.6451
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "58450610-bf24-4c63-89c4-f89a7a6217c2",
+    "rank": 9,
+    "score": 25.7061
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "d7f59ef5-4e52-4c9e-9efb-b3f1c9df88b8",
+    "rank": 10,
+    "score": 24
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "a1b3aa7b-3c84-4882-adb2-4346d1da65f8",
+    "rank": 11,
+    "score": 23.9581
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "90c897ea-1eae-467c-8990-cc6d962d23c3",
+    "rank": 12,
+    "score": 22.5619
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+    "rank": 13,
+    "score": 21.0147
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "3bde6362-15a0-47d2-af50-02e152653993",
+    "rank": 14,
+    "score": 19.1741
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "34e95594-83a7-4790-a7fa-719a6395c34d",
+    "rank": 15,
+    "score": 19.1549
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "9139c4da-06ce-448e-ba0a-905043161564",
+    "rank": 16,
+    "score": 19.0304
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "ae12a23a-3bd3-4991-b971-9df285860c62",
+    "rank": 17,
+    "score": 18.4469
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "0a25a463-53a8-4f4f-9b4c-eb01f1744edd",
+    "rank": 18,
+    "score": 18
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "37f3b847-3977-41b7-8c88-5620fe4369bd",
+    "rank": 19,
+    "score": 18
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "ed11f4c5-1ca1-4deb-8706-f819a3c6afc8",
+    "rank": 20,
+    "score": 17.9367
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "0dec5997-e8ce-4e12-89c1-6fbe6ab02025",
+    "rank": 25,
+    "score": 14.1262
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "6d40ac43-76b6-4072-b4c1-06d4bdd60d77",
+    "rank": 31,
+    "score": 12.1859
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "254d44bc-efe6-4ced-a5a0-ee14b4b24bca",
+    "rank": 32,
+    "score": 11.5293
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "926f6000-3860-44b4-a480-b628f461ee79",
+    "rank": 37,
+    "score": 10.5947
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "431dc74e-a0d8-42cb-bf83-618e3f965004",
+    "rank": 40,
+    "score": 10.1229
+   },
+   {
+    "week_start": "2026-10-25",
+    "entity_id": "edf675f9-826e-4f6e-983f-c2de7fe0fc97",
+    "rank": 57,
+    "score": 7.3479
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "03164be4-adba-4b8e-9563-af20054048fd",
+    "rank": 1,
+    "score": 184.739
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+    "rank": 2,
+    "score": 169.6314
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+    "rank": 3,
+    "score": 138.5368
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+    "rank": 4,
+    "score": 107.1291
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "e46e9d4a-23d7-4b9e-95da-d9de737b5114",
+    "rank": 5,
+    "score": 89.2716
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+    "rank": 6,
+    "score": 55.5503
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "90c897ea-1eae-467c-8990-cc6d962d23c3",
+    "rank": 7,
+    "score": 35.5266
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "d7f59ef5-4e52-4c9e-9efb-b3f1c9df88b8",
+    "rank": 8,
+    "score": 30
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+    "rank": 9,
+    "score": 28.6003
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "411714a4-3469-4411-b106-05bbe33c5d59",
+    "rank": 10,
+    "score": 25.1511
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "eecf6522-b206-43bd-867b-64d1b44a1364",
+    "rank": 11,
+    "score": 21.2922
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "6d40ac43-76b6-4072-b4c1-06d4bdd60d77",
+    "rank": 12,
+    "score": 20.1543
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "4c39fa1e-fb01-49fb-ba16-0bd3b6a531cf",
+    "rank": 13,
+    "score": 19.2906
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "a1b3aa7b-3c84-4882-adb2-4346d1da65f8",
+    "rank": 14,
+    "score": 18.0719
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "ae12a23a-3bd3-4991-b971-9df285860c62",
+    "rank": 15,
+    "score": 16.7235
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "34e95594-83a7-4790-a7fa-719a6395c34d",
+    "rank": 16,
+    "score": 15.3421
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "254d44bc-efe6-4ced-a5a0-ee14b4b24bca",
+    "rank": 17,
+    "score": 14.9881
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "ed11f4c5-1ca1-4deb-8706-f819a3c6afc8",
+    "rank": 18,
+    "score": 14.8378
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "431dc74e-a0d8-42cb-bf83-618e3f965004",
+    "rank": 19,
+    "score": 14.0614
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "37f3b847-3977-41b7-8c88-5620fe4369bd",
+    "rank": 20,
+    "score": 13.2574
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "58450610-bf24-4c63-89c4-f89a7a6217c2",
+    "rank": 21,
+    "score": 12.8531
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "a2503772-5769-4617-b767-8adae5e91ab6",
+    "rank": 25,
+    "score": 12.1815
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "255a8af6-1a6a-4ce0-a573-a720d6a8be09",
+    "rank": 27,
+    "score": 10.2647
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "fb6bd293-b878-49f3-86b6-7257c66db1ce",
+    "rank": 28,
+    "score": 10.2647
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "21132a5a-4ed5-4cab-aa91-1a1d8b8f7a21",
+    "rank": 29,
+    "score": 10.0117
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "3bde6362-15a0-47d2-af50-02e152653993",
+    "rank": 31,
+    "score": 9.587
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "9139c4da-06ce-448e-ba0a-905043161564",
+    "rank": 32,
+    "score": 9.5152
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "033f9856-f00c-435a-96d6-0c3b3ae47fbc",
+    "rank": 34,
+    "score": 9.2235
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "0a25a463-53a8-4f4f-9b4c-eb01f1744edd",
+    "rank": 35,
+    "score": 9
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "1618b33f-1fd5-4d8c-9fef-14c588cb07b8",
+    "rank": 47,
+    "score": 7.5
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "0dec5997-e8ce-4e12-89c1-6fbe6ab02025",
+    "rank": 54,
+    "score": 7.0631
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "4c726423-2ef4-49db-b54e-1808221d6939",
+    "rank": 56,
+    "score": 6.9176
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "4a1d6e1a-c670-4966-976b-69e723b96ed4",
+    "rank": 65,
+    "score": 5.7647
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "89c6fc9d-2faf-4dee-9429-a96df8d15f0b",
+    "rank": 67,
+    "score": 5.7647
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "0aa68e0b-4245-44d4-8918-2d33a64bbbc8",
+    "rank": 74,
+    "score": 5.2973
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "926f6000-3860-44b4-a480-b628f461ee79",
+    "rank": 75,
+    "score": 5.2973
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "edf675f9-826e-4f6e-983f-c2de7fe0fc97",
+    "rank": 102,
+    "score": 3.674
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "19bfbd26-766c-42d3-b639-0102286534c6",
+    "rank": 153,
+    "score": 1.0155
+   },
+   {
+    "week_start": "2026-11-01",
+    "entity_id": "fa295dc7-647b-4188-9aea-6f564e93cfcd",
+    "rank": 159,
+    "score": 0.7676
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "03164be4-adba-4b8e-9563-af20054048fd",
+    "rank": 1,
+    "score": 173.3271
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+    "rank": 2,
+    "score": 152.9993
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+    "rank": 3,
+    "score": 131.3889
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+    "rank": 4,
+    "score": 103.2472
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "e46e9d4a-23d7-4b9e-95da-d9de737b5114",
+    "rank": 5,
+    "score": 86.0087
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+    "rank": 6,
+    "score": 55.6626
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "90c897ea-1eae-467c-8990-cc6d962d23c3",
+    "rank": 7,
+    "score": 35.4821
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "4c39fa1e-fb01-49fb-ba16-0bd3b6a531cf",
+    "rank": 8,
+    "score": 26.2763
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "411714a4-3469-4411-b106-05bbe33c5d59",
+    "rank": 9,
+    "score": 25.7149
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "eecf6522-b206-43bd-867b-64d1b44a1364",
+    "rank": 10,
+    "score": 24.2258
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+    "rank": 11,
+    "score": 22.0669
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "d7f59ef5-4e52-4c9e-9efb-b3f1c9df88b8",
+    "rank": 12,
+    "score": 20
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "1618b33f-1fd5-4d8c-9fef-14c588cb07b8",
+    "rank": 13,
+    "score": 19
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "6d40ac43-76b6-4072-b4c1-06d4bdd60d77",
+    "rank": 14,
+    "score": 17.4982
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "a1b3aa7b-3c84-4882-adb2-4346d1da65f8",
+    "rank": 15,
+    "score": 16.6597
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "a2503772-5769-4617-b767-8adae5e91ab6",
+    "rank": 16,
+    "score": 16.204
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "ed11f4c5-1ca1-4deb-8706-f819a3c6afc8",
+    "rank": 17,
+    "score": 15.1171
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "58450610-bf24-4c63-89c4-f89a7a6217c2",
+    "rank": 18,
+    "score": 14.5687
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "4a1d6e1a-c670-4966-976b-69e723b96ed4",
+    "rank": 19,
+    "score": 14.5122
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "431dc74e-a0d8-42cb-bf83-618e3f965004",
+    "rank": 20,
+    "score": 12.9058
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "37f3b847-3977-41b7-8c88-5620fe4369bd",
+    "rank": 21,
+    "score": 12.9003
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "ae12a23a-3bd3-4991-b971-9df285860c62",
+    "rank": 22,
+    "score": 11.149
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "4c726423-2ef4-49db-b54e-1808221d6939",
+    "rank": 24,
+    "score": 10.6117
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "34e95594-83a7-4790-a7fa-719a6395c34d",
+    "rank": 25,
+    "score": 10.2281
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "21132a5a-4ed5-4cab-aa91-1a1d8b8f7a21",
+    "rank": 26,
+    "score": 10.1798
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "254d44bc-efe6-4ced-a5a0-ee14b4b24bca",
+    "rank": 28,
+    "score": 9.9921
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "edf675f9-826e-4f6e-983f-c2de7fe0fc97",
+    "rank": 37,
+    "score": 7.8297
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "19bfbd26-766c-42d3-b639-0102286534c6",
+    "rank": 38,
+    "score": 7.7218
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "926f6000-3860-44b4-a480-b628f461ee79",
+    "rank": 39,
+    "score": 7.2767
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "9139c4da-06ce-448e-ba0a-905043161564",
+    "rank": 41,
+    "score": 6.9677
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "0aa68e0b-4245-44d4-8918-2d33a64bbbc8",
+    "rank": 42,
+    "score": 6.9059
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "255a8af6-1a6a-4ce0-a573-a720d6a8be09",
+    "rank": 43,
+    "score": 6.8431
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "fb6bd293-b878-49f3-86b6-7257c66db1ce",
+    "rank": 44,
+    "score": 6.8431
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "3bde6362-15a0-47d2-af50-02e152653993",
+    "rank": 48,
+    "score": 6.3914
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "033f9856-f00c-435a-96d6-0c3b3ae47fbc",
+    "rank": 49,
+    "score": 6.149
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "0a25a463-53a8-4f4f-9b4c-eb01f1744edd",
+    "rank": 54,
+    "score": 6
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "0dec5997-e8ce-4e12-89c1-6fbe6ab02025",
+    "rank": 81,
+    "score": 4.7087
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "89c6fc9d-2faf-4dee-9429-a96df8d15f0b",
+    "rank": 100,
+    "score": 3.8431
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "d581d68b-b191-4181-a40f-5e884b25fdff",
+    "rank": 102,
+    "score": 3.8431
+   },
+   {
+    "week_start": "2026-11-08",
+    "entity_id": "fa295dc7-647b-4188-9aea-6f564e93cfcd",
+    "rank": 226,
+    "score": 0.5117
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "03164be4-adba-4b8e-9563-af20054048fd",
+    "rank": 1,
+    "score": 154.9478
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+    "rank": 2,
+    "score": 134.6874
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+    "rank": 3,
+    "score": 114.672
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+    "rank": 4,
+    "score": 87.0807
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "e46e9d4a-23d7-4b9e-95da-d9de737b5114",
+    "rank": 5,
+    "score": 75.6568
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+    "rank": 6,
+    "score": 47.2522
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+    "rank": 7,
+    "score": 30.9523
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "4c39fa1e-fb01-49fb-ba16-0bd3b6a531cf",
+    "rank": 8,
+    "score": 23.7691
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "411714a4-3469-4411-b106-05bbe33c5d59",
+    "rank": 9,
+    "score": 21.0657
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "eecf6522-b206-43bd-867b-64d1b44a1364",
+    "rank": 10,
+    "score": 20.5739
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "6d40ac43-76b6-4072-b4c1-06d4bdd60d77",
+    "rank": 11,
+    "score": 19.9263
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "90c897ea-1eae-467c-8990-cc6d962d23c3",
+    "rank": 12,
+    "score": 18.2239
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "d581d68b-b191-4181-a40f-5e884b25fdff",
+    "rank": 13,
+    "score": 15.75
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "edf675f9-826e-4f6e-983f-c2de7fe0fc97",
+    "rank": 14,
+    "score": 14.1902
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "21132a5a-4ed5-4cab-aa91-1a1d8b8f7a21",
+    "rank": 15,
+    "score": 13.7899
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "58450610-bf24-4c63-89c4-f89a7a6217c2",
+    "rank": 16,
+    "score": 13.1309
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "ed11f4c5-1ca1-4deb-8706-f819a3c6afc8",
+    "rank": 17,
+    "score": 12.6829
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "a1b3aa7b-3c84-4882-adb2-4346d1da65f8",
+    "rank": 18,
+    "score": 12.4948
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "4c726423-2ef4-49db-b54e-1808221d6939",
+    "rank": 19,
+    "score": 12.4588
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "fb6bd293-b878-49f3-86b6-7257c66db1ce",
+    "rank": 20,
+    "score": 12.4049
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "3bde6362-15a0-47d2-af50-02e152653993",
+    "rank": 21,
+    "score": 11.9747
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "89c6fc9d-2faf-4dee-9429-a96df8d15f0b",
+    "rank": 23,
+    "score": 11.5293
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "d7f59ef5-4e52-4c9e-9efb-b3f1c9df88b8",
+    "rank": 24,
+    "score": 11.25
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "34e95594-83a7-4790-a7fa-719a6395c34d",
+    "rank": 26,
+    "score": 10.3796
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "0aa68e0b-4245-44d4-8918-2d33a64bbbc8",
+    "rank": 28,
+    "score": 9.9828
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "431dc74e-a0d8-42cb-bf83-618e3f965004",
+    "rank": 29,
+    "score": 9.6794
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "37f3b847-3977-41b7-8c88-5620fe4369bd",
+    "rank": 30,
+    "score": 9.6752
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "fa295dc7-647b-4188-9aea-6f564e93cfcd",
+    "rank": 32,
+    "score": 9.2127
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "926f6000-3860-44b4-a480-b628f461ee79",
+    "rank": 33,
+    "score": 8.9163
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "033f9856-f00c-435a-96d6-0c3b3ae47fbc",
+    "rank": 34,
+    "score": 8.6737
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "0a25a463-53a8-4f4f-9b4c-eb01f1744edd",
+    "rank": 44,
+    "score": 7.1487
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "1618b33f-1fd5-4d8c-9fef-14c588cb07b8",
+    "rank": 45,
+    "score": 6.75
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "19bfbd26-766c-42d3-b639-0102286534c6",
+    "rank": 52,
+    "score": 5.7913
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "4a1d6e1a-c670-4966-976b-69e723b96ed4",
+    "rank": 55,
+    "score": 5.1195
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "6306c798-5851-4ee2-b9a2-dd9df0c7c40a",
+    "rank": 56,
+    "score": 5.0799
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "ae12a23a-3bd3-4991-b971-9df285860c62",
+    "rank": 64,
+    "score": 4.6117
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "0c92ba0f-fd39-444a-826c-aed406e4520b",
+    "rank": 69,
+    "score": 4.5
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "a2503772-5769-4617-b767-8adae5e91ab6",
+    "rank": 81,
+    "score": 3.9533
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "0dec5997-e8ce-4e12-89c1-6fbe6ab02025",
+    "rank": 89,
+    "score": 3.5316
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "9139c4da-06ce-448e-ba0a-905043161564",
+    "rank": 98,
+    "score": 3.1168
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "3397bc53-d0c2-4f32-90db-b25732f549c9",
+    "rank": 102,
+    "score": 3.0465
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "255a8af6-1a6a-4ce0-a573-a720d6a8be09",
+    "rank": 132,
+    "score": 2.25
+   },
+   {
+    "week_start": "2026-11-15",
+    "entity_id": "254d44bc-efe6-4ced-a5a0-ee14b4b24bca",
+    "rank": 153,
+    "score": 1.7294
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "03164be4-adba-4b8e-9563-af20054048fd",
+    "rank": 1,
+    "score": 144.7103
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+    "rank": 2,
+    "score": 125.5299
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+    "rank": 3,
+    "score": 110.4197
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+    "rank": 4,
+    "score": 72.7818
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "e46e9d4a-23d7-4b9e-95da-d9de737b5114",
+    "rank": 5,
+    "score": 66.7367
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+    "rank": 6,
+    "score": 51.742
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+    "rank": 7,
+    "score": 35.7094
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "4c39fa1e-fb01-49fb-ba16-0bd3b6a531cf",
+    "rank": 8,
+    "score": 29.5605
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "6d40ac43-76b6-4072-b4c1-06d4bdd60d77",
+    "rank": 9,
+    "score": 22.1763
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "90c897ea-1eae-467c-8990-cc6d962d23c3",
+    "rank": 10,
+    "score": 21.8776
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "21132a5a-4ed5-4cab-aa91-1a1d8b8f7a21",
+    "rank": 11,
+    "score": 18.4009
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "411714a4-3469-4411-b106-05bbe33c5d59",
+    "rank": 12,
+    "score": 16.129
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "4c726423-2ef4-49db-b54e-1808221d6939",
+    "rank": 13,
+    "score": 14.8234
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "3bde6362-15a0-47d2-af50-02e152653993",
+    "rank": 14,
+    "score": 13.5488
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "033f9856-f00c-435a-96d6-0c3b3ae47fbc",
+    "rank": 15,
+    "score": 13.2854
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "89c6fc9d-2faf-4dee-9429-a96df8d15f0b",
+    "rank": 16,
+    "score": 13.2647
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "fb6bd293-b878-49f3-86b6-7257c66db1ce",
+    "rank": 17,
+    "score": 13.0921
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "0aa68e0b-4245-44d4-8918-2d33a64bbbc8",
+    "rank": 18,
+    "score": 12.1872
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "eecf6522-b206-43bd-867b-64d1b44a1364",
+    "rank": 19,
+    "score": 12.135
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "19bfbd26-766c-42d3-b639-0102286534c6",
+    "rank": 20,
+    "score": 11.5001
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "6306c798-5851-4ee2-b9a2-dd9df0c7c40a",
+    "rank": 21,
+    "score": 11.0799
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "d581d68b-b191-4181-a40f-5e884b25fdff",
+    "rank": 22,
+    "score": 11.0765
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "ed11f4c5-1ca1-4deb-8706-f819a3c6afc8",
+    "rank": 23,
+    "score": 9.9488
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "431dc74e-a0d8-42cb-bf83-618e3f965004",
+    "rank": 24,
+    "score": 9.5876
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "fa295dc7-647b-4188-9aea-6f564e93cfcd",
+    "rank": 25,
+    "score": 9.4797
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "edf675f9-826e-4f6e-983f-c2de7fe0fc97",
+    "rank": 26,
+    "score": 9.1127
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "58450610-bf24-4c63-89c4-f89a7a6217c2",
+    "rank": 27,
+    "score": 8.9088
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "926f6000-3860-44b4-a480-b628f461ee79",
+    "rank": 28,
+    "score": 8.7984
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "37f3b847-3977-41b7-8c88-5620fe4369bd",
+    "rank": 32,
+    "score": 7.8239
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "255a8af6-1a6a-4ce0-a573-a720d6a8be09",
+    "rank": 35,
+    "score": 7.3274
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "0c92ba0f-fd39-444a-826c-aed406e4520b",
+    "rank": 37,
+    "score": 7.1487
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "1618b33f-1fd5-4d8c-9fef-14c588cb07b8",
+    "rank": 39,
+    "score": 6.75
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "a1b3aa7b-3c84-4882-adb2-4346d1da65f8",
+    "rank": 43,
+    "score": 6.5053
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "254d44bc-efe6-4ced-a5a0-ee14b4b24bca",
+    "rank": 44,
+    "score": 6.4109
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "3397bc53-d0c2-4f32-90db-b25732f549c9",
+    "rank": 50,
+    "score": 5.8553
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "d7f59ef5-4e52-4c9e-9efb-b3f1c9df88b8",
+    "rank": 56,
+    "score": 5.25
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "4a1d6e1a-c670-4966-976b-69e723b96ed4",
+    "rank": 58,
+    "score": 5.1195
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "34e95594-83a7-4790-a7fa-719a6395c34d",
+    "rank": 84,
+    "score": 4.0648
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "a2503772-5769-4617-b767-8adae5e91ab6",
+    "rank": 89,
+    "score": 3.9533
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "0a25a463-53a8-4f4f-9b4c-eb01f1744edd",
+    "rank": 119,
+    "score": 2.6487
+   },
+   {
+    "week_start": "2026-11-22",
+    "entity_id": "9139c4da-06ce-448e-ba0a-905043161564",
+    "rank": 228,
+    "score": 0.4681
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "03164be4-adba-4b8e-9563-af20054048fd",
+    "rank": 1,
+    "score": 140.2943
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+    "rank": 2,
+    "score": 113.0743
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+    "rank": 3,
+    "score": 104.0198
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+    "rank": 4,
+    "score": 76.8308
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "e46e9d4a-23d7-4b9e-95da-d9de737b5114",
+    "rank": 5,
+    "score": 67.8698
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+    "rank": 6,
+    "score": 62.2786
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+    "rank": 7,
+    "score": 32.4405
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "19bfbd26-766c-42d3-b639-0102286534c6",
+    "rank": 8,
+    "score": 22.7118
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "411714a4-3469-4411-b106-05bbe33c5d59",
+    "rank": 9,
+    "score": 21.225
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "90c897ea-1eae-467c-8990-cc6d962d23c3",
+    "rank": 10,
+    "score": 20.5329
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "4c39fa1e-fb01-49fb-ba16-0bd3b6a531cf",
+    "rank": 11,
+    "score": 19.9153
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "033f9856-f00c-435a-96d6-0c3b3ae47fbc",
+    "rank": 12,
+    "score": 17.7202
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "21132a5a-4ed5-4cab-aa91-1a1d8b8f7a21",
+    "rank": 13,
+    "score": 15.2933
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "6d40ac43-76b6-4072-b4c1-06d4bdd60d77",
+    "rank": 14,
+    "score": 15.1456
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "d581d68b-b191-4181-a40f-5e884b25fdff",
+    "rank": 15,
+    "score": 14.5765
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "89c6fc9d-2faf-4dee-9429-a96df8d15f0b",
+    "rank": 16,
+    "score": 13.2627
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "eecf6522-b206-43bd-867b-64d1b44a1364",
+    "rank": 17,
+    "score": 12.135
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "4c726423-2ef4-49db-b54e-1808221d6939",
+    "rank": 18,
+    "score": 11.3646
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "926f6000-3860-44b4-a480-b628f461ee79",
+    "rank": 19,
+    "score": 11.2373
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "fb6bd293-b878-49f3-86b6-7257c66db1ce",
+    "rank": 20,
+    "score": 11.1208
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "6306c798-5851-4ee2-b9a2-dd9df0c7c40a",
+    "rank": 21,
+    "score": 11.0799
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "3bde6362-15a0-47d2-af50-02e152653993",
+    "rank": 22,
+    "score": 11.0196
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "3397bc53-d0c2-4f32-90db-b25732f549c9",
+    "rank": 23,
+    "score": 10.7507
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "fa295dc7-647b-4188-9aea-6f564e93cfcd",
+    "rank": 25,
+    "score": 9.579
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "255a8af6-1a6a-4ce0-a573-a720d6a8be09",
+    "rank": 26,
+    "score": 9.5415
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "0aa68e0b-4245-44d4-8918-2d33a64bbbc8",
+    "rank": 27,
+    "score": 9.5386
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "58450610-bf24-4c63-89c4-f89a7a6217c2",
+    "rank": 29,
+    "score": 8.9088
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "ed11f4c5-1ca1-4deb-8706-f819a3c6afc8",
+    "rank": 31,
+    "score": 8.764
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "37f3b847-3977-41b7-8c88-5620fe4369bd",
+    "rank": 33,
+    "score": 8.504
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "edf675f9-826e-4f6e-983f-c2de7fe0fc97",
+    "rank": 36,
+    "score": 7.4202
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "0c92ba0f-fd39-444a-826c-aed406e4520b",
+    "rank": 38,
+    "score": 7.1487
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "1618b33f-1fd5-4d8c-9fef-14c588cb07b8",
+    "rank": 39,
+    "score": 6.75
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "34e95594-83a7-4790-a7fa-719a6395c34d",
+    "rank": 46,
+    "score": 5.9056
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "4a1d6e1a-c670-4966-976b-69e723b96ed4",
+    "rank": 53,
+    "score": 5.1195
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "431dc74e-a0d8-42cb-bf83-618e3f965004",
+    "rank": 55,
+    "score": 5.0876
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "a2503772-5769-4617-b767-8adae5e91ab6",
+    "rank": 80,
+    "score": 3.9533
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "a1b3aa7b-3c84-4882-adb2-4346d1da65f8",
+    "rank": 92,
+    "score": 3.4588
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "254d44bc-efe6-4ced-a5a0-ee14b4b24bca",
+    "rank": 99,
+    "score": 3.121
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "0a25a463-53a8-4f4f-9b4c-eb01f1744edd",
+    "rank": 114,
+    "score": 2.6487
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "0dec5997-e8ce-4e12-89c1-6fbe6ab02025",
+    "rank": 169,
+    "score": 1.3451
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "9139c4da-06ce-448e-ba0a-905043161564",
+    "rank": 225,
+    "score": 0.4681
+   },
+   {
+    "week_start": "2026-11-29",
+    "entity_id": "d7f59ef5-4e52-4c9e-9efb-b3f1c9df88b8",
+    "rank": 235,
+    "score": 0.4414
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "03164be4-adba-4b8e-9563-af20054048fd",
+    "rank": 1,
+    "score": 132.0988
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+    "rank": 2,
+    "score": 107.6836
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+    "rank": 3,
+    "score": 92.5344
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+    "rank": 4,
+    "score": 71.1681
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "e46e9d4a-23d7-4b9e-95da-d9de737b5114",
+    "rank": 5,
+    "score": 63.3171
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+    "rank": 6,
+    "score": 61.4707
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+    "rank": 7,
+    "score": 39.0683
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "411714a4-3469-4411-b106-05bbe33c5d59",
+    "rank": 8,
+    "score": 23.1173
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "d581d68b-b191-4181-a40f-5e884b25fdff",
+    "rank": 9,
+    "score": 21.3039
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "033f9856-f00c-435a-96d6-0c3b3ae47fbc",
+    "rank": 10,
+    "score": 18.5008
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "19bfbd26-766c-42d3-b639-0102286534c6",
+    "rank": 11,
+    "score": 18.1204
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "21132a5a-4ed5-4cab-aa91-1a1d8b8f7a21",
+    "rank": 12,
+    "score": 17.0069
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "fa295dc7-647b-4188-9aea-6f564e93cfcd",
+    "rank": 13,
+    "score": 15.491
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "6d40ac43-76b6-4072-b4c1-06d4bdd60d77",
+    "rank": 14,
+    "score": 15.3457
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "89c6fc9d-2faf-4dee-9429-a96df8d15f0b",
+    "rank": 15,
+    "score": 13.2235
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "90c897ea-1eae-467c-8990-cc6d962d23c3",
+    "rank": 16,
+    "score": 11.851
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "3bde6362-15a0-47d2-af50-02e152653993",
+    "rank": 17,
+    "score": 11.3678
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "3397bc53-d0c2-4f32-90db-b25732f549c9",
+    "rank": 18,
+    "score": 11.3479
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "fb6bd293-b878-49f3-86b6-7257c66db1ce",
+    "rank": 19,
+    "score": 11.1984
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "6306c798-5851-4ee2-b9a2-dd9df0c7c40a",
+    "rank": 20,
+    "score": 11.0539
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "eecf6522-b206-43bd-867b-64d1b44a1364",
+    "rank": 21,
+    "score": 11.0539
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "0c92ba0f-fd39-444a-826c-aed406e4520b",
+    "rank": 22,
+    "score": 10.7615
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "4c39fa1e-fb01-49fb-ba16-0bd3b6a531cf",
+    "rank": 25,
+    "score": 10.1918
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "0aa68e0b-4245-44d4-8918-2d33a64bbbc8",
+    "rank": 26,
+    "score": 10.0685
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "926f6000-3860-44b4-a480-b628f461ee79",
+    "rank": 29,
+    "score": 8.8967
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "37f3b847-3977-41b7-8c88-5620fe4369bd",
+    "rank": 30,
+    "score": 8.3351
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "edf675f9-826e-4f6e-983f-c2de7fe0fc97",
+    "rank": 32,
+    "score": 7.7544
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "ed11f4c5-1ca1-4deb-8706-f819a3c6afc8",
+    "rank": 34,
+    "score": 7.5372
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "4c726423-2ef4-49db-b54e-1808221d6939",
+    "rank": 37,
+    "score": 7.2459
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "255a8af6-1a6a-4ce0-a573-a720d6a8be09",
+    "rank": 41,
+    "score": 6.708
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "58450610-bf24-4c63-89c4-f89a7a6217c2",
+    "rank": 68,
+    "score": 4.6536
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "34e95594-83a7-4790-a7fa-719a6395c34d",
+    "rank": 75,
+    "score": 4.4174
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "0a25a463-53a8-4f4f-9b4c-eb01f1744edd",
+    "rank": 100,
+    "score": 2.7958
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "431dc74e-a0d8-42cb-bf83-618e3f965004",
+    "rank": 108,
+    "score": 2.5744
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "254d44bc-efe6-4ced-a5a0-ee14b4b24bca",
+    "rank": 110,
+    "score": 2.4968
+   },
+   {
+    "week_start": "2026-12-06",
+    "entity_id": "0dec5997-e8ce-4e12-89c1-6fbe6ab02025",
+    "rank": 141,
+    "score": 1.5372
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "03164be4-adba-4b8e-9563-af20054048fd",
+    "rank": 1,
+    "score": 144.0492
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+    "rank": 2,
+    "score": 115.949
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+    "rank": 3,
+    "score": 102.0029
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+    "rank": 4,
+    "score": 82.3731
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+    "rank": 5,
+    "score": 69.4376
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "e46e9d4a-23d7-4b9e-95da-d9de737b5114",
+    "rank": 6,
+    "score": 67.271
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+    "rank": 7,
+    "score": 40.3337
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "19bfbd26-766c-42d3-b639-0102286534c6",
+    "rank": 8,
+    "score": 30.0416
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "411714a4-3469-4411-b106-05bbe33c5d59",
+    "rank": 9,
+    "score": 26.333
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "033f9856-f00c-435a-96d6-0c3b3ae47fbc",
+    "rank": 10,
+    "score": 18.5008
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "d581d68b-b191-4181-a40f-5e884b25fdff",
+    "rank": 11,
+    "score": 17.3039
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "fa295dc7-647b-4188-9aea-6f564e93cfcd",
+    "rank": 12,
+    "score": 16.7876
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "90c897ea-1eae-467c-8990-cc6d962d23c3",
+    "rank": 13,
+    "score": 14.7934
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "255a8af6-1a6a-4ce0-a573-a720d6a8be09",
+    "rank": 14,
+    "score": 14.5325
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "21132a5a-4ed5-4cab-aa91-1a1d8b8f7a21",
+    "rank": 15,
+    "score": 13.9604
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "89c6fc9d-2faf-4dee-9429-a96df8d15f0b",
+    "rank": 16,
+    "score": 12.8569
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "37f3b847-3977-41b7-8c88-5620fe4369bd",
+    "rank": 17,
+    "score": 11.9861
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "eecf6522-b206-43bd-867b-64d1b44a1364",
+    "rank": 18,
+    "score": 11.0539
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "fb6bd293-b878-49f3-86b6-7257c66db1ce",
+    "rank": 19,
+    "score": 10.9872
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "6d40ac43-76b6-4072-b4c1-06d4bdd60d77",
+    "rank": 20,
+    "score": 10.8364
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "0c92ba0f-fd39-444a-826c-aed406e4520b",
+    "rank": 21,
+    "score": 10.7615
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "3bde6362-15a0-47d2-af50-02e152653993",
+    "rank": 22,
+    "score": 10.4482
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "0dec5997-e8ce-4e12-89c1-6fbe6ab02025",
+    "rank": 25,
+    "score": 9.7872
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "6306c798-5851-4ee2-b9a2-dd9df0c7c40a",
+    "rank": 26,
+    "score": 9.3245
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "edf675f9-826e-4f6e-983f-c2de7fe0fc97",
+    "rank": 29,
+    "score": 8.3302
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "3397bc53-d0c2-4f32-90db-b25732f549c9",
+    "rank": 30,
+    "score": 8.1321
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "ed11f4c5-1ca1-4deb-8706-f819a3c6afc8",
+    "rank": 31,
+    "score": 8
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "0aa68e0b-4245-44d4-8918-2d33a64bbbc8",
+    "rank": 33,
+    "score": 7.9631
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "34e95594-83a7-4790-a7fa-719a6395c34d",
+    "rank": 35,
+    "score": 7.5121
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "4c39fa1e-fb01-49fb-ba16-0bd3b6a531cf",
+    "rank": 51,
+    "score": 5.9606
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "926f6000-3860-44b4-a480-b628f461ee79",
+    "rank": 56,
+    "score": 5.2457
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "431dc74e-a0d8-42cb-bf83-618e3f965004",
+    "rank": 58,
+    "score": 5.005
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "254d44bc-efe6-4ced-a5a0-ee14b4b24bca",
+    "rank": 68,
+    "score": 4.7463
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "a1b3aa7b-3c84-4882-adb2-4346d1da65f8",
+    "rank": 99,
+    "score": 2.6713
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "0a25a463-53a8-4f4f-9b4c-eb01f1744edd",
+    "rank": 107,
+    "score": 2.4959
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "4c726423-2ef4-49db-b54e-1808221d6939",
+    "rank": 110,
+    "score": 2.4959
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "ae12a23a-3bd3-4991-b971-9df285860c62",
+    "rank": 112,
+    "score": 2.4306
+   },
+   {
+    "week_start": "2026-12-13",
+    "entity_id": "58450610-bf24-4c63-89c4-f89a7a6217c2",
+    "rank": 117,
+    "score": 2.3268
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "03164be4-adba-4b8e-9563-af20054048fd",
+    "rank": 1,
+    "score": 154.7853
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+    "rank": 2,
+    "score": 129.0996
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+    "rank": 3,
+    "score": 106.6115
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+    "rank": 4,
+    "score": 97.294
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "e46e9d4a-23d7-4b9e-95da-d9de737b5114",
+    "rank": 5,
+    "score": 72.7861
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+    "rank": 6,
+    "score": 64.201
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+    "rank": 7,
+    "score": 30.3617
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "19bfbd26-766c-42d3-b639-0102286534c6",
+    "rank": 8,
+    "score": 24.1407
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "411714a4-3469-4411-b106-05bbe33c5d59",
+    "rank": 9,
+    "score": 23.1992
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "d581d68b-b191-4181-a40f-5e884b25fdff",
+    "rank": 10,
+    "score": 21.381
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "033f9856-f00c-435a-96d6-0c3b3ae47fbc",
+    "rank": 11,
+    "score": 19.9469
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "fa295dc7-647b-4188-9aea-6f564e93cfcd",
+    "rank": 12,
+    "score": 19.3462
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "255a8af6-1a6a-4ce0-a573-a720d6a8be09",
+    "rank": 13,
+    "score": 18.824
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "90c897ea-1eae-467c-8990-cc6d962d23c3",
+    "rank": 14,
+    "score": 16.652
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "eecf6522-b206-43bd-867b-64d1b44a1364",
+    "rank": 15,
+    "score": 15.8578
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "34e95594-83a7-4790-a7fa-719a6395c34d",
+    "rank": 16,
+    "score": 10.7278
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "edf675f9-826e-4f6e-983f-c2de7fe0fc97",
+    "rank": 17,
+    "score": 10.2897
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "ed11f4c5-1ca1-4deb-8706-f819a3c6afc8",
+    "rank": 18,
+    "score": 10
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "0dec5997-e8ce-4e12-89c1-6fbe6ab02025",
+    "rank": 19,
+    "score": 9.7872
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "21132a5a-4ed5-4cab-aa91-1a1d8b8f7a21",
+    "rank": 20,
+    "score": 9.2516
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "37f3b847-3977-41b7-8c88-5620fe4369bd",
+    "rank": 21,
+    "score": 9.1903
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "89c6fc9d-2faf-4dee-9429-a96df8d15f0b",
+    "rank": 22,
+    "score": 8.8569
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "3bde6362-15a0-47d2-af50-02e152653993",
+    "rank": 24,
+    "score": 8.1396
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "0c92ba0f-fd39-444a-826c-aed406e4520b",
+    "rank": 26,
+    "score": 7.9657
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "fb6bd293-b878-49f3-86b6-7257c66db1ce",
+    "rank": 27,
+    "score": 7.9127
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "6d40ac43-76b6-4072-b4c1-06d4bdd60d77",
+    "rank": 29,
+    "score": 7.7416
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "0aa68e0b-4245-44d4-8918-2d33a64bbbc8",
+    "rank": 47,
+    "score": 5.6362
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "3397bc53-d0c2-4f32-90db-b25732f549c9",
+    "rank": 50,
+    "score": 5.1672
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "ae12a23a-3bd3-4991-b971-9df285860c62",
+    "rank": 58,
+    "score": 4.7575
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "6306c798-5851-4ee2-b9a2-dd9df0c7c40a",
+    "rank": 94,
+    "score": 3.0745
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "58450610-bf24-4c63-89c4-f89a7a6217c2",
+    "rank": 113,
+    "score": 2.6713
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "a1b3aa7b-3c84-4882-adb2-4346d1da65f8",
+    "rank": 114,
+    "score": 2.6713
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "926f6000-3860-44b4-a480-b628f461ee79",
+    "rank": 121,
+    "score": 2.5744
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "0a25a463-53a8-4f4f-9b4c-eb01f1744edd",
+    "rank": 124,
+    "score": 2.4959
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "431dc74e-a0d8-42cb-bf83-618e3f965004",
+    "rank": 126,
+    "score": 2.4306
+   },
+   {
+    "week_start": "2026-12-20",
+    "entity_id": "254d44bc-efe6-4ced-a5a0-ee14b4b24bca",
+    "rank": 142,
+    "score": 2.2495
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "03164be4-adba-4b8e-9563-af20054048fd",
+    "rank": 1,
+    "score": 152.079
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+    "rank": 2,
+    "score": 127.4914
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+    "rank": 3,
+    "score": 107.7383
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+    "rank": 4,
+    "score": 104.948
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "e46e9d4a-23d7-4b9e-95da-d9de737b5114",
+    "rank": 5,
+    "score": 74.1408
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+    "rank": 6,
+    "score": 69.6953
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+    "rank": 7,
+    "score": 31.4659
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "d581d68b-b191-4181-a40f-5e884b25fdff",
+    "rank": 8,
+    "score": 27.131
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "411714a4-3469-4411-b106-05bbe33c5d59",
+    "rank": 9,
+    "score": 26.3306
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "19bfbd26-766c-42d3-b639-0102286534c6",
+    "rank": 10,
+    "score": 22.822
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "fa295dc7-647b-4188-9aea-6f564e93cfcd",
+    "rank": 11,
+    "score": 22.5619
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "255a8af6-1a6a-4ce0-a573-a720d6a8be09",
+    "rank": 12,
+    "score": 22.475
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "90c897ea-1eae-467c-8990-cc6d962d23c3",
+    "rank": 13,
+    "score": 16.7795
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "eecf6522-b206-43bd-867b-64d1b44a1364",
+    "rank": 14,
+    "score": 15.8578
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "3bde6362-15a0-47d2-af50-02e152653993",
+    "rank": 15,
+    "score": 15.1748
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "ed11f4c5-1ca1-4deb-8706-f819a3c6afc8",
+    "rank": 16,
+    "score": 12
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "34e95594-83a7-4790-a7fa-719a6395c34d",
+    "rank": 17,
+    "score": 11.4432
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "0c92ba0f-fd39-444a-826c-aed406e4520b",
+    "rank": 18,
+    "score": 10.9306
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "21132a5a-4ed5-4cab-aa91-1a1d8b8f7a21",
+    "rank": 19,
+    "score": 10.7749
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "033f9856-f00c-435a-96d6-0c3b3ae47fbc",
+    "rank": 20,
+    "score": 10.4812
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "edf675f9-826e-4f6e-983f-c2de7fe0fc97",
+    "rank": 21,
+    "score": 10.2897
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "37f3b847-3977-41b7-8c88-5620fe4369bd",
+    "rank": 22,
+    "score": 9.8763
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "0dec5997-e8ce-4e12-89c1-6fbe6ab02025",
+    "rank": 25,
+    "score": 9.604
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "89c6fc9d-2faf-4dee-9429-a96df8d15f0b",
+    "rank": 29,
+    "score": 8.8569
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "fb6bd293-b878-49f3-86b6-7257c66db1ce",
+    "rank": 34,
+    "score": 7.9127
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "6d40ac43-76b6-4072-b4c1-06d4bdd60d77",
+    "rank": 36,
+    "score": 7.7416
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "ae12a23a-3bd3-4991-b971-9df285860c62",
+    "rank": 40,
+    "score": 6.9707
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "0aa68e0b-4245-44d4-8918-2d33a64bbbc8",
+    "rank": 49,
+    "score": 5.6362
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "4c39fa1e-fb01-49fb-ba16-0bd3b6a531cf",
+    "rank": 51,
+    "score": 5.4245
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "4c726423-2ef4-49db-b54e-1808221d6939",
+    "rank": 75,
+    "score": 3.651
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "6306c798-5851-4ee2-b9a2-dd9df0c7c40a",
+    "rank": 92,
+    "score": 3.0745
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "58450610-bf24-4c63-89c4-f89a7a6217c2",
+    "rank": 110,
+    "score": 2.6713
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "a1b3aa7b-3c84-4882-adb2-4346d1da65f8",
+    "rank": 111,
+    "score": 2.6713
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "0a25a463-53a8-4f4f-9b4c-eb01f1744edd",
+    "rank": 118,
+    "score": 2.4959
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "431dc74e-a0d8-42cb-bf83-618e3f965004",
+    "rank": 121,
+    "score": 2.4306
+   },
+   {
+    "week_start": "2026-12-27",
+    "entity_id": "254d44bc-efe6-4ced-a5a0-ee14b4b24bca",
+    "rank": 135,
+    "score": 2.2495
+   }
+  ],
+  "methodology": [
+   "4.0",
+   "4.2",
+   "4.2",
+   "4.3",
+   "4.3",
+   "4.3",
+   "7.0",
+   "7.1",
+   "7.2",
+   "7.3"
+  ]
+ },
+ "matrix": {
+  "window": {
+   "from_week": "2026-12-06",
+   "to_week": "2026-12-27"
+  },
+  "surfaces": [
+   {
+    "model_id": "openai/gpt-6-luna",
+    "name": "GPT-6 Luna",
+    "role": "scored",
+    "weight": 25
+   },
+   {
+    "model_id": "serpapi/naver-ai-overview",
+    "name": "Naver AI Briefing",
+    "role": "scored",
+    "weight": 23
+   },
+   {
+    "model_id": "anthropic/claude-haiku-5.5",
+    "name": "Claude Haiku 5.5",
+    "role": "scored",
+    "weight": 19
+   },
+   {
+    "model_id": "google/gemini-3.5-flash-lite",
+    "name": "Gemini 3.5 Flash-Lite",
+    "role": "scored",
+    "weight": 16
+   },
+   {
+    "model_id": "serpapi/google-ai-overview",
+    "name": "Google AI Overviews",
+    "role": "scored",
+    "weight": 9
+   },
+   {
+    "model_id": "serpapi/naver-ai-mode",
+    "name": "Naver AI Tab",
+    "role": "scored",
+    "weight": 8
+   }
+  ],
+  "rows": [
+   {
+    "id": "03164be4-adba-4b8e-9563-af20054048fd",
+    "slug": "phonak",
+    "name": "Phonak",
+    "rank": 1,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 5
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 8
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 5
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 14
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 7
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 39
+    }
+   },
+   {
+    "id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+    "slug": "oticon",
+    "name": "Oticon",
+    "rank": 2,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 5
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 8
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 5
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 14
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 6
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 3
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 41
+    }
+   },
+   {
+    "id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+    "slug": "signia",
+    "name": "Signia",
+    "rank": 3,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 5
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 7
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 4
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 13
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 7
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 3
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 39
+    }
+   },
+   {
+    "id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+    "slug": "starkey",
+    "name": "Starkey",
+    "rank": 4,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 5
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 7
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 5
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 14
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 7
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 3
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 41
+    }
+   },
+   {
+    "id": "e46e9d4a-23d7-4b9e-95da-d9de737b5114",
+    "slug": "widex",
+    "name": "Widex",
+    "rank": 5,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 5
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 5
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 4
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 8
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 7
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 29
+    }
+   },
+   {
+    "id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+    "slug": "벨톤",
+    "name": "벨톤",
+    "rank": 6,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 3
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 4
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 5
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 9
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 7
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 1
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 29
+    }
+   },
+   {
+    "id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+    "slug": "인텐트",
+    "name": "인텐트",
+    "rank": 7,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 3
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 2
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 4
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 11
+    }
+   },
+   {
+    "id": "d581d68b-b191-4181-a40f-5e884b25fdff",
+    "slug": "포낙-오데오-l30-r",
+    "name": "포낙 오데오 L30-R",
+    "rank": 8,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 3
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 6
+    }
+   },
+   {
+    "id": "411714a4-3469-4411-b106-05bbe33c5d59",
+    "slug": "시그니아-실크-c-g-ix",
+    "name": "시그니아 실크 C&G IX",
+    "rank": 9,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 4
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 2
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 7
+    }
+   },
+   {
+    "id": "19bfbd26-766c-42d3-b639-0102286534c6",
+    "slug": "포낙-인피니오-스피어-계열",
+    "name": "포낙 인피니오 스피어 계열",
+    "rank": 10,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 3
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 3
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 7
+    }
+   },
+   {
+    "id": "fa295dc7-647b-4188-9aea-6f564e93cfcd",
+    "slug": "오티콘-f300",
+    "name": "오티콘 F300",
+    "rank": 11,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 5
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 2
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 8
+    }
+   },
+   {
+    "id": "255a8af6-1a6a-4ce0-a573-a720d6a8be09",
+    "slug": "포낙-루미티-l30",
+    "name": "포낙 루미티 L30",
+    "rank": 12,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 3
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 3
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 6
+    }
+   },
+   {
+    "id": "90c897ea-1eae-467c-8990-cc6d962d23c3",
+    "slug": "리사운드",
+    "name": "리사운드",
+    "rank": 13,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 3
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 5
+    }
+   },
+   {
+    "id": "eecf6522-b206-43bd-867b-64d1b44a1364",
+    "slug": "signia-insio-ix-iic",
+    "name": "Signia Insio IX IIC",
+    "rank": 14,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 3
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 3
+    }
+   },
+   {
+    "id": "3bde6362-15a0-47d2-af50-02e152653993",
+    "slug": "국민건강보험공단",
+    "name": "국민건강보험공단",
+    "rank": 15,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 6
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 9
+    }
+   },
+   {
+    "id": "ed11f4c5-1ca1-4deb-8706-f819a3c6afc8",
+    "slug": "피스넷-히어링",
+    "name": "피스넷 히어링",
+    "rank": 16,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 6
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 6
+    }
+   },
+   {
+    "id": "34e95594-83a7-4790-a7fa-719a6395c34d",
+    "slug": "스타키-제네시스-ai-16",
+    "name": "스타키 제네시스 AI 16",
+    "rank": 17,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 3
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 4
+    }
+   },
+   {
+    "id": "0c92ba0f-fd39-444a-826c-aed406e4520b",
+    "slug": "오티콘-베릿-verit",
+    "name": "오티콘 베릿(Verit)",
+    "rank": 18,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 3
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 3
+    }
+   },
+   {
+    "id": "21132a5a-4ed5-4cab-aa91-1a1d8b8f7a21",
+    "slug": "오티콘-f400-oticon",
+    "name": "오티콘 F400 (Oticon)",
+    "rank": 19,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 3
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 1
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 5
+    }
+   },
+   {
+    "id": "033f9856-f00c-435a-96d6-0c3b3ae47fbc",
+    "slug": "own-si-iic",
+    "name": "Own SI IIC",
+    "rank": 20,
+    "pinned": false,
+    "cells": [
+     {
+      "model_id": "openai/gpt-6-luna",
+      "trials": 16,
+      "mentions": 2
+     },
+     {
+      "model_id": "serpapi/naver-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/google-ai-overview",
+      "trials": 16,
+      "mentions": 0
+     },
+     {
+      "model_id": "serpapi/naver-ai-mode",
+      "trials": 16,
+      "mentions": 0
+     }
+    ],
+    "total": {
+     "trials": 96,
+     "mentions": 2
+    }
+   }
+  ]
+ },
+ "models": [
+  {
+   "model_id": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "weight": 25
+  },
+  {
+   "model_id": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "weight": 23
+  },
+  {
+   "model_id": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "weight": 19
+  },
+  {
+   "model_id": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "weight": 16
+  },
+  {
+   "model_id": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "weight": 9
+  },
+  {
+   "model_id": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "weight": 8
+  }
+ ]
+}

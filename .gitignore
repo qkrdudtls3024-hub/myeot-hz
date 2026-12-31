@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+_demo_audio.wav
+_demo_silent.mp4
+frames_check/
+ref/raw/
+work/

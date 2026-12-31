@@ -1,0 +1,160 @@
+{
+ "questions": 4,
+ "answers_total": 24,
+ "answers_ok": 24,
+ "hearing_test_answers": 14,
+ "hearing_test_times": 25,
+ "hz_answers": 0,
+ "hz_times": 0,
+ "db_answers": 1,
+ "db_times": 2,
+ "subsidy_answers": 11,
+ "subsidy_times": 19,
+ "amount_117_131_answers": 4,
+ "amount_117_131_times": 6,
+ "price_manwon_answers": 7,
+ "price_manwon_times": 24,
+ "fitting_answers": 15,
+ "fitting_times": 31,
+ "trial_answers": 9,
+ "trial_times": 24,
+ "battery_answers": 20,
+ "battery_times": 125,
+ "brand_phonak_answers": 17,
+ "brand_phonak_times": 45,
+ "brand_oticon_answers": 17,
+ "brand_oticon_times": 46,
+ "brand_signia_answers": 19,
+ "brand_signia_times": 47,
+ "brand_starkey_answers": 14,
+ "brand_starkey_times": 35,
+ "brand_widex_answers": 8,
+ "brand_widex_times": 17,
+ "brand_beltone_answers": 9,
+ "brand_beltone_times": 18,
+ "brand_resound_answers": 3,
+ "brand_resound_times": 5,
+ "brand_pisenet_answers": 3,
+ "brand_pisenet_times": 18,
+ "tv_answers": 5,
+ "tv_times": 5,
+ "parent_answers": 9,
+ "parent_times": 41,
+ "test_answers_without_hz": 14,
+ "test_answers_without_number": 13,
+ "per_model": {
+  "Claude Haiku 5.5": {
+   "answers": 4,
+   "hearing_test": 4,
+   "hz": 0
+  },
+  "Gemini 3.5 Flash-Lite": {
+   "answers": 4,
+   "hearing_test": 2,
+   "hz": 0
+  },
+  "GPT-6 Luna": {
+   "answers": 4,
+   "hearing_test": 4,
+   "hz": 0
+  },
+  "Google AI Overviews": {
+   "answers": 4,
+   "hearing_test": 1,
+   "hz": 0
+  },
+  "Naver AI Tab": {
+   "answers": 4,
+   "hearing_test": 1,
+   "hz": 0
+  },
+  "Naver AI Briefing": {
+   "answers": 4,
+   "hearing_test": 2,
+   "hz": 0
+  }
+ },
+ "per_question": {
+  "health-hearing-best-general": {
+   "answers": 6,
+   "hearing_test": 4
+  },
+  "health-hearing-best-general-2": {
+   "answers": 6,
+   "hearing_test": 5
+  },
+  "health-hearing-best-general-3": {
+   "answers": 6,
+   "hearing_test": 3
+  },
+  "health-hearing-transactional-general": {
+   "answers": 6,
+   "hearing_test": 2
+  }
+ },
+ "top4_same_10weeks": true,
+ "week_start": "2026-12-27",
+ "previous_week": "2026-12-20",
+ "methodology_version": "7.3",
+ "brands_total": 193,
+ "ranking_1": {
+  "id": "03164be4-adba-4b8e-9563-af20054048fd",
+  "slug": "phonak",
+  "name": "Phonak",
+  "rank": 1,
+  "score": 152.079,
+  "previous_rank": 1
+ },
+ "ranking_top10": [
+  [
+   1,
+   "Phonak",
+   1
+  ],
+  [
+   2,
+   "Oticon",
+   2
+  ],
+  [
+   3,
+   "Signia",
+   3
+  ],
+  [
+   4,
+   "Starkey",
+   4
+  ],
+  [
+   5,
+   "Widex",
+   5
+  ],
+  [
+   6,
+   "벨톤",
+   6
+  ],
+  [
+   7,
+   "인텐트",
+   7
+  ],
+  [
+   8,
+   "포낙 오데오 L30-R",
+   10
+  ],
+  [
+   9,
+   "시그니아 실크 C&G IX",
+   9
+  ],
+  [
+   10,
+   "포낙 인피니오 스피어 계열",
+   8
+  ]
+ ]
+}

@@ -1,0 +1,125 @@
+# 몇 헤르츠 — AI가 1위로 뽑은 보청기, 부모님은 몇 Hz부터 안 들리는가
+
+- **사이트**: https://myeot-hz.deed.page/
+- **시연 영상**: https://myeot-hz.deed.page/demo.mp4 (88초 · 1280×720 · H.264 · 소리 포함)
+- **데이터 출처**: GenRank.com API v2 · **2026-12-27 측정 주** · 방법론 7.3 · 한국 지수(language=ko)
+- **GenRank.com 보청기 카테고리**: https://www.genrank.com/ko-kr/c/products-health-hearing
+
+> 부모님 댁 TV 볼륨이 커진 걸 느낀 자녀가, 보청기를 알아보기 전날 밤에 엽니다.
+> 이어폰을 끼고 [검사 시작]을 누르면 폰이 4,000 Hz부터 20,000 Hz까지 고음을 하나씩 올려 보내고,
+> 마지막으로 들린 곳(고음 한계)을 알려 줍니다. 그 아래엔 AI 6곳이 ‘보청기’를 추천한 답 24편에서 센 숫자가 있습니다.
+
+![홈](docs/screens/01-home.jpg)
+
+## 무엇을 하는 서비스인가
+
+1. **폰이 청력검사기가 됩니다 (Web Audio).** 4,000 · 8,000 · 10,000 · 12,000 · 14,000 · 16,000 · 18,000 · 20,000 Hz 사인파를 1.5초씩 들려주고, [들려요]/[안 들려요]로 고음 한계를 찾습니다. 처음 ‘안 들려요’는 같은 소리를 한 번 더 들려주고 확인합니다. 소리는 8개·1분, 서버로 보내는 값은 없습니다.
+2. **결과**: 고음 한계 Hz, 참고 구간(성인 645명 연구의 60 dB 중앙값), 주파수별 들림 표, 주파수별 결과를 담은 **상담 카드 인쇄**, **부모님께 보내기**(`?from=12000` — 받은 분이 자기 폰에서 검사하면 두 한계를 나란히), **3개월 뒤 다시(.ics)**, 결과 주소 `/hz/12000/`.
+3. **AI 6곳의 답 24편에서 찾은 숫자** (아래 참고)와 **GenRank.com 보청기 순위 1~40위**(브랜드별 페이지 40개), 질문 4개의 AI 답 전문(인용 포함), ‘어느 AI가 이름을 불렀나’(matrix).
+
+| 화면 | 파일 |
+|---|---|
+| 홈(검사 패널·발견 숫자) | `docs/screens/01-home.jpg` |
+| 검사 중(8,000 Hz) | `docs/screens/02-test-8000hz.jpg` |
+| 결과(12,000 Hz) | `docs/screens/03-result.jpg` |
+| 결과 뒤 할 일(보내기·상담 카드·.ics) | `docs/screens/04-result-actions.jpg` |
+| 발견 숫자 | `docs/screens/05-findings.jpg` |
+| 순위·카테고리·질문 | `docs/screens/06-ranking.jpg`, `07-category.jpg`, `08-question.jpg` |
+| 결과 주소 `/hz/12000/` | `docs/screens/09-hz-12000.jpg` |
+| 받은 사람 화면(`?from=8000`) | `docs/screens/10-from-parent.jpg` |
+| 느림·실패 안내(`?state=error`) | `docs/screens/11-state-error.jpg` |
+| **휴대전화 390×844 실제 화면** | `docs/screens/12-mobile-390.png` (실크롬 390px 캡처 · `/mobile/` iframe) |
+
+## 데이터에서 찾은 것 (2026-12-27 주 · GenRank.com)
+
+‘보청기’ 질문 4개 × AI 6곳 = **답 24편** 전부에서 정규식으로 센 값입니다. 계산은 `scripts/fetch.py`, 결과는 `data/discovery.json`.
+
+- **14편(25번)** 이 ‘청력검사’(또는 ‘청각검사’)를 말합니다.
+  - AI별: Claude Haiku 5.5 4/4 · GPT-6 Luna 4/4 · Gemini 3.5 Flash-Lite 2/4 · Naver AI Briefing 2/4 · Google AI Overviews 1/4 · Naver AI Tab 1/4
+  - 질문별: 보청기 브랜드 순위 4/6 · 부모님께 해드리기 좋은 보청기 5/6 · 티 안 나는 초소형 보청기 3/6 · 가성비 좋은 충전식 보청기 2/6
+- **0편** 이 **Hz·kHz 숫자**를 말합니다. dB 숫자를 말한 답은 1편(‘경도 26~40 dB’).
+- **11편** 이 보조금·지원금·급여를 말하고, 그중 **4편**이 ‘117만 9천 원’~‘131만 원’을 숫자로 적습니다.
+- **7편** 이 가격을 ‘만 원’으로 적습니다(포낙 루미티 L30 약 99만 원, 오티콘 F300 약 99만 원, 스타키 제네시스 AI 16 약 98만 원, 한쪽 기준).
+- 순위: **1 Phonak · 2 Oticon · 3 Signia · 4 Starkey · 5 Widex · 6 벨톤** (193개 중 상위). **1~4위는 2026-10-25 주부터 10주 동안 한 번도 자리가 바뀌지 않았습니다.** 국민건강보험공단이 지난주 24위 → 이번 주 15위(보조금 기관이 브랜드처럼 오릅니다). 시그니아 퓨어 C&G 3AX 145위 → 28위.
+
+## 쓴 GenRank.com API v2 경로와 쓰임
+
+| 경로 | 쓰는 곳 |
+|---|---|
+| `GET /api/v2/runs?language=ko&weeks=8` | 최신 완료 측정 주 확인 (2026-12-27) |
+| `GET /api/v2/categories/products-health-hearing` | 카테고리 정보(브랜드 193·질문 4) |
+| `GET /api/v2/categories/products-health-hearing/rankings?limit=100` | 순위 40위까지 · 지난주 순위 |
+| `GET /api/v2/categories/products-health-hearing/history?weeks=10&top=20` | 10주 순위 · 방법론 버전 |
+| `GET /api/v2/categories/products-health-hearing/questions?limit=20` | 질문 4개 |
+| `GET /api/v2/categories/products-health-hearing/matrix?limit=20` | AI별 언급 수(최근 4주 96번 답) |
+| `GET /api/v2/questions/results?slugs=…` | 질문 4개의 답 24편 원문 · 인용 · 개체 |
+
+- 모든 응답은 `data/snapshot.json` · `data/answers.json` 에 그대로 저장하고, 화면은 빌드 때 이 파일만 읽습니다(방문자 브라우저는 GenRank.com API를 호출하지 않습니다).
+- 데이터를 보여 주는 곳마다 측정 주(`2026-12-27 주`)를 적고, 질문·브랜드·카테고리 옆에 GenRank.com 원문 링크(질문 `/ko-kr/q/{slug}`, 브랜드 `/ko-kr/e/{slug}`, 카테고리 `/ko-kr/c/products-health-hearing`)를 답니다.
+- 순위는 GenRank.com이 AI 6곳의 답변에 이름이 나온 정도로 계산한 값이며 품질·판매량 순위가 아니라고 화면에 적습니다. 출처 표기: `출처: GenRank.com`(이용약관 3조).
+
+## 실행 방법
+
+Node.js 없이 **Python 3.10+** 만 씁니다. 화면에 들어 있는 데이터는 저장된 스냅샷이라 **키 없이도** 빌드됩니다.
+
+```bash
+# 1) (선택) 새 측정 주 받기 — 키는 환경변수로만
+GENRANK_API_KEY=grk_... python3 scripts/fetch.py      # data/*.json 갱신 (분당 30건 한도 → 호출 사이 2.2초)
+
+# 2) 정적 사이트 빌드 (dist/ — HTML 57쪽 + og 55장 + sitemap/robots)
+python3 scripts/build.py
+
+# 3) 웹 글꼴 부분집합 (원본 22MB → 0.4MB, woff2)
+python3 scripts/subset_fonts.py
+
+# 4) 로컬에서 보기
+python3 -m http.server 8080 -d dist   # http://localhost:8080
+```
+
+필요한 패키지: `Pillow`(og 그림) · `fonttools` · `brotli`(글꼴 부분집합). `fetch.py`는 표준 라이브러리만 씁니다.
+
+### 주간 갱신
+
+- `scripts/fetch.py`는 `/runs`로 최신 완료 주를 보고, 그 주의 보청기 데이터를 다시 받아 `data/`에 씁니다. `scripts/build.py`가 화면과 `og/`·`sitemap.xml`을 다시 만듭니다.
+- `.github/workflows/refresh.yml`이 매주 일요일 01:00 KST에 같은 순서를 돌리고 `data/`·`dist/`가 바뀌면 커밋합니다. 저장소 Secrets에 `GENRANK_API_KEY`를 넣으면 동작합니다(사람이 `python3 scripts/fetch.py`를 돌린 주에는 자동 작업 없이도 갱신됩니다).
+- 새 측정 주: 매주 일요일 00:00 KST 시작. 화면에는 측정 주·이전 측정 주·다음 측정 주를 표시합니다.
+
+## API 키와 안정성
+
+- **키는 환경변수 `GENRANK_API_KEY`에서만** 읽습니다. 저장소·`data/`·`dist/`·화면 어디에도 키가 없습니다(`grep -rE 'grk_|GENRANK_API_KEY=' ` 로 0건 확인). 빌드는 키를 쓰지 않습니다.
+- **빈 결과**: `?state=empty` → “이번 주에는 저장된 AI 답이 비어 있습니다…” 안내로 답변 목록을 대체합니다. 검사에서 4,000 Hz마저 ‘안 들려요’인 경우도 “이어폰·볼륨 확인, 이비인후과 청력검사” 안내를 따로 보여 줍니다.
+- **느린 응답**: ‘저장된 스냅샷 다시 읽기’가 4초를 넘으면 “4초가 넘습니다… 느린 연결” 안내(`?state=slow`로 체험).
+- **API 오류**: 불러오기 실패 시 “새 데이터를 받지 못했습니다. 지금 보이는 숫자는 빌드할 때 저장한 2026-12-27 주 스냅샷입니다. [다시 읽기]”(`?state=error`로 체험).
+- **소리를 낼 수 없는 브라우저**: “이 브라우저에서는 소리를 낼 수 없습니다…” 안내.
+- **휴대전화**: 320~1440px 반응형 · 390×844 실제 화면 캡처(`/mobile/`, `docs/screens/12-mobile-390.png`) · 버튼 높이 50px 이상 · 넘침 0(아래참고).
+- **개인정보**: 서버 없음, 쿠키·분석 없음, 결과는 `localStorage`의 `myeot-hz:last` 하나만. 마이크·카메라·위치 권한 없음.
+
+## 고음 한계 검사: 방법과 한계
+
+- 방법: Web Audio 사인파 8개(4k·8k·10k·12k·14k·16k·18k·20k Hz)를 1.5초씩, 앞뒤 35ms 페이드로 재생. 볼륨은 폰 미디어 볼륨 50% 기준. 처음 안 들리는 고음은 한 번 더 들려주고 확인합니다.
+- 참고 구간(성인 645명, 60 dB 중앙값; Rodríguez Valiente 2015, <https://acusticax.com/en/hearing-frequency-by-age/> 정리 표): 20대 이하 18.5 kHz · 20~29세 18 kHz · 30~39세 16.5 kHz · 40~49세 14.5 kHz · 50~59세 12.5 kHz · 60~69세 9.5 kHz · 70~79세 9 kHz 미만. 고음이 나이 들며 먼저 내려간다는 연구: Wang 등 2021 (<https://pmc.ncbi.nlm.nih.gov/articles/PMC8394048/>).
+- 한계: 병원 청력검사(주파수별 dB)가 아닙니다. 폰 스피커·이어폰 응답, 볼륨, 주변 소음에 따라 1~2 kHz 달라지고, 블루투스 이어폰(SBC)은 16 kHz 위를 잘라 보내기도 합니다. 12 kHz 위는 1 kHz 오를수록 필요한 음량이 커서 같은 귀도 볼륨에 따라 참고 구간이 달라집니다. 그래서 ‘귀 나이’ 대신 **고음 한계(Hz)** 와 **참고 구간**이라 적고, 화면·상담 카드마다 “진단이 아닙니다”를 표시합니다.
+
+## 저장소 구조
+
+```
+scripts/fetch.py          GenRank.com API v2 → data/ (키는 환경변수)
+scripts/build.py          data/ → dist/ (HTML 57쪽 · og 55장 · sitemap · robots)
+scripts/subset_fonts.py   글꼴 부분집합 → dist/static/fonts/*.woff2
+scripts/make_video.py     시연 영상(실제 화면 캡처 + PIL 프레임 → ffmpeg)
+scripts/deed_upload.py    deed.page manifest 업로드(토큰은 로컬 .config에서만)
+data/snapshot.json        카테고리·순위 40·질문 4·10주 기록·matrix
+data/answers.json         답 24편 원문·인용·개체
+data/discovery.json       발견 숫자(위 표의 모든 값)
+static/                   style.css · app.js · favicon.svg · mobile-390.png · demo.mp4 · fonts/
+docs/screens/             화면 캡처 12장
+dist/                     배포 산출물 (deed.page에 게시)
+.github/workflows/refresh.yml
+```
+
+## 만든 도구 · 자료
+
+- **AI 코딩 도구**: Claude Code — 설계 검토, 코드, 문구, 화면 캡처 확인, 시연 영상 프레임.
+- **자료**: GenRank.com API v2(출처: GenRank.com) · Rodríguez Valiente(2015) 중앙값 정리 표 · Wang 등(2021) PMC8394048.
+- **글꼴**: Gowun Batang, Pretendard (SIL OFL) — 부분집합으로 저장소에 포함.
+- 그림·파형·og 그림은 코드(CSS·canvas·PIL)로 만들었고, 외부 이미지·음원은 쓰지 않았습니다(영상의 고음 두 개는 코드로 합성).
