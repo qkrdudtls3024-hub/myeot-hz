@@ -94,6 +94,60 @@
     raf = requestAnimationFrame(draw);
   }
 
+  function fmtDate(iso) { var d = new Date(iso); return d.getFullYear() + "." + (d.getMonth() + 1) + "." + d.getDate(); }
+
+  // ---------- 고음 한계 ↔ GenRank 데이터 결합 상담 카드 ----------
+  // 카드 9장(0·4,000·8,000·10,000·12,000·14,000·16,000·18,000·20,000 Hz)은
+  // 빌드 때 data/*.json 에서 계산해 HTML(#advice-live)에 정적으로 들어 있다.
+  // 여기서는 한계에 맞는 카드 한 장을 골라 보여 주거나 결과 아래로 복제한다.
+  var BAND_KEYS = [0, 4000, 8000, 10000, 12000, 14000, 16000, 18000, 20000];
+  function bandKey(hz) {
+    if (hz == null) return 8000;
+    if (hz <= 0) return 0;
+    var k = 8000;
+    for (var i = 0; i < BAND_KEYS.length; i++) { if (BAND_KEYS[i] <= hz) k = BAND_KEYS[i]; }
+    return k;
+  }
+  function adviceSource(key) {
+    return document.querySelector('#advice-live .advice[data-band="' + key + '"]');
+  }
+  function renderAdvice(hz) {
+    var box = $("res-advice");
+    if (!box) return;
+    var src = adviceSource(bandKey(hz));
+    if (!src) { box.innerHTML = ""; return; }
+    var c = src.cloneNode(true);
+    c.hidden = false;
+    box.innerHTML = "";
+    box.appendChild(c);
+  }
+  function setQuick(band) {
+    var btns = document.querySelectorAll(".quick-btn");
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute("aria-pressed", btns[i].getAttribute("data-band") === band ? "true" : "false");
+    }
+    var cards = document.querySelectorAll("#advice-live .advice");
+    for (var j = 0; j < cards.length; j++) {
+      cards[j].hidden = cards[j].getAttribute("data-band") !== band;
+    }
+  }
+
+  // ---------- 검사 기록(여러 번 재어 비교) ----------
+  function history() {
+    try { var h = JSON.parse(localStorage.getItem("myeot-hz:history") || "[]"); return Array.isArray(h) ? h : []; } catch (e) { return []; }
+  }
+  function pushHistory(hz) {
+    var h = history();
+    h.push({ hz: hz, at: new Date().toISOString() });
+    if (h.length > 12) h = h.slice(-12);
+    try { localStorage.setItem("myeot-hz:history", JSON.stringify(h)); } catch (e) {}
+  }
+  function diffText(prev, hz) {
+    if (prev.hz === hz) return "같은 " + hzText(hz);
+    var d = hz - prev.hz;
+    return (d > 0 ? "+" : "−") + comma(Math.abs(d)) + " Hz " + (d > 0 ? "올라감" : "내려감");
+  }
+
   // ---------- 검사 흐름 ----------
   function show(id) {
     ["t-idle", "t-run", "t-result"].forEach(function (k) {
@@ -181,7 +235,16 @@
     }
     // 인쇄 카드 채우기
     fillCounsel(hz, b);
+    // 이 한계에 맞는 상담 카드 & AI 답변 검증 (GenRank.com 데이터 결합)
+    renderAdvice(hz);
     if (save) {
+      var prev = stored();
+      var histEl = $("res-history");
+      if (prev && typeof prev.hz === "number" && histEl) {
+        histEl.hidden = false;
+        histEl.innerHTML = "지난 검사 " + hzText(prev.hz) + " (" + fmtDate(prev.at) + ") → 이번 " + hzText(hz) + " · " + diffText(prev, hz) + " · 저장된 검사 " + (history().length + 1) + "회";
+      }
+      pushHistory(hz);
       try { localStorage.setItem("myeot-hz:last", JSON.stringify({ hz: hz, at: new Date().toISOString() })); } catch (e) {}
       var url = hz ? (location.origin + "/hz/" + hz + "/") : null;
       if ($("btn-hz-page")) {
@@ -201,10 +264,15 @@
     var s = stored(), el = $("saved-banner");
     if (!s || !el) return;
     if (new URLSearchParams(location.search).get("nosave") === "1") return;
-    var d = new Date(s.at);
-    var ds = d.getFullYear() + "." + (d.getMonth() + 1) + "." + d.getDate();
+    var ds = fmtDate(s.at);
+    var h = history(), prev = null;
+    for (var i = h.length - 2; i >= 0; i--) {
+      if (h[i] && typeof h[i].hz === "number" && h[i].hz !== s.hz) { prev = h[i]; break; }
+    }
+    var extra = prev ? " · 그전 " + hzText(prev.hz) + " 대비 " + diffText(prev, s.hz) : "";
+    var cnt = h.length ? " · 저장된 검사 " + h.length + "회" : "";
     el.hidden = false;
-    el.innerHTML = "지난번 검사: <b>" + hzText(s.hz) + "</b> (" + ds + ") · <a href=\"#test\">다시 재기</a>";
+    el.innerHTML = "지난번 검사: <b>" + hzText(s.hz) + "</b> (" + ds + ")" + extra + cnt + " · <a href=\"#test\">다시 재기</a> · <a href=\"#return\">다시 찾아올 이유</a>";
   }
   function showFrom() {
     var from = fromHz(), el = $("from-banner");
@@ -349,6 +417,11 @@
     if ($("btn-print")) $("btn-print").addEventListener("click", printCard);
     if ($("btn-ics")) $("btn-ics").addEventListener("click", downloadIcs);
     if ($("btn-reload-data")) $("btn-reload-data").addEventListener("click", function () { loadData(true); });
+    // 빠른 상황 버튼 — 소리 없이 그 한계의 상담 카드로 바로
+    var qbtns = document.querySelectorAll(".quick-btn");
+    for (var qi = 0; qi < qbtns.length; qi++) {
+      qbtns[qi].addEventListener("click", function () { setQuick(this.getAttribute("data-band")); });
+    }
     // ?state=empty 이면 답변 영역에 빈 결과 안내
     if (new URLSearchParams(location.search).get("state") === "empty") {
       var el = $("answers-empty");

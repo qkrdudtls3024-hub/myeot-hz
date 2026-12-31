@@ -22,8 +22,8 @@
 <meta name="theme-color" content="#F3EFE6">
 
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../static/style.css?v=b0822cf7">
-<script src="../static/app.js?v=85d09603" defer></script>
+<link rel="stylesheet" href="../static/style.css?v=44b2b578">
+<script src="../static/app.js?v=f5ded883" defer></script>
 </head>
 <body>
 <header class="top"><div class="top-in">
@@ -63,6 +63,9 @@
 </tbody></table>
 <p class="micro">‘청력검사’ 14편(25회) · Hz·kHz 0편 · dB 1편 · 보조금·지원금 11편 · ‘117만/131만’ 4편 · ‘만 원’ 가격 7편 — 모두 저장한 답 원문(<code>data/answers.json</code>)에서 <code>scripts/fetch.py</code>가 정규식으로 센 값이고 <code>data/discovery.json</code>에 그대로 남아 있습니다. 뜻을 바꾸지 않기 위해 원문은 질문 페이지에서 전문을 보여 줍니다.</p>
 
+<h3>고음 한계를 GenRank.com 데이터와 엮는 방법 — 맞춤 상담 카드</h3>
+<p>검사 결과(고음 한계 Hz, 또는 빠른 상황 버튼의 8,000 · 14,000 · 4,000 Hz)를 열쇠로 <code>data/answers.json</code>·<code>data/snapshot.json</code>을 빌드 때 다시 셉니다. 한계마다: ① 그 한계를 숫자로 말한 AI 답 편수, ② 상황 키워드(TV·부모님)로 걸러낸 AI 답에서 ‘청력검사·보조금·가격’을 말한 편수, ③ AI 6곳별 검증표, ④ 상위 브랜드의 GenRank.com 순위와 AI 답 24편 언급 편수, ⑤ 보조금 확인 포인트(국민건강보험공단 순위), ⑥ 상담 때 물어볼 세 가지를 계산합니다. 같은 계산이 <code>dist/data/advice.json</code>에도 저장되고, 홈의 한계대 9장(0·4,000·8,000·10,000·12,000·14,000·16,000·18,000·20,000 Hz)과 /hz/{hz}/ 8쪽에 그대로 들어갑니다. 모든 숫자는 손으로 적지 않고 응답 원문에서 다시 센 값입니다.</p>
+
 <h2>3. 키와 갱신</h2>
 <p>GenRank.com API 키는 빌드 환경변수 <code>GENRANK_API_KEY</code>(사용자 vault)에서만 읽으며 저장소·화면·<code>dist/</code> 어디에도 없습니다. <code>scripts/fetch.py</code>가 주 1회(일요일 00:00 KST 시작) 새 측정 주를 확인해 바뀐 주에만 다시 받고, <code>scripts/build.py</code>가 정적 HTML과 공유 그림을 다시 만듭니다. GitHub Actions(<code>.github/workflows/refresh.yml</code>)도 같은 순서로 매일 확인합니다.</p>
 <p>응답이 없거나 느리거나 빈 경우: 화면의 ‘저장된 스냅샷 다시 읽기’가 불러오는 중 → 4초 넘으면 느림 → 실패(지난 스냅샷을 보여 준다는 안내) 순으로 알립니다. 답이 비어 있는 주는 ‘이번 주에는 저장된 답이 비어 있습니다’로 알립니다. 주소에 <code>?state=error</code>, <code>?state=slow</code>, <code>?state=empty</code>를 붙여 그 화면을 볼 수 있습니다.</p>
@@ -70,8 +73,8 @@
 <h2>4. 데이터 해석 주의</h2>
 <p>순위와 점수는 제품의 품질·판매량이 아니라 AI 답변에 이름이 나온 정도입니다. 점수(score)는 한 카테고리·한 주 안에서만 비교할 수 있는 값입니다. 이 사이트의 계산(편수 세기·참고 구간)은 GenRank.com의 발표가 아닙니다. GenRank.com 이용약관 3조에 따라 출처 “출처: GenRank.com”을 밝혀 쓰며, 원자료를 다시 파는 서비스가 아닙니다.</p>
 
-<h2>5. 만든 도구</h2>
-<p>만드는 일에 Claude Code(AI 코딩 도구)를 썼습니다. 글꼴은 Gowun Batang·Pretendard(둘 다 OFL)이며 이 사이트가 직접 가져다 씁니다. 그림과 파형은 코드(canvas·CSS)로 그렸습니다. 문의: 작품 저장소의 이슈.</p>
+<h2>5. 만든 도구 · 스타일</h2>
+<p>만드는 일에 Claude Code(AI 코딩 도구)를 썼습니다. 글꼴은 Gowun Batang·Pretendard(둘 다 OFL)이며 이 사이트가 직접 가져다 씁니다. 그림과 파형은 코드(canvas·CSS)로 그렸습니다. 화면 스타일은 <code>static/style.css</code> 한 파일이며, 휴대전화 반응형 규칙은 같은 파일 아래쪽의 <code>@media (max-width: 768px)</code> · <code>@media (max-width: 480px)</code> 블록에 있습니다(390×844 실제 캡처는 홈·<code>/mobile/</code>·<code>docs/screens/</code>). 문의: 작품 저장소의 이슈.</p>
 </div></main><footer class="foot"><div class="wrap">
   <div class="foot-row">
     <span class="src">출처: GenRank.com</span>

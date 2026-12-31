@@ -1,0 +1,776 @@
+{
+ "week": "2026-12-27",
+ "week_prev": "2026-12-20",
+ "week_next": "2027-01-03",
+ "methodology": "7.3",
+ "answers_ok": 24,
+ "overall": {
+  "n": 24,
+  "ht": 14,
+  "ht_times": 25,
+  "hz": 0,
+  "db": 1,
+  "sub": 11,
+  "sub_times": 19,
+  "amt": 4,
+  "price": 7,
+  "trial": 9,
+  "batt": 20,
+  "fit": 15,
+  "per_model": [
+   {
+    "name": "GPT-6 Luna",
+    "n": 4,
+    "ht": 4,
+    "sub": 2,
+    "price": 1,
+    "hz": 0
+   },
+   {
+    "name": "Naver AI Briefing",
+    "n": 4,
+    "ht": 2,
+    "sub": 1,
+    "price": 0,
+    "hz": 0
+   },
+   {
+    "name": "Claude Haiku 5.5",
+    "n": 4,
+    "ht": 4,
+    "sub": 2,
+    "price": 2,
+    "hz": 0
+   },
+   {
+    "name": "Gemini 3.5 Flash-Lite",
+    "n": 4,
+    "ht": 2,
+    "sub": 2,
+    "price": 2,
+    "hz": 0
+   },
+   {
+    "name": "Google AI Overviews",
+    "n": 4,
+    "ht": 1,
+    "sub": 4,
+    "price": 2,
+    "hz": 0
+   },
+   {
+    "name": "Naver AI Tab",
+    "n": 4,
+    "ht": 1,
+    "sub": 0,
+    "price": 0,
+    "hz": 0
+   }
+  ]
+ },
+ "per_question": [
+  {
+   "slug": "health-hearing-best-general",
+   "text": "보청기 브랜드 순위 알려줘",
+   "n": 6,
+   "ht": 4,
+   "sub": 1,
+   "price": 0,
+   "hz": 0,
+   "amt": 0,
+   "url": "https://www.genrank.com/ko-kr/q/health-hearing-best-general"
+  },
+  {
+   "slug": "health-hearing-best-general-2",
+   "text": "부모님께 해드리기 좋은 보청기 추천해 줘",
+   "n": 6,
+   "ht": 5,
+   "sub": 5,
+   "price": 3,
+   "hz": 0,
+   "amt": 3,
+   "url": "https://www.genrank.com/ko-kr/q/health-hearing-best-general-2"
+  },
+  {
+   "slug": "health-hearing-best-general-3",
+   "text": "티 안 나는 초소형 보청기 추천해 줘",
+   "n": 6,
+   "ht": 3,
+   "sub": 2,
+   "price": 0,
+   "hz": 0,
+   "amt": 0,
+   "url": "https://www.genrank.com/ko-kr/q/health-hearing-best-general-3"
+  },
+  {
+   "slug": "health-hearing-transactional-general",
+   "text": "가성비 좋은 충전식 보청기 뭐 있어?",
+   "n": 6,
+   "ht": 2,
+   "sub": 3,
+   "price": 4,
+   "hz": 0,
+   "amt": 1,
+   "url": "https://www.genrank.com/ko-kr/q/health-hearing-transactional-general"
+  }
+ ],
+ "bands": {
+  "0": {
+   "hz": 0,
+   "label": "4,000 Hz 미만 — 한 고음도 안 들림",
+   "short": "4,000 Hz 미만",
+   "guide": "4,000 Hz도 안 들렸다면 이어폰·볼륨부터 확인하고, 보청기 광고보다 이비인후과 청력검사가 먼저입니다.",
+   "scenario": "tv",
+   "scenario_label": "TV 소리가 크다고 느낀 상황 — AI 답 24편 중 TV를 언급한 5편만 따로 셌습니다",
+   "scenario_short": "TV를 언급한 AI 답",
+   "above": [
+    4000,
+    8000,
+    10000,
+    12000,
+    14000,
+    16000,
+    18000,
+    20000
+   ],
+   "missed": 8,
+   "subset": {
+    "n": 5,
+    "ht": 2,
+    "ht_times": 6,
+    "hz": 0,
+    "db": 0,
+    "sub": 5,
+    "sub_times": 10,
+    "amt": 2,
+    "price": 3,
+    "trial": 3,
+    "batt": 5,
+    "fit": 4
+   },
+   "subset_brands": [
+    {
+     "id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+     "name": "인텐트",
+     "bs": "intent",
+     "rank": 7,
+     "score": 31.4659,
+     "slug": "인텐트",
+     "n": 2
+    },
+    {
+     "id": "19bfbd26-766c-42d3-b639-0102286534c6",
+     "name": "포낙 인피니오 스피어 계열",
+     "bs": "phonak-infinio-sphere",
+     "rank": 10,
+     "score": 22.822,
+     "slug": "포낙-인피니오-스피어-계열",
+     "n": 2
+    },
+    {
+     "id": "3bde6362-15a0-47d2-af50-02e152653993",
+     "name": "국민건강보험공단",
+     "bs": "nhis",
+     "rank": 15,
+     "score": 15.1748,
+     "slug": "국민건강보험공단",
+     "n": 2
+    }
+   ]
+  },
+  "4000": {
+   "hz": 4000,
+   "label": "4,000 Hz — 말소리 고음의 경계",
+   "short": "4,000 Hz 언저리",
+   "guide": "4,000 Hz는 말소리 자음(ㅅ·ㄱ·ㅊ)이 사는 경계입니다. 대화가 힘들기 시작하는 구간이니 이비인후과 청력검사로 원인부터 확인하세요.",
+   "scenario": "tv",
+   "scenario_label": "TV 소리가 크다고 느낀 상황 — AI 답 24편 중 TV를 언급한 5편만 따로 셌습니다",
+   "scenario_short": "TV를 언급한 AI 답",
+   "above": [
+    8000,
+    10000,
+    12000,
+    14000,
+    16000,
+    18000,
+    20000
+   ],
+   "missed": 7,
+   "subset": {
+    "n": 5,
+    "ht": 2,
+    "ht_times": 6,
+    "hz": 0,
+    "db": 0,
+    "sub": 5,
+    "sub_times": 10,
+    "amt": 2,
+    "price": 3,
+    "trial": 3,
+    "batt": 5,
+    "fit": 4
+   },
+   "subset_brands": [
+    {
+     "id": "e0a7240e-8649-4a20-9ff3-6f6db2031d1e",
+     "name": "인텐트",
+     "bs": "intent",
+     "rank": 7,
+     "score": 31.4659,
+     "slug": "인텐트",
+     "n": 2
+    },
+    {
+     "id": "19bfbd26-766c-42d3-b639-0102286534c6",
+     "name": "포낙 인피니오 스피어 계열",
+     "bs": "phonak-infinio-sphere",
+     "rank": 10,
+     "score": 22.822,
+     "slug": "포낙-인피니오-스피어-계열",
+     "n": 2
+    },
+    {
+     "id": "3bde6362-15a0-47d2-af50-02e152653993",
+     "name": "국민건강보험공단",
+     "bs": "nhis",
+     "rank": 15,
+     "score": 15.1748,
+     "slug": "국민건강보험공단",
+     "n": 2
+    }
+   ]
+  },
+  "8000": {
+   "hz": 8000,
+   "label": "70대 이상 참고 구간",
+   "short": "70대 이상",
+   "guide": "70대 이상 참고 구간. TV·전화는 들려도 자음이 뭉개지기 쉬워, 보조금 대상인지와 시험 착용을 먼저 확인하게 됩니다.",
+   "scenario": "parent",
+   "scenario_label": "부모님 한계 — AI 답 24편 중 부모님을 언급한 9편만 따로 셌습니다",
+   "scenario_short": "부모님을 언급한 AI 답",
+   "above": [
+    10000,
+    12000,
+    14000,
+    16000,
+    18000,
+    20000
+   ],
+   "missed": 6,
+   "subset": {
+    "n": 9,
+    "ht": 7,
+    "ht_times": 14,
+    "hz": 0,
+    "db": 1,
+    "sub": 7,
+    "sub_times": 14,
+    "amt": 3,
+    "price": 3,
+    "trial": 5,
+    "batt": 8,
+    "fit": 8
+   },
+   "subset_brands": [
+    {
+     "id": "03164be4-adba-4b8e-9563-af20054048fd",
+     "name": "Phonak",
+     "bs": "phonak",
+     "rank": 1,
+     "score": 152.079,
+     "slug": "phonak",
+     "n": 4
+    },
+    {
+     "id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+     "name": "Oticon",
+     "bs": "oticon",
+     "rank": 2,
+     "score": 127.4914,
+     "slug": "oticon",
+     "n": 4
+    },
+    {
+     "id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+     "name": "Signia",
+     "bs": "signia",
+     "rank": 3,
+     "score": 107.7383,
+     "slug": "signia",
+     "n": 4
+    },
+    {
+     "id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+     "name": "Starkey",
+     "bs": "starkey",
+     "rank": 4,
+     "score": 104.948,
+     "slug": "starkey",
+     "n": 4
+    }
+   ]
+  },
+  "10000": {
+   "hz": 10000,
+   "label": "60대 참고 구간",
+   "short": "60대",
+   "guide": "60대 참고 구간. 조용한 곳은 괜찮지만 여럿이 이야기할 때 놓치기 시작하는 구간입니다.",
+   "scenario": "self",
+   "scenario_label": "내 한계 — AI 답 24편 전체를 셌습니다",
+   "scenario_short": "AI 답 24편 전체",
+   "above": [
+    12000,
+    14000,
+    16000,
+    18000,
+    20000
+   ],
+   "missed": 5,
+   "subset": {
+    "n": 24,
+    "ht": 14,
+    "ht_times": 25,
+    "hz": 0,
+    "db": 1,
+    "sub": 11,
+    "sub_times": 19,
+    "amt": 4,
+    "price": 7,
+    "trial": 9,
+    "batt": 20,
+    "fit": 15
+   },
+   "subset_brands": [
+    {
+     "id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+     "name": "Starkey",
+     "bs": "starkey",
+     "rank": 4,
+     "score": 104.948,
+     "slug": "starkey",
+     "n": 10
+    },
+    {
+     "id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+     "name": "Oticon",
+     "bs": "oticon",
+     "rank": 2,
+     "score": 127.4914,
+     "slug": "oticon",
+     "n": 9
+    },
+    {
+     "id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+     "name": "Signia",
+     "bs": "signia",
+     "rank": 3,
+     "score": 107.7383,
+     "slug": "signia",
+     "n": 9
+    },
+    {
+     "id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+     "name": "벨톤",
+     "bs": "beltone",
+     "rank": 6,
+     "score": 69.6953,
+     "slug": "벨톤",
+     "n": 9
+    }
+   ]
+  },
+  "12000": {
+   "hz": 12000,
+   "label": "50대 참고 구간",
+   "short": "50대",
+   "guide": "50대 참고 구간. 일상 대화는 들리지만 고음이 섞인 말(자음·작은 소리)에서 피로가 오는 구간입니다.",
+   "scenario": "self",
+   "scenario_label": "내 한계 — AI 답 24편 전체를 셌습니다",
+   "scenario_short": "AI 답 24편 전체",
+   "above": [
+    14000,
+    16000,
+    18000,
+    20000
+   ],
+   "missed": 4,
+   "subset": {
+    "n": 24,
+    "ht": 14,
+    "ht_times": 25,
+    "hz": 0,
+    "db": 1,
+    "sub": 11,
+    "sub_times": 19,
+    "amt": 4,
+    "price": 7,
+    "trial": 9,
+    "batt": 20,
+    "fit": 15
+   },
+   "subset_brands": [
+    {
+     "id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+     "name": "Starkey",
+     "bs": "starkey",
+     "rank": 4,
+     "score": 104.948,
+     "slug": "starkey",
+     "n": 10
+    },
+    {
+     "id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+     "name": "Oticon",
+     "bs": "oticon",
+     "rank": 2,
+     "score": 127.4914,
+     "slug": "oticon",
+     "n": 9
+    },
+    {
+     "id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+     "name": "Signia",
+     "bs": "signia",
+     "rank": 3,
+     "score": 107.7383,
+     "slug": "signia",
+     "n": 9
+    },
+    {
+     "id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+     "name": "벨톤",
+     "bs": "beltone",
+     "rank": 6,
+     "score": 69.6953,
+     "slug": "벨톤",
+     "n": 9
+    }
+   ]
+  },
+  "14000": {
+   "hz": 14000,
+   "label": "40대 참고 구간",
+   "short": "40대",
+   "guide": "40대 참고 구간. 아직 대화는 편하지만 3개월마다 다시 재어 내려가는 속도를 봐 두면 좋습니다.",
+   "scenario": "self",
+   "scenario_label": "내 한계 — AI 답 24편 전체를 셌습니다",
+   "scenario_short": "AI 답 24편 전체",
+   "above": [
+    16000,
+    18000,
+    20000
+   ],
+   "missed": 3,
+   "subset": {
+    "n": 24,
+    "ht": 14,
+    "ht_times": 25,
+    "hz": 0,
+    "db": 1,
+    "sub": 11,
+    "sub_times": 19,
+    "amt": 4,
+    "price": 7,
+    "trial": 9,
+    "batt": 20,
+    "fit": 15
+   },
+   "subset_brands": [
+    {
+     "id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+     "name": "Starkey",
+     "bs": "starkey",
+     "rank": 4,
+     "score": 104.948,
+     "slug": "starkey",
+     "n": 10
+    },
+    {
+     "id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+     "name": "Oticon",
+     "bs": "oticon",
+     "rank": 2,
+     "score": 127.4914,
+     "slug": "oticon",
+     "n": 9
+    },
+    {
+     "id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+     "name": "Signia",
+     "bs": "signia",
+     "rank": 3,
+     "score": 107.7383,
+     "slug": "signia",
+     "n": 9
+    },
+    {
+     "id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+     "name": "벨톤",
+     "bs": "beltone",
+     "rank": 6,
+     "score": 69.6953,
+     "slug": "벨톤",
+     "n": 9
+    }
+   ]
+  },
+  "16000": {
+   "hz": 16000,
+   "label": "30대 참고 구간",
+   "short": "30대",
+   "guide": "30대 참고 구간. 지금은 잘 들리는 편이니 3개월 뒤 다시 재어 변화만 확인하세요.",
+   "scenario": "self",
+   "scenario_label": "내 한계 — AI 답 24편 전체를 셌습니다",
+   "scenario_short": "AI 답 24편 전체",
+   "above": [
+    18000,
+    20000
+   ],
+   "missed": 2,
+   "subset": {
+    "n": 24,
+    "ht": 14,
+    "ht_times": 25,
+    "hz": 0,
+    "db": 1,
+    "sub": 11,
+    "sub_times": 19,
+    "amt": 4,
+    "price": 7,
+    "trial": 9,
+    "batt": 20,
+    "fit": 15
+   },
+   "subset_brands": [
+    {
+     "id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+     "name": "Starkey",
+     "bs": "starkey",
+     "rank": 4,
+     "score": 104.948,
+     "slug": "starkey",
+     "n": 10
+    },
+    {
+     "id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+     "name": "Oticon",
+     "bs": "oticon",
+     "rank": 2,
+     "score": 127.4914,
+     "slug": "oticon",
+     "n": 9
+    },
+    {
+     "id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+     "name": "Signia",
+     "bs": "signia",
+     "rank": 3,
+     "score": 107.7383,
+     "slug": "signia",
+     "n": 9
+    },
+    {
+     "id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+     "name": "벨톤",
+     "bs": "beltone",
+     "rank": 6,
+     "score": 69.6953,
+     "slug": "벨톤",
+     "n": 9
+    }
+   ]
+  },
+  "18000": {
+   "hz": 18000,
+   "label": "20대 참고 구간",
+   "short": "20대",
+   "guide": "20대 참고 구간. 지금은 잘 들리는 편이니 3개월 뒤 다시 재어 변화만 확인하세요.",
+   "scenario": "self",
+   "scenario_label": "내 한계 — AI 답 24편 전체를 셌습니다",
+   "scenario_short": "AI 답 24편 전체",
+   "above": [
+    20000
+   ],
+   "missed": 1,
+   "subset": {
+    "n": 24,
+    "ht": 14,
+    "ht_times": 25,
+    "hz": 0,
+    "db": 1,
+    "sub": 11,
+    "sub_times": 19,
+    "amt": 4,
+    "price": 7,
+    "trial": 9,
+    "batt": 20,
+    "fit": 15
+   },
+   "subset_brands": [
+    {
+     "id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+     "name": "Starkey",
+     "bs": "starkey",
+     "rank": 4,
+     "score": 104.948,
+     "slug": "starkey",
+     "n": 10
+    },
+    {
+     "id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+     "name": "Oticon",
+     "bs": "oticon",
+     "rank": 2,
+     "score": 127.4914,
+     "slug": "oticon",
+     "n": 9
+    },
+    {
+     "id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+     "name": "Signia",
+     "bs": "signia",
+     "rank": 3,
+     "score": 107.7383,
+     "slug": "signia",
+     "n": 9
+    },
+    {
+     "id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+     "name": "벨톤",
+     "bs": "beltone",
+     "rank": 6,
+     "score": 69.6953,
+     "slug": "벨톤",
+     "n": 9
+    }
+   ]
+  },
+  "20000": {
+   "hz": 20000,
+   "label": "20대 이하 참고 구간",
+   "short": "20대 이하",
+   "guide": "20대 이하 참고 구간. 지금은 잘 들리는 편이니 3개월 뒤 다시 재어 변화만 확인하세요.",
+   "scenario": "self",
+   "scenario_label": "내 한계 — AI 답 24편 전체를 셌습니다",
+   "scenario_short": "AI 답 24편 전체",
+   "above": [],
+   "missed": 0,
+   "subset": {
+    "n": 24,
+    "ht": 14,
+    "ht_times": 25,
+    "hz": 0,
+    "db": 1,
+    "sub": 11,
+    "sub_times": 19,
+    "amt": 4,
+    "price": 7,
+    "trial": 9,
+    "batt": 20,
+    "fit": 15
+   },
+   "subset_brands": [
+    {
+     "id": "b80ac576-2f58-4d26-a40a-083d58c8432c",
+     "name": "Starkey",
+     "bs": "starkey",
+     "rank": 4,
+     "score": 104.948,
+     "slug": "starkey",
+     "n": 10
+    },
+    {
+     "id": "28522105-d83d-477c-ae04-ea6aa4e9f804",
+     "name": "Oticon",
+     "bs": "oticon",
+     "rank": 2,
+     "score": 127.4914,
+     "slug": "oticon",
+     "n": 9
+    },
+    {
+     "id": "d3dd8377-e8df-4586-82a9-88330c5b8906",
+     "name": "Signia",
+     "bs": "signia",
+     "rank": 3,
+     "score": 107.7383,
+     "slug": "signia",
+     "n": 9
+    },
+    {
+     "id": "8f5e3817-e6f4-4b41-a4d7-77722dab7519",
+     "name": "벨톤",
+     "bs": "beltone",
+     "rank": 6,
+     "score": 69.6953,
+     "slug": "벨톤",
+     "n": 9
+    }
+   ]
+  }
+ },
+ "top_brands": [
+  {
+   "rank": 1,
+   "name": "Phonak",
+   "bs": "phonak",
+   "slug": "phonak",
+   "score": 152.079,
+   "n": 8,
+   "previous_rank": 1
+  },
+  {
+   "rank": 2,
+   "name": "Oticon",
+   "bs": "oticon",
+   "slug": "oticon",
+   "score": 127.4914,
+   "n": 9,
+   "previous_rank": 2
+  },
+  {
+   "rank": 3,
+   "name": "Signia",
+   "bs": "signia",
+   "slug": "signia",
+   "score": 107.7383,
+   "n": 9,
+   "previous_rank": 3
+  },
+  {
+   "rank": 4,
+   "name": "Starkey",
+   "bs": "starkey",
+   "slug": "starkey",
+   "score": 104.948,
+   "n": 10,
+   "previous_rank": 4
+  },
+  {
+   "rank": 5,
+   "name": "Widex",
+   "bs": "widex",
+   "slug": "widex",
+   "score": 74.1408,
+   "n": 7,
+   "previous_rank": 5
+  },
+  {
+   "rank": 6,
+   "name": "벨톤",
+   "bs": "beltone",
+   "slug": "벨톤",
+   "score": 69.6953,
+   "n": 9,
+   "previous_rank": 6
+  }
+ ],
+ "nhis": {
+  "rank": 15,
+  "previous_rank": 24,
+  "slug": "국민건강보험공단",
+  "bs": "nhis"
+ },
+ "site": "https://myeot-hz.deed.page",
+ "category_url": "https://www.genrank.com/ko-kr/c/products-health-hearing"
+}
