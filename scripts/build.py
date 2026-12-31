@@ -755,9 +755,9 @@ def _pm_grp(val):
 hl_ai_line = " vs ".join(_pm_grp(v) for v in pm_vals)
 _weeks_n = len(HISTORY_WEEKS)
 _top4_ok = D.get("top4_same_10weeks")
-_top4_names = "·".join(esc(r["name"]) for r in RANKINGS[:4])
+_top4_names = "·".join(r["name"] for r in RANKINGS[:4])
 _mover = next((r for r in RANKINGS if r["name"].startswith("시그니아 퓨어 C&G")), None)
-_mover_txt = ("%s %d→%d위" % (esc(_mover["name"]), _mover["previous_rank"], _mover["rank"])) if _mover and _mover.get("previous_rank") else ""
+_mover_txt = ("%s %d→%d위" % (_mover["name"], _mover["previous_rank"], _mover["rank"])) if _mover and _mover.get("previous_rank") else ""
 _hl_10w = ("1~4위 %s가 %s 주부터 %s 주까지 %d주 동안 자리가 한 번도 바뀌지 않았습니다." % (_top4_names, HISTORY_WEEKS[0], WEEK, _weeks_n)) if _top4_ok else ("최근 %d주 1~4위: %s" % (_weeks_n, _top4_names))
 _hl_10w += " 같은 기간 국민건강보험공단 %d→%d위" % (nhis["previous_rank"], nhis["rank"])
 if _mover_txt:
@@ -806,7 +806,7 @@ _hz_titles = {h: BRACKETS[h][0] for h in FREQS}
 # 빠른 상황 버튼 3개 + 9개 한계대 상담 카드(기본 보이는 것: 부모님 8,000 Hz)
 QUICK_BANDS = [(8000, "부모님 8,000 Hz"), (14000, "나 14,000 Hz"), (4000, "TV 크게 — 4,000 Hz 이하")]
 quick_btns = "".join(
-    f'<button class="btn quick-btn" type="button" data-band="{h}" aria-pressed="{"true" if h == 8000 else "false"}">{esc(lbl)}</button>'
+    f'<button class="btn ghost quick-btn" type="button" data-band="{h}" aria-pressed="{"true" if h == 8000 else "false"}">{esc(lbl)}</button>'
     for h, lbl in QUICK_BANDS)
 adv_cards = "\n".join(advice_card(h, "", visible=(h == 8000)) for h in BAND_KEYS)
 
@@ -1093,7 +1093,7 @@ for q in QUESTIONS:
 # ---------- 3. 브랜드 페이지 ----------
 for r in RANKINGS:
     bs = brand_slug(r)
-    n_named = named_in_answers(r["name"])
+    n_named = adv_mention(r["id"])
     hist = hist_points.get(r["id"], {})
     hist_line_parts = []
     for w in HISTORY_WEEKS:
@@ -1108,7 +1108,7 @@ for r in RANKINGS:
 <p class="kicker">GenRank.com 보청기 순위 · {WEEK} 주</p>
 <h1>{esc(r["name"])}</h1>
 <p class="result-bracket">보청기 {esc(str(D["brands_total"]))}개 가운데 <b>{r["rank"]}위</b> · 점수 {r["score"]:.2f}{(" · 지난주 " + str(r["previous_rank"]) + "위") if r.get("previous_rank") else ""}</p>
-<p class="lead">GenRank.com은 AI 6곳에게 같은 질문을 하고 답변에 나온 브랜드를 세어 순위를 냅니다. 이 순위는 제품의 품질이나 판매량 순위가 아닙니다. AI 답 {n_ok}편 가운데 이 이름은 <b>{n_named}편</b>에 나왔습니다(원문 글자 기준).</p>
+<p class="lead">GenRank.com은 AI 6곳에게 같은 질문을 하고 답변에 나온 브랜드를 세어 순위를 냅니다. 이 순위는 제품의 품질이나 판매량 순위가 아닙니다. AI 답 {n_ok}편 가운데 이 이름은 <b>{n_named}편</b>에서 불렸습니다(GenRank 개체 기준).</p>
 <p class="micro">측정 주 {WEEK} · 방법론 {esc(METHOD)} · <a href="{e_url(r["slug"])}" target="_blank" rel="noopener">GenRank.com 원문 genrank.com/ko-kr/e/{esc(r["slug"])}</a> · <a href="../../category/index.html">보청기 순위 전체</a> · <a href="{CAT_URL}" target="_blank" rel="noopener">GenRank.com 카테고리 genrank.com/ko-kr/c/products-health-hearing</a></p>
 <h3>어느 질문의 답에서 불렸나</h3>
 <ul>{''.join(q_rows)}</ul>
@@ -1119,7 +1119,7 @@ for r in RANKINGS:
     og = make_og("brand-%s.png" % bs, "GenRank.com 보청기 순위 · %s 주" % WEEK, r["name"],
                  sub="%d위 · %s개 중 · 점수 %.1f · 지난주 %s" % (r["rank"], D["brands_total"], r["score"], r.get("previous_rank") or "-"))
     page(path=f"/brand/{bs}/", title=f"{r['name']} — GenRank.com 보청기 {r['rank']}위 ({WEEK} 주) | 몇 헤르츠",
-         desc=f"GenRank.com {WEEK} 주 보청기 순위 {r['rank']}위 {r['name']} (점수 {r['score']:.1f}). AI 6곳의 답 {n_ok}편 중 {n_named}편에 이름이 나왔고, 질문별 멘션과 10주 순위, GenRank.com 원문 링크.",
+         desc=f"GenRank.com {WEEK} 주 보청기 순위 {r['rank']}위 {r['name']} (점수 {r['score']:.1f}). AI 6곳의 답 {n_ok}편 중 {n_named}편에서 이름이 불렸고, 질문별 멘션과 10주 순위, GenRank.com 원문 링크.",
          og=og, root="../../", body=b_body,
          jsonld={"@context": "https://schema.org", "@type": "WebPage", "name": r["name"], "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": SITE_URL + "/"}})
 
