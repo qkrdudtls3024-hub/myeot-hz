@@ -60,7 +60,7 @@ p{margin:0 0 12px;word-break:keep-all;overflow-wrap:anywhere}
 .byline{font-size:.8rem;color:var(--faint);margin:14px 0 0}
 
 /* 검사 패널 */
-.panel{background:var(--card);border:1px solid var(--ink);border-radius:3px;padding:20px 18px;margin:22px 0 8px;position:relative}
+.panel{background:var(--card);border:1px solid var(--ink);border-radius:3px;padding:22px 20px;margin:20px 0 8px;position:relative}
 .panel::before{content:"";position:absolute;left:-1px;top:-1px;width:46px;height:4px;background:var(--red)}
 .panel h2{margin-top:0}
 .steps{margin:6px 0 16px;padding-left:0;list-style:none;counter-reset:st}
@@ -193,13 +193,37 @@ table.data td.num{text-align:right;font-variant-numeric:tabular-nums;white-space
 .foot p{margin:8px 0 0}
 .foot .src{font-weight:700;color:var(--ink)}
 
-/* ---------- 첫 화면 CTA ---------- */
+/* ---------- 첫 화면: 제목 1줄 + 검사 버튼 2개 (v3 다이어트) ---------- */
+.hero-slim{padding:34px 0 6px}
+.hero-slim .kicker{margin-bottom:10px}
+.hero-slim h1{font-size:clamp(1.9rem,4.6vw,2.8rem);line-height:1.2;margin:0 0 20px}
 .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 8px}
 .cta-row .btn{flex:1 1 240px}
 .cta-row .btn.big{min-height:58px}
+.cta-stack{display:flex;flex-direction:column;align-items:flex-start;gap:10px;max-width:440px;margin:0 0 10px}
+.cta-stack .btn.big{width:100%;min-height:64px;font-size:1.1rem;letter-spacing:.01em;box-shadow:0 2px 0 rgba(22,25,28,.18)}
 .cta-primary{background:var(--red);border-color:var(--red);color:#fff}
 .cta-primary:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.cta-second{background:var(--card)}
+.cta-stack .cta-second{width:auto;min-height:44px;padding:8px 16px;font-size:.9rem;font-weight:600;background:var(--card);border:1px solid var(--rule);color:var(--soft)}
+.cta-stack .cta-second:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+
+/* ---------- 접이식 근거(details) · 상태 띠 ---------- */
+details.more,details.adv-more{margin:12px 0 0;border-top:1px solid var(--line);padding-top:10px}
+details.more{margin-top:18px}
+details summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:8px;font-size:.86rem;font-weight:700;color:var(--soft);line-height:1.5}
+details summary::-webkit-details-marker{display:none}
+details summary::before{content:"＋";flex:0 0 auto;color:var(--red);font-weight:800}
+details[open] summary::before{content:"－"}
+details summary:hover{color:var(--ink)}
+details.more > .adv-block,details.more > .hl-cols,details.more > .hl-links,details.more > .table-wrap,details.more > .micro{margin-top:12px}
+details.adv-more .adv-block:first-of-type{margin-top:12px}
+.adv-qlinks{font-size:.76rem;color:var(--faint);margin:8px 0 0;overflow-wrap:anywhere}
+.state-banner{margin:12px 0 0;border:1px solid var(--red);border-left:6px solid var(--red);background:#FBEEEB;color:#7A2018;padding:10px 14px;font-size:.88rem;font-weight:700;line-height:1.55;border-radius:2px}
+.state-banner.slow{border-color:#B07C1F;border-left-color:#B07C1F;background:#FBF4E2;color:#6B4A0E}
+.state-list{font-size:.86rem;padding-left:18px;margin:8px 0 0}
+.state-list li{margin:0 0 6px}
+.state-list code,.evidence code{font-size:.9em;background:var(--card);border:1px solid var(--line);padding:0 4px;border-radius:2px}
+.quick-hint{margin:8px 0 0}
 
 /* ---------- 뉴스 헤드라인 박스 ---------- */
 .headline{border:1px solid var(--ink);border-left:6px solid var(--red);background:var(--card);padding:18px 18px 16px;margin:20px 0 6px;border-radius:2px}
@@ -220,7 +244,7 @@ table.data td.num{text-align:right;font-variant-numeric:tabular-nums;white-space
 .quick-row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
 .quick-row .btn{flex:1 1 170px}
 .quick-btn[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.advice{border:1px solid var(--ink);background:var(--card);padding:18px 16px 14px;margin:14px 0 4px;border-radius:2px}
+.advice{border:1px solid var(--ink);background:var(--card);padding:20px 18px 16px;margin:16px 0 4px;border-radius:2px}
 .adv-head{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:10px}
 .adv-kicker{font-size:.74rem;color:var(--red);font-weight:700;margin:0 0 4px;letter-spacing:.02em}
 .adv-title{font-family:var(--serif);font-size:1.24rem;line-height:1.35;margin:0 0 6px}
@@ -274,6 +298,8 @@ table.data td.num{text-align:right;font-variant-numeric:tabular-nums;white-space
   .wrap{padding:0 16px}
   .top-in{padding:12px 16px 8px}
   .hero{padding-top:24px}
+  .hero-slim{padding-top:24px}
+  .cta-stack{max-width:100%}
   h1{font-size:clamp(1.85rem,7vw,2.5rem)}
   .hl-cols{grid-template-columns:1fr;gap:8px}
   .adv-grid{grid-template-columns:1fr;gap:0}
@@ -294,6 +320,12 @@ table.data td.num{text-align:right;font-variant-numeric:tabular-nums;white-space
   .brand-word{font-size:1.3rem}
   .top-nav{gap:10px}
   .hero{padding-top:20px}
+  .hero-slim{padding-top:20px}
+  .hero-slim h1{font-size:1.7rem;margin-bottom:16px}
+  .cta-stack .btn.big{min-height:60px;font-size:1.02rem}
+  .cta-stack .cta-second{min-height:46px}
+  .state-banner{font-size:.84rem;padding:9px 12px}
+  details summary{font-size:.82rem}
   h1{font-size:1.82rem}
   h2{font-size:1.28rem}
   .panel{padding:16px 13px}

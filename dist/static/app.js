@@ -130,6 +130,8 @@
     for (var j = 0; j < cards.length; j++) {
       cards[j].hidden = cards[j].getAttribute("data-band") !== band;
     }
+    var hint = $("quick-hint");
+    if (hint) hint.hidden = true;
   }
 
   // ---------- 검사 기록(여러 번 재어 비교) ----------
@@ -364,11 +366,25 @@
   }
 
   // ---------- 데이터 상태 (저장된 스냅샷 다시 읽기) ----------
+  // 상태 문구는 여기 한 곳에만 둔다. 맨 위 띠(#state-banner)와 아래 상태 줄(#data-status)에 같이 뜬다.
+  var STATE_TEXT = {
+    error: "API 오류 — 새 데이터를 받지 못했습니다. 지금 보이는 숫자는 빌드할 때 저장한 2026-12-27 주 스냅샷입니다. [다시 읽기]",
+    slow: "느린 응답 — 저장된 스냅샷 다시 읽기가 4초를 넘었습니다. 연결이 느린 것 같습니다. 잠시만 더 기다려 주세요…",
+    empty: "빈 결과 — 이번 주에는 저장된 AI 답이 비어 있습니다. 질문 목록과 순위는 지난주 스냅샷을 보고 있습니다."
+  };
   function setStatus(cls, text) {
     var box = $("data-status");
     if (!box) return;
     box.className = "status-box " + (cls || "");
     var t = $("data-status-text"); if (t) t.textContent = text;
+  }
+  function setBanner(kind, text) {
+    var b = $("state-banner");
+    if (!b) return;
+    if (!text) { b.hidden = true; b.textContent = ""; return; }
+    b.className = "state-banner " + (kind || "");
+    b.textContent = text;
+    b.hidden = false;
   }
   function loadData(force) {
     var box = $("data-status");
@@ -378,12 +394,13 @@
     var ctrl = (window.AbortController) ? new AbortController() : null;
     var timedOut = false;
     setStatus("", "불러오는 중… 저장된 스냅샷을 다시 읽고 있습니다.");
-    var slowTimer = setTimeout(function () { timedOut = true; setStatus("slow", "4초가 넘습니다. 연결이 느린 것 같습니다. 잠시만 더 기다려 주세요…"); }, 4000);
+    setBanner("", "");
+    var slowTimer = setTimeout(function () { timedOut = true; setStatus("slow", STATE_TEXT.slow); setBanner("slow", STATE_TEXT.slow); }, 4000);
     var p;
     if (mode === "error") {
       p = new Promise(function (_, rej) { setTimeout(function () { rej(new Error("demo-error")); }, 400); });
     } else if (mode === "slow") {
-      p = new Promise(function (res) { setTimeout(res, 6000); }).then(function () { return fetch("data/discovery.json", { cache: "no-store" }); });
+      p = new Promise(function (res) { setTimeout(res, 9000); }).then(function () { return fetch("data/discovery.json", { cache: "no-store" }); });
     } else {
       p = fetch("data/discovery.json" + (force ? "?t=" + Date.now() : ""), { cache: "no-store", signal: ctrl ? ctrl.signal : undefined });
     }
@@ -392,14 +409,17 @@
       return r.json();
     }).then(function (d) {
       clearTimeout(slowTimer);
-      if (!d || d.answers_ok === 0) {
-        setStatus("err", "이번 주에는 저장된 답이 비어 있습니다. 지난주 스냅샷을 보고 있습니다. [다시 읽기]");
+      if (mode === "empty" || !d || d.answers_ok === 0) {
+        setStatus("err", STATE_TEXT.empty);
+        setBanner("err", STATE_TEXT.empty);
         return;
       }
+      setBanner("", "");
       setStatus("", "저장된 스냅샷을 읽었습니다 — 측정 주 " + d.week_start + " · 답 " + d.answers_ok + "편 · 청력검사 " + d.hearing_test_answers + "편 · Hz " + d.hz_answers + "편. 지금 보이는 숫자가 이 스냅샷과 같습니다.");
     }).catch(function () {
       clearTimeout(slowTimer);
-      setStatus("err", "새 데이터를 받지 못했습니다. 지금 보이는 숫자는 빌드할 때 저장한 2026-12-27 주 스냅샷입니다. [다시 읽기]");
+      setStatus("err", STATE_TEXT.error);
+      setBanner("err", STATE_TEXT.error);
     });
   }
 

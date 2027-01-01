@@ -22,15 +22,16 @@
 <meta name="theme-color" content="#F3EFE6">
 
 <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../static/style.css?v=44b2b578">
-<script src="../static/app.js?v=f5ded883" defer></script>
+<link rel="stylesheet" href="../static/style.css?v=7720de4c">
+<script src="../static/app.js?v=3bdc7e5f" defer></script>
 </head>
 <body>
 <header class="top"><div class="top-in">
   <a class="brand" href="../index.html"><span class="brand-word">몇 헤르츠</span><span class="brand-sub">GENRANK.COM 보청기 편</span></a>
   <nav class="top-nav" aria-label="차례">
     <a href="../index.html#test">검사</a>
-    <a href="../index.html#answers">AI 답 24편</a>
+    <a href="../index.html#quick">소리 없이</a>
+    <a href="../index.html#answers">GenRank 근거</a>
     <a href="../category/index.html">보청기 순위</a>
     <a href="../about/index.html">방법·출처</a>
   </nav>
@@ -52,15 +53,16 @@
 
 <h2>2. GenRank.com 데이터</h2>
 <p><b>출처: GenRank.com</b> · 측정 주 2026-12-27 (이전 측정 2026-12-20, 다음 측정 2027-01-03) · 방법론 7.3 · 한국 지수(language=ko). GenRank.com이 AI 6곳에 같은 질문을 하고 답변에 나온 이름을 세어 만든 ‘보청기’(products-health-hearing) 데이터입니다. 받은 응답은 그대로 <code>data/</code>에 저장해 두고 화면을 만들 때만 읽습니다.</p>
-<table class="data"><thead><tr><th>쓴 GenRank.com API v2 경로</th><th>무엇에 썼나</th></tr></thead><tbody>
-<tr><td><code>GET /api/v2/runs?language=ko</code></td><td>최신 완료 측정 주 확인</td></tr>
-<tr><td><code>GET /api/v2/categories/products-health-hearing</code></td><td>카테고리 정보(브랜드 193개·질문 4개)</td></tr>
-<tr><td><code>GET /api/v2/categories/products-health-hearing/rankings</code></td><td>순위 40위까지·지난주 순위</td></tr>
-<tr><td><code>GET /api/v2/categories/products-health-hearing/history</code></td><td>10주 순위·방법론 버전</td></tr>
-<tr><td><code>GET /api/v2/categories/products-health-hearing/questions</code></td><td>질문 4개</td></tr>
-<tr><td><code>GET /api/v2/categories/products-health-hearing/matrix</code></td><td>AI별 언급 수(최근 4주 96번 답)</td></tr>
-<tr><td><code>GET /api/v2/questions/results?slugs=…</code></td><td>질문 4개의 답 24편 원문·인용·개체</td></tr>
+<table class="data"><thead><tr><th>쓴 GenRank.com API v2 경로 (전부 https://www.genrank.com/api/v2)</th><th>무엇에 썼나</th></tr></thead><tbody>
+<tr><td><code>GET https://www.genrank.com/api/v2/runs?language=ko&amp;weeks=8</code></td><td>최신 완료 측정 주 확인</td></tr>
+<tr><td><code>GET https://www.genrank.com/api/v2/categories/products-health-hearing</code></td><td>카테고리 정보(브랜드 193개·질문 4개)</td></tr>
+<tr><td><code>GET https://www.genrank.com/api/v2/categories/products-health-hearing/rankings?limit=100</code></td><td>순위 40위까지·지난주 순위</td></tr>
+<tr><td><code>GET https://www.genrank.com/api/v2/categories/products-health-hearing/history?weeks=10&amp;top=20</code></td><td>10주 순위·방법론 버전</td></tr>
+<tr><td><code>GET https://www.genrank.com/api/v2/categories/products-health-hearing/questions?limit=20</code></td><td>질문 4개</td></tr>
+<tr><td><code>GET https://www.genrank.com/api/v2/categories/products-health-hearing/matrix?limit=20</code></td><td>AI별 언급 수(최근 4주 96번 답)</td></tr>
+<tr><td><code>GET https://www.genrank.com/api/v2/questions/results?slugs=health-hearing-best-general,health-hearing-best-general-2,health-hearing-best-general-3,health-hearing-transactional-general</code></td><td>질문 4개의 답 24편 원문·인용·개체</td></tr>
 </tbody></table>
+<p class="micro">모든 호출은 <code>scripts/fetch.py</code>의 <code>genrank()</code> 하나를 거쳐 <code>Authorization: Bearer &lt;환경변수 GENRANK_API_KEY&gt;</code>로 요청하고 2.2초 간격으로 부릅니다. 받은 응답은 <code>data/snapshot.json</code>·<code>data/answers.json</code>·<code>data/discovery.json</code>에 그대로 저장합니다.</p>
 <p class="micro">‘청력검사’ 14편(25회) · Hz·kHz 0편 · dB 1편 · 보조금·지원금 11편 · ‘117만/131만’ 4편 · ‘만 원’ 가격 7편 — 모두 저장한 답 원문(<code>data/answers.json</code>)에서 <code>scripts/fetch.py</code>가 정규식으로 센 값이고 <code>data/discovery.json</code>에 그대로 남아 있습니다. 뜻을 바꾸지 않기 위해 원문은 질문 페이지에서 전문을 보여 줍니다.</p>
 
 <h3>고음 한계를 GenRank.com 데이터와 엮는 방법 — 맞춤 상담 카드</h3>
@@ -68,7 +70,7 @@
 
 <h2>3. 키와 갱신</h2>
 <p>GenRank.com API 키는 빌드 환경변수 <code>GENRANK_API_KEY</code>(사용자 vault)에서만 읽으며 저장소·화면·<code>dist/</code> 어디에도 없습니다. <code>scripts/fetch.py</code>가 주 1회(일요일 00:00 KST 시작) 새 측정 주를 확인해 바뀐 주에만 다시 받고, <code>scripts/build.py</code>가 정적 HTML과 공유 그림을 다시 만듭니다. GitHub Actions(<code>.github/workflows/refresh.yml</code>)도 같은 순서로 매일 확인합니다.</p>
-<p>응답이 없거나 느리거나 빈 경우: 화면의 ‘저장된 스냅샷 다시 읽기’가 불러오는 중 → 4초 넘으면 느림 → 실패(지난 스냅샷을 보여 준다는 안내) 순으로 알립니다. 답이 비어 있는 주는 ‘이번 주에는 저장된 답이 비어 있습니다’로 알립니다. 주소에 <code>?state=error</code>, <code>?state=slow</code>, <code>?state=empty</code>를 붙여 그 화면을 볼 수 있습니다.</p>
+<p>응답이 없거나 느리거나 빈 경우: 화면의 ‘저장된 스냅샷 다시 읽기’가 불러오는 중 → 4초 넘으면 느림 → 실패(지난 스냅샷을 보여 준다는 안내) 순으로 알립니다. 답이 비어 있는 주는 ‘이번 주에는 저장된 답이 비어 있습니다’로 알립니다. 주소에 <code>?state=error</code>, <code>?state=slow</code>, <code>?state=empty</code>를 붙여 그 화면을 볼 수 있습니다. 상태는 화면 맨 위 띠(<code>#state-banner</code>)와 상태 줄(<code>#data-status</code>)에 동시에 뜨고, 문구는 <code>static/app.js</code>의 <code>loadData()</code>·<code>setBanner()</code> 한 곳에서 정합니다. 소리를 낼 수 없는 브라우저(Web Audio 없음)에는 “이 브라우저에서는 소리를 낼 수 없습니다…”를 보여 주고 <a href="../index.html#quick">소리 없이 바로 보기</a>로 같은 상담 카드를 쓸 수 있습니다.</p>
 
 <h2>4. 데이터 해석 주의</h2>
 <p>순위와 점수는 제품의 품질·판매량이 아니라 AI 답변에 이름이 나온 정도입니다. 점수(score)는 한 카테고리·한 주 안에서만 비교할 수 있는 값입니다. 이 사이트의 계산(편수 세기·참고 구간)은 GenRank.com의 발표가 아닙니다. GenRank.com 이용약관 3조에 따라 출처 “출처: GenRank.com”을 밝혀 쓰며, 원자료를 다시 파는 서비스가 아닙니다.</p>

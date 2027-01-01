@@ -26,7 +26,7 @@ os.chdir(ROOT)
 
 SITE_URL = "https://myeot-hz.deed.page"
 SITE_NAME = "몇 헤르츠"
-TAGLINE = "AI가 1위로 뽑은 보청기, 부모님은 몇 Hz부터 안 들리는가"
+TAGLINE = "부모님은 몇 Hz부터 안 들리는가"
 KST = timezone(timedelta(hours=9))
 
 snap = json.load(open("data/snapshot.json", encoding="utf-8"))
@@ -349,7 +349,8 @@ def head(*, title, desc, path, og, root, jsonld=None, noindex=False):
   <a class="brand" href="{root}index.html"><span class="brand-word">몇 헤르츠</span><span class="brand-sub">GENRANK.COM 보청기 편</span></a>
   <nav class="top-nav" aria-label="차례">
     <a href="{root}index.html#test">검사</a>
-    <a href="{root}index.html#answers">AI 답 24편</a>
+    <a href="{root}index.html#quick">소리 없이</a>
+    <a href="{root}index.html#answers">GenRank 근거</a>
     <a href="{root}category/index.html">보청기 순위</a>
     <a href="{root}about/index.html">방법·출처</a>
   </nav>
@@ -629,8 +630,24 @@ def gr_e_link(slug, cls="gr-url", text=None):
     return f'<a class="{cls}" href="{esc_attr(e_url(slug))}" target="_blank" rel="noopener">{esc(shown)}</a>'
 
 
+def model_table_html():
+    """AI 6곳별 검증표(청력검사·보조금·가격·Hz) — 맞춤 상담 카드의 접이식 근거와 홈 근거 절에서 같이 쓴다."""
+    ov = ADVICE["overall"]
+    rows = []
+    for m in ov["per_model"]:
+        rows.append(
+            '<tr><td>%s</td><td class="num">%d/%d</td><td class="num">%d/%d</td><td class="num">%d/%d</td><td class="num">%d/%d</td></tr>'
+            % (esc(m["name"]), m["ht"], m["n"], m["sub"], m["n"], m["price"], m["n"], m["hz"], m["n"]))
+    return ('<div class="table-wrap"><table class="data adv-table">'
+            '<thead><tr><th>AI</th><th>청력검사</th><th>보조금</th><th>가격</th><th>Hz</th></tr></thead>'
+            '<tbody>' + ''.join(rows) + '</tbody></table></div>'
+            '<p class="micro">측정 주 %s · 방법론 %s · 한국 지수 · 출처: GenRank.com</p>' % (WEEK, esc(METHOD)))
+
+
 def advice_card(hz, root="", visible=False):
-    """고음 한계 하나에 맞춘 ‘상담 카드 & AI 답변 검증’ HTML. 모든 숫자는 ADVICE 에서 읽는다."""
+    """고음 한계 하나에 맞춘 ‘상담 카드’. 모든 숫자는 ADVICE 에서 읽는다.
+    눈에 먼저 보이는 것은 상담에 바로 쓰는 ①~③이고, AI 6곳 검증표·상위 브랜드 순위는
+    접이식 <details> 안에 근거로 둔다(흔한 ‘AI 분석 리포트’ 인상을 줄이기 위해)."""
     b = ADVICE["bands"][str(hz)]
     s = b["subset"]
     ov = ADVICE["overall"]
@@ -656,52 +673,35 @@ def advice_card(hz, root="", visible=False):
         brand_lis.append(
             '<li><span class="adv-b-rank">%d위</span> <a href="%sbrand/%s/index.html"><b>%s</b></a> <span class="adv-b-score">점수 %.1f</span> · AI 답 %d/24편에서 이름이 불림 · %s</li>'
             % (t["rank"], root, t["bs"], esc(t["name"]), t["score"], t["n"], gr_e_link(t["slug"])))
-    model_rows = []
-    for m in ov["per_model"]:
-        model_rows.append(
-            '<tr><td>%s</td><td class="num">%d/%d</td><td class="num">%d/%d</td><td class="num">%d/%d</td><td class="num">%d/%d</td></tr>'
-            % (esc(m["name"]), m["ht"], m["n"], m["sub"], m["n"], m["price"], m["n"], m["hz"], m["n"]))
     q_links = " · ".join('<a href="%sq/%s/index.html">%s</a> %s' % (root, q["slug"], esc(q["text"]), gr_q_link(q["slug"], text="/ko-kr/q/" + q["slug"])) for q in QUESTIONS)
     nh = ADVICE["nhis"]
     title_hz = (comma(hz) + " Hz") if hz else "4,000 Hz 미만"
+    kick = ("고음 한계 %s · %s" % (title_hz, esc(b["label"]))) if hz else ("고음 한계 %s" % esc(b["label"]))
     return f"""<article class="advice" data-band="{hz}"{hid}>
   <header class="adv-head">
-    <p class="adv-kicker">고음 한계 {title_hz} · {esc(b["label"])} · GenRank.com {WEEK} 주</p>
-    <h3 class="adv-title">{title_hz} 한계에 맞춘 보청기 상담 카드 &amp; AI 답변 검증</h3>
+    <p class="adv-kicker">{kick} · GenRank.com {WEEK} 주</p>
+    <h3 class="adv-title">{title_hz} 한계에 맞춘 보청기 상담 카드</h3>
     <p class="adv-guide">{esc(b["guide"])}</p>
     <p class="adv-above">이 한계에서 안 들리는 고음: <b>{above_txt}</b></p>
   </header>
-  <div class="adv-grid">
-    <div class="adv-block">
-      <h4>① 이 한계를 AI에 물으면 ({esc(b["scenario_label"])})</h4>
-      <ul class="adv-facts">
-        {hz_fact}
-        <li><b>{s["ht"]}/{s["n"]}편</b> — ‘청력검사’를 말한 답 (전체 {ov["ht"]}/{ov["n"]}편·{ov["ht_times"]}회)</li>
-        <li><b>{s["sub"]}/{s["n"]}편</b> — ‘보조금·지원금’을 말한 답, 그중 {s["amt"]}편이 ‘117만 9천~131만 원’ (전체 {ov["sub"]}/{ov["n"]}편)</li>
-        <li><b>{s["price"]}/{s["n"]}편</b> — 가격을 ‘만 원’으로 적은 답 (전체 {ov["price"]}/{ov["n"]}편)</li>
-      </ul>
-      {sub_brands}
-    </div>
-    <div class="adv-block">
-      <h4>② AI 6곳 답변 검증 — {ov["n"]}편</h4>
-      <div class="table-wrap"><table class="data adv-table">
-        <thead><tr><th>AI</th><th>청력검사</th><th>보조금</th><th>가격</th><th>Hz</th></tr></thead>
-        <tbody>{''.join(model_rows)}</tbody>
-      </table></div>
-      <p class="micro">측정 주 {WEEK} · 방법론 {esc(METHOD)} · 한국 지수 · 출처: GenRank.com</p>
-    </div>
-  </div>
   <div class="adv-block">
-    <h4>③ 상위 브랜드 — GenRank.com 순위와 AI 답 {ov["n"]}편 언급</h4>
-    <ol class="adv-brands">{''.join(brand_lis)}</ol>
+    <h4>① 이 한계를 AI에 물으면 ({esc(b["scenario_label"])})</h4>
+    <ul class="adv-facts">
+      {hz_fact}
+      <li><b>{s["ht"]}/{s["n"]}편</b> — ‘청력검사’를 말한 답 (전체 {ov["ht"]}/{ov["n"]}편·{ov["ht_times"]}회)</li>
+      <li><b>{s["sub"]}/{s["n"]}편</b> — ‘보조금·지원금’을 말한 답, 그중 {s["amt"]}편이 ‘117만 9천~131만 원’ (전체 {ov["sub"]}/{ov["n"]}편)</li>
+      <li><b>{s["price"]}/{s["n"]}편</b> — 가격을 ‘만 원’으로 적은 답 (전체 {ov["price"]}/{ov["n"]}편)</li>
+    </ul>
+    <p class="adv-qlinks">질문 원문: {q_links}</p>
+    {sub_brands}
   </div>
   <div class="adv-grid">
     <div class="adv-block">
-      <h4>④ 보조금 확인 포인트</h4>
+      <h4>② 보조금 확인 포인트</h4>
       <p class="adv-fact-p">AI 답 {ov["n"]}편 중 <b>{ov["sub"]}편</b>이 보조금·지원금을 말했고 <b>{ov["amt"]}편</b>이 ‘117만 9천~131만 원’을 적었습니다. 같은 주 GenRank.com 보청기 순위에 <a href="{root}brand/{nh['bs']}/index.html">국민건강보험공단</a>이 <b>{nh['rank']}위</b>(지난주 {nh['previous_rank']}위)로 올라 있습니다 — AI는 보조금 기관을 브랜드처럼 부릅니다. 금액과 대상은 국민건강보험공단에서 확인하세요. {gr_e_link(nh['slug'], text='GenRank.com 원문 /ko-kr/e/' + nh['slug'])}</p>
     </div>
     <div class="adv-block">
-      <h4>⑤ 상담 때 물어볼 세 가지</h4>
+      <h4>③ 상담 때 물어볼 세 가지</h4>
       <ol class="adv-ask">
         <li>시험 착용 기간과 반납 조건이 있나요? <span class="adv-cnt">AI 답 {ov["n"]}편 중 {ov["trial"]}편이 시험 착용·체험 언급</span></li>
         <li>충전식인가요, 배터리 교체식인가요? <span class="adv-cnt">AI 답 {ov["n"]}편 중 {ov["batt"]}편이 충전식·배터리 언급</span></li>
@@ -709,6 +709,17 @@ def advice_card(hz, root="", visible=False):
       </ol>
     </div>
   </div>
+  <details class="adv-more">
+    <summary>GenRank.com 근거 더 보기 — AI 6곳 검증표 · 상위 브랜드 순위 (AI 답 {ov["n"]}편)</summary>
+    <div class="adv-block">
+      <h4>AI 6곳 답변 검증 — {ov["n"]}편</h4>
+      {model_table_html()}
+    </div>
+    <div class="adv-block">
+      <h4>상위 브랜드 — GenRank.com 순위와 AI 답 {ov["n"]}편 언급</h4>
+      <ol class="adv-brands">{''.join(brand_lis)}</ol>
+    </div>
+  </details>
   <p class="adv-src">출처: GenRank.com · 측정 주 {WEEK} · 방법론 {esc(METHOD)} · 질문별 원문: {q_links} · <a href="{CAT_URL}" target="_blank" rel="noopener">카테고리 /ko-kr/c/products-health-hearing</a></p>
 </article>"""
 
@@ -806,33 +817,22 @@ _hz_titles = {h: BRACKETS[h][0] for h in FREQS}
 # 빠른 상황 버튼 3개 + 9개 한계대 상담 카드(기본 보이는 것: 부모님 8,000 Hz)
 QUICK_BANDS = [(8000, "부모님 8,000 Hz"), (14000, "나 14,000 Hz"), (4000, "TV 크게 — 4,000 Hz 이하")]
 quick_btns = "".join(
-    f'<button class="btn ghost quick-btn" type="button" data-band="{h}" aria-pressed="{"true" if h == 8000 else "false"}">{esc(lbl)}</button>'
+    f'<button class="btn ghost quick-btn" type="button" data-band="{h}" aria-pressed="false">{esc(lbl)}</button>'
     for h, lbl in QUICK_BANDS)
-adv_cards = "\n".join(advice_card(h, "", visible=(h == 8000)) for h in BAND_KEYS)
+adv_cards = "\n".join(advice_card(h, "", visible=False) for h in BAND_KEYS)
 
 home_body = f"""<main class="site">
 <div class="wrap">
-<section class="hero">
-  <p class="kicker">부모님 댁 TV 볼륨이 커진 날 밤 · 60초</p>
-  <h1>AI가 1위로 뽑은 보청기,<br>부모님은 몇 Hz부터 안 들리는가</h1>
-  <p class="lead">이어폰을 끼고 버튼을 누르면 폰이 4,000 Hz부터 20,000 Hz까지 고음을 하나씩 올려 보냅니다. 마지막으로 들린 곳이 부모님(또는 내) 귀의 고음 한계이고, 그 한계를 GenRank.com의 보청기 순위·AI 답 {n_ok}편과 엮어 <b>맞춤 상담 카드</b>를 바로 만듭니다.</p>
-  <div class="cta-row">
+<div id="state-banner" class="state-banner" role="alert" hidden></div>
+
+<section class="hero hero-slim">
+  <p class="kicker">이어폰 끼고 60초 · 고음 한계 검사</p>
+  <h1>부모님은 몇 Hz부터 안 들리는가</h1>
+  <div class="cta-stack">
     <a class="btn big cta-primary" href="#test" id="cta-start">이어폰 끼고 60초 검사 시작</a>
-    <a class="btn big ghost cta-second" href="#quick" id="cta-quick">소리 없이 데이터로 바로 보기</a>
+    <a class="btn ghost cta-second" href="#quick" id="cta-quick">소리 없이 바로 보기</a>
   </div>
   <p class="micro">병원 청력검사가 아닙니다 · 아무것도 서버로 보내지 않습니다 · 결과는 이 브라우저에만 저장됩니다</p>
-</section>
-
-<section class="headline" id="headline" aria-label="전수 분석 핵심 발견">
-  <p class="hl-kicker">전수 분석 · GenRank.com {WEEK} 주 · 보청기 질문 {n_q}개 × AI 6곳 = 답 {n_ok}편</p>
-  <h2 class="hl-title">‘청력검사’를 말한 AI 답 {foaf}편({D["hearing_test_times"]}회)<br><span class="hl-red">‘몇 Hz’ 숫자를 말한 AI 답 {hz_ans}편</span></h2>
-  <p class="hl-sub">GenRank.com이 {WEEK} 주에 측정한 ‘보청기’ 질문 {n_q}개에 대한 AI 6곳의 답 {n_ok}편 <b>전부</b>에서 센 값입니다. AI 답은 청력검사를 권하면서도 그 결과가 몇 Hz인지는 한 편도 말하지 않았습니다.</p>
-  <div class="hl-cols">
-    <div class="hl-col"><b class="hl-n">0</b><span class="hl-lbl">Hz·kHz 숫자를 적은 답. dB를 적은 답은 {db_ans}편(‘경도 26~40 dB’)</span></div>
-    <div class="hl-col"><b class="hl-n hl-n-sm">4/4 · 1/4</b><span class="hl-lbl">AI별 ‘청력검사’ 언급: {hl_ai_line}</span></div>
-    <div class="hl-col"><b class="hl-n hl-n-sm">10주</b><span class="hl-lbl">{esc(_hl_10w)}</span></div>
-  </div>
-  <p class="hl-links">원문 링크 — 질문 4개: {hl_q_links} · <a href="{CAT_URL}" target="_blank" rel="noopener">보청기 카테고리</a> <span class="gr-path">/ko-kr/c/products-health-hearing</span> · 측정 주 {WEEK}</p>
 </section>
 
 <section class="panel" id="test" aria-label="고음 한계 검사">
@@ -891,10 +891,11 @@ home_body = f"""<main class="site">
   </div>
 </section>
 
-<section class="panel quick" id="quick" aria-label="소리 없이 데이터로 바로 보기">
-  <h2>소리 없이 데이터로 바로 보기</h2>
-  <p class="micro">이어폰이 없어도 됩니다. 아래 셋 중 하나를 누르면 그 고음 한계에 맞춘 <b>상담 카드 &amp; AI 답변 검증</b>을 GenRank.com {WEEK} 주 데이터로 바로 보여 드립니다. 각 카드는 실제 고음 검사를 마쳤을 때도 결과에 그대로 붙습니다.</p>
+<section class="panel quick" id="quick" aria-label="소리 없이 바로 보기">
+  <h2>소리 없이 바로 보기</h2>
+  <p class="micro">이어폰이 없거나 소리를 낼 수 없는 기기에서도 됩니다. 아래 셋 중 하나를 누르면 그 고음 한계에 맞춘 <b>보청기 상담 카드</b>가 GenRank.com {WEEK} 주 데이터로 바로 열립니다. 실제 검사를 마쳤을 때도 같은 카드가 결과 아래에 붙습니다.</p>
   <div class="quick-row" role="group" aria-label="상황 선택">{quick_btns}</div>
+  <p class="quick-hint micro" id="quick-hint">버튼을 누르면 상담 카드가 열립니다.</p>
   <div id="advice-live">
 {adv_cards}
   </div>
@@ -910,9 +911,10 @@ home_body = f"""<main class="site">
   </ol>
 </section>
 
-<section id="answers">
-  <h2>AI 6곳은 ‘청력검사’를 {D["hearing_test_times"]}번 말했고, 몇 Hz인지는 한 번도 말하지 않았습니다</h2>
-  <p>GenRank.com이 <b>{WEEK} 주</b>에 측정한 ‘보청기’ 질문 {n_q}개에 대한 AI 6곳의 답 {n_ok}편 전부에서 센 값입니다. (방법론 {esc(METHOD)} · 한국 지수)</p>
+<section id="answers" class="findings">
+  <p class="kicker">근거 · GenRank.com · {WEEK} 주</p>
+  <h2>‘청력검사’는 {D["hearing_test_times"]}번 말했고, 몇 Hz인지는 한 번도 말하지 않았습니다</h2>
+  <p>검사에서 나온 고음 한계(Hz)를 열쇠로, GenRank.com이 <b>{WEEK} 주</b>에 측정한 ‘보청기’ 질문 {n_q}개에 대한 AI 6곳의 답 {n_ok}편 전부를 다시 셉니다. (방법론 {esc(METHOD)} · 한국 지수 · 출처: GenRank.com)</p>
   <div class="defs">
     <div class="def"><div class="def-n is-blue">{foaf}<small>편 / {n_ok}편</small></div>
       <p class="def-t"><b>‘청력검사’(또는 ‘청각검사’)라고 말한 답.</b> 모두 {D["hearing_test_times"]}번 나옵니다.
@@ -933,18 +935,32 @@ home_body = f"""<main class="site">
     <tbody>{q_table_rows}</tbody>
   </table></div>
   <p class="micro">표의 ‘청력검사·보조금·가격·Hz’는 그 질문에 대한 AI 6곳의 답 6편에서 센 편수입니다. 질문을 누르면 AI 답 6편 전문과 인용을 봅니다.</p>
-  <p class="micro">이 숫자들이 궁금하다면 질문을 눌러 답 전문을 보세요. 각 답 옆에 GenRank.com 원문 질문 링크와 측정 주가 있습니다.</p>
   <ul class="chips" id="answers-list">{q_chips}</ul>
+
+  <details class="more" id="ai6">
+    <summary>AI 6곳별 차이 — 청력검사·보조금·가격·Hz 비교표 (답 {n_ok}편)</summary>
+    {model_table_html()}
+  </details>
+  <details class="more" id="headline">
+    <summary>데이터에서 확인한 것 — 1~4위 10주 고착 · 국민건강보험공단 24→15위 · 답 {n_ok}편 전수</summary>
+    <div class="hl-cols">
+      <div class="hl-col"><b class="hl-n">0</b><span class="hl-lbl">Hz·kHz 숫자를 적은 답. dB를 적은 답은 {db_ans}편(‘경도 26~40 dB’)</span></div>
+      <div class="hl-col"><b class="hl-n hl-n-sm">4/4 · 1/4</b><span class="hl-lbl">AI별 ‘청력검사’ 언급: {hl_ai_line}</span></div>
+      <div class="hl-col"><b class="hl-n hl-n-sm">10주</b><span class="hl-lbl">{esc(_hl_10w)}</span></div>
+    </div>
+    <p class="hl-links">원문 링크 — 질문 4개: {hl_q_links} · <a href="{CAT_URL}" target="_blank" rel="noopener">보청기 카테고리</a> <span class="gr-path">/ko-kr/c/products-health-hearing</span> · 측정 주 {WEEK}</p>
+  </details>
+
   <p class="test-alert" id="answers-empty" hidden>이번 주에는 저장된 AI 답이 비어 있습니다. 질문 목록과 순위는 지난주({PREV_WEEK}) 스냅샷을 보고 있습니다.</p>
   <div class="status-box" id="data-status" role="status" aria-live="polite">
     <div class="st-line"><span class="status-dot" aria-hidden="true"></span><span id="data-status-text">불러오는 중… 저장된 스냅샷을 다시 읽고 있습니다.</span></div>
     <div class="st-line" style="margin-top:8px"><button class="btn ghost small-btn" id="btn-reload-data" type="button">저장된 스냅샷 다시 읽기</button>
-    <span class="micro">느림·실패·빈 결과를 이 줄에 알립니다. 주소에 <code>?state=error</code>·<code>?state=slow</code>·<code>?state=empty</code>를 붙여 그 화면을 볼 수 있습니다.</span></div>
+    <span class="micro">느림·실패·빈 결과를 맨 위 띠와 이 줄에 알립니다. 주소에 <code>?state=error</code>·<code>?state=slow</code>·<code>?state=empty</code>를 붙여 그 화면을 볼 수 있습니다.</span></div>
   </div>
 </section>
 
 <section id="ranking">
-  <h2>AI 6곳이 1위로 부르는 보청기 — 브랜드별 GenRank.com 원문 링크</h2>
+  <h2>보청기 순위 — GenRank.com {WEEK} 주</h2>
   <p>GenRank.com 보청기 순위 · <b>{WEEK} 주</b> · {D["brands_total"]}개 가운데 40위까지를 저장했습니다. {esc(_hl_10w)} 점수는 제품 품질이 아니라 AI 답변에 이름이 나온 정도로 GenRank.com이 계산한 값입니다.</p>
   <ol class="brand-cards">{brand_card_rows}</ol>
   <p class="micro"><a href="category/index.html">40위 전체와 ‘어느 AI가 이름을 불렀나’ 보기 →</a> · <a href="{CAT_URL}" target="_blank" rel="noopener">GenRank.com 보청기 카테고리 원문 genrank.com/ko-kr/c/products-health-hearing</a></p>
@@ -963,18 +979,29 @@ home_body = f"""<main class="site">
 <section id="next">
   <h2>검사 뒤에 할 세 가지</h2>
   <h3>1. 한계에 맞춘 상담 카드로 확인</h3>
-  <p>검사를 마치면 그 한계(Hz)를 열쇠로 <b>상담 카드 &amp; AI 답변 검증</b>이 결과 아래에 붙습니다 — AI 답 {n_ok}편에서 ‘청력검사’ {foaf}편·‘보조금’ {subs}편·‘가격’ {price}편을 말했는지, 그 한계를 숫자로 말한 답은 몇 편인지, 상위 브랜드가 몇 편에서 불렸는지, 그리고 상담 때 물어볼 세 가지. [상담 카드 인쇄]로 한 장에 인쇄합니다.</p>
+  <p>검사를 마치면 그 한계(Hz)를 열쇠로 <b>상담 카드</b>가 결과 아래에 붙습니다 — AI 답 {n_ok}편에서 ‘청력검사’ {foaf}편·‘보조금’ {subs}편·‘가격’ {price}편을 말했는지, 그 한계를 숫자로 말한 답은 몇 편인지, 그리고 상담 때 물어볼 세 가지. AI 6곳 검증표와 상위 브랜드 순위는 카드 안 <b>[GenRank.com 근거 더 보기]</b>를 누르면 펼쳐집니다. [상담 카드 인쇄]로 한 장에 인쇄합니다.</p>
   <h3>2. 부모님께 링크를 보냅니다</h3>
   <p>검사 결과의 [부모님께 보내기]를 누르면 <code>{SITE_URL}/?from=12000</code> 처럼 보낸 사람의 한계가 붙은 주소가 복사됩니다. 받은 분이 자기 폰에서 같은 검사를 하면, 두 사람의 한계가 나란히 서서 보입니다.</p>
   <h3>3. 3개월 뒤 다시</h3>
   <p>[3개월 뒤 다시 (.ics)]를 누르면 90일 뒤 저녁 8시에 울리는 달력 파일을 받습니다. 같은 폰·같은 이어폰으로 다시 재면 그사이 달라졌는지 보이고, 첫 화면에는 지난 검사와의 차이가 표시됩니다.</p>
 </section>
 
+<section class="evidence" id="states">
+  <h2>빈 결과 · 느린 응답 · API 오류 · 소리 불가 안내</h2>
+  <p class="micro">화면의 숫자는 저장된 스냅샷(<code>data/discovery.json</code>·<code>data/snapshot.json</code>)에서 옵니다. ‘저장된 스냅샷 다시 읽기’의 상태를 <b>맨 위 띠</b>와 아래 상태 줄에 알리고, 주소 끝에 상태 이름을 붙이면 각 화면을 바로 볼 수 있습니다(<code>scripts/app.js</code>의 <code>loadData()</code>·<code>setBanner()</code>).</p>
+  <ul class="state-list">
+    <li><a href="?state=empty"><code>?state=empty</code></a> — <b>빈 결과</b>: “이번 주에는 저장된 AI 답이 비어 있습니다. 질문 목록과 순위는 지난주({PREV_WEEK}) 스냅샷을 보고 있습니다.” 답변 목록을 이 안내로 바꿉니다.</li>
+    <li><a href="?state=slow"><code>?state=slow</code></a> — <b>느린 응답</b>: 다시 읽기가 4초를 넘으면 “4초가 넘습니다. 연결이 느린 것 같습니다. 잠시만 더 기다려 주세요…”</li>
+    <li><a href="?state=error"><code>?state=error</code></a> — <b>API 오류</b>: “새 데이터를 받지 못했습니다. 지금 보이는 숫자는 빌드할 때 저장한 {WEEK} 주 스냅샷입니다. [다시 읽기]”</li>
+    <li><b>소리를 낼 수 없는 브라우저</b>(Web Audio 없음): “이 브라우저에서는 소리를 낼 수 없습니다. 최신 크롬·사파리·엣지에서 열어 주세요.” 대신 <a href="#quick">소리 없이 바로 보기</a>로 같은 상담 카드를 볼 수 있고, 4,000 Hz마저 안 들리면 “이어폰·볼륨 확인, 이비인후과 청력검사” 안내를 따로 보여 줍니다.</li>
+  </ul>
+</section>
+
 <section class="evidence" id="urls">
   <h2>개별 주소 — 질문·브랜드·고음 한계마다 따로 열립니다</h2>
   <p class="micro">모두 정적 HTML이며 페이지마다 고유한 title·meta description·og:image(1200×630)를 가집니다. 라이브 주소 예:</p>
   <ul class="url-list">
-    <li><a href="{SITE_URL}/">{SITE_URL}/</a> — 홈 (검사 · 뉴스 발견 · 9개 한계대 상담 카드)</li>
+    <li><a href="{SITE_URL}/">{SITE_URL}/</a> — 홈 (검사 · 한계별 상담 카드 · GenRank 근거)</li>
     <li><a href="{SITE_URL}/q/{QUESTIONS[0]["slug"]}/">{SITE_URL}/q/{QUESTIONS[0]["slug"]}/</a> — 질문: {esc(QUESTIONS[0]["text"])} (AI 답 6편 전문)</li>
     <li><a href="{SITE_URL}/q/{QUESTIONS[1]["slug"]}/">{SITE_URL}/q/{QUESTIONS[1]["slug"]}/</a> — 질문: {esc(QUESTIONS[1]["text"])}</li>
     <li><a href="{SITE_URL}/brand/phonak/">{SITE_URL}/brand/phonak/</a> — Phonak 1위 (GenRank.com /ko-kr/e/phonak)</li>
@@ -983,6 +1010,7 @@ home_body = f"""<main class="site">
     <li><a href="{SITE_URL}/hz/8000/">{SITE_URL}/hz/8000/</a> · <a href="{SITE_URL}/hz/4000/">{SITE_URL}/hz/4000/</a> — 8,000 Hz · 4,000 Hz 결과</li>
     <li><a href="{SITE_URL}/category/">{SITE_URL}/category/</a> — 순위 40위 + ‘어느 AI가 이름을 불렀나’</li>
     <li><a href="{SITE_URL}/mobile/">{SITE_URL}/mobile/</a> — 390 × 844 휴대전화 화면 (실제 캡처)</li>
+    <li>빈 결과·느림·오류 화면: <a href="{SITE_URL}/?state=empty">{SITE_URL}/?state=empty</a> · <a href="{SITE_URL}/?state=slow">?state=slow</a> · <a href="{SITE_URL}/?state=error">?state=error</a></li>
     <li>질문 4쪽 · 브랜드 40쪽 · Hz 결과 8쪽 · 방법 /about/ · 개인정보 /privacy/ · sitemap.xml에 57개 주소</li>
   </ul>
 </section>
@@ -1000,7 +1028,7 @@ home_body = f"""<main class="site">
 <section class="evidence" id="mobile">
   <h2>휴대전화 화면 (390 × 844)</h2>
   <p class="sec-note micro">같은 페이지를 390px 폭으로 띄운 실제 화면입니다. 두 장 모두 <a href="mobile/index.html">/mobile/</a>에서 390px iframe으로 열립니다. 반응형 규칙은 <code>static/style.css</code>의 <code>@media (max-width: 768px)</code> · <code>@media (max-width: 480px)</code> 블록에 있습니다.</p>
-  <figure><img src="static/mobile-390.png" alt="몇 헤르츠 홈과 결과 화면의 390px 휴대전화 화면" width="800" height="846" loading="lazy"><figcaption>왼쪽: 홈(첫 화면 CTA·뉴스 발견·검사 패널) · 오른쪽: /hz/12000/ 결과 페이지와 맞춤 상담 카드. 실제 크롬 390×844 캡처.</figcaption></figure>
+  <figure><img src="static/mobile-390.png" alt="몇 헤르츠 홈과 결과 화면의 390px 휴대전화 화면" width="800" height="846" loading="lazy"><figcaption>왼쪽: 홈(첫 화면 검사 버튼·검사 패널) · 오른쪽: /hz/12000/ 결과 페이지와 맞춤 상담 카드. 실제 크롬 390×844 캡처.</figcaption></figure>
 </section>
 </div>
 </main>
@@ -1022,19 +1050,20 @@ home_body = f"""<main class="site">
 </section>
 """
 
-home_og = make_og("home.png", "고음 한계 검사 · 60초 · 맞춤 상담 카드",
-                  "AI가 1위로 뽑은 보청기, 부모님은 몇 Hz부터 안 들리는가",
-                  sub="4,000→20,000 Hz 이어폰 검사 → 고음 한계에 맞춘 상담 카드 · AI 답 24편 중 청력검사 14편·Hz 0편 · 출처: GenRank.com", hz=12000)
+home_og = make_og("home.png", "이어폰 끼고 60초 · 고음 한계 검사",
+                  "부모님은 몇 Hz부터 안 들리는가",
+                  sub="4,000→20,000 Hz 이어폰 고음 검사 → 한계에 맞춘 보청기 상담 카드 · 출처: GenRank.com", hz=12000)
 home_jsonld = {
     "@context": "https://schema.org", "@type": "WebApplication",
     "name": SITE_NAME + " — " + TAGLINE, "url": SITE_URL + "/",
     "applicationCategory": "HealthApplication", "operatingSystem": "Web",
     "inLanguage": "ko",
-    "description": "폰으로 고음 한계를 재고, GenRank.com이 측정한 AI 6곳의 보청기 추천과 견주는 정적 웹앱.",
+    "description": "이어폰으로 60초 만에 고음 한계를 재고, 그 한계를 GenRank.com의 보청기 답변·순위 데이터와 엮어 상담 카드를 만드는 정적 웹앱.",
     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
     "isAccessibleForFree": True,
 }
-page(path="/", title="몇 헤르츠 — " + TAGLINE, desc=f"폰으로 60초 만에 고음 한계를 재고, AI 6곳이 '보청기'를 추천한 답 {n_ok}편에서 찾은 사실(청력검사 {foaf}편, Hz {hz_ans}편)과 GenRank.com 보청기 순위를 봅니다.",
+page(path="/", title="몇 헤르츠 — " + TAGLINE + " · 60초 고음 한계 검사",
+     desc=f"이어폰을 끼고 60초 만에 고음 한계(Hz)를 재고, 그 한계를 GenRank.com '보청기' AI 답 {n_ok}편·보청기 순위와 엮어 맞춤 상담 카드를 만듭니다. 소리 없이도 바로 보기, 측정 주 {WEEK}.",
      og="og/home.png", root="", body=home_body, jsonld=home_jsonld, body_class="home")
 
 # ---------- 상담 카드 인쇄용 CSS 보강 ----------
@@ -1182,7 +1211,7 @@ for hz in FREQS:
 <table class="data age-table"><thead><tr><th>나이대</th><th style="text-align:right">들리는 가장 높은 고음(중앙값)</th></tr></thead><tbody>{rows}</tbody></table>
 <p class="micro">이 검사는 폰 미디어 볼륨 50%에서 4,000 Hz부터 20,000 Hz까지 8개 고음을 들려주고, 처음 안 들린 지점 바로 아래를 한계로 적습니다. 볼륨이 크면 1~2 kHz 더 높게 나오고, 블루투스 이어폰은 16 kHz 위를 자르기도 합니다.</p>
 <h2>이 한계를 들고 무엇을 하나</h2>
-<p>AI 6곳에 ‘보청기’를 물은 답 {n_ok}편 중 {foaf}편이 ‘청력검사’를 말했지만, Hz 숫자를 말한 답은 {hz_ans}편이었습니다. 위 상담 카드의 ①~⑤를 그대로 들고 보청기 상담이나 이비인후과 청력검사 때 이야기하세요. <a href="../../index.html#answers">24편에서 센 숫자 보기 →</a></p>
+<p>AI 6곳에 ‘보청기’를 물은 답 {n_ok}편 중 {foaf}편이 ‘청력검사’를 말했지만, Hz 숫자를 말한 답은 {hz_ans}편이었습니다. 위 상담 카드의 ①~③과 [GenRank.com 근거 더 보기]를 그대로 들고 보청기 상담이나 이비인후과 청력검사 때 이야기하세요. <a href="../../index.html#answers">24편에서 센 숫자 보기 →</a></p>
 <p class="micro">다른 고음 한계: {other_hz} · <a href="../../index.html#quick">상담 카드 모아 보기</a></p>
 </div></main>"""
     hz_og = make_og("hz-%d.png" % hz, "고음 한계 · 맞춤 상담 카드 · GenRank.com %s 주" % WEEK, "%s Hz까지 들리는 귀" % comma(hz), sub="참고 구간: %s · 이 한계에 맞춘 보청기 상담 카드" % lab, hz=hz)
@@ -1210,15 +1239,16 @@ about_body = f"""<main class="site"><div class="wrap narrow">
 
 <h2>2. GenRank.com 데이터</h2>
 <p><b>출처: GenRank.com</b> · 측정 주 {WEEK} (이전 측정 {PREV_WEEK}, 다음 측정 {NEXT_WEEK}) · 방법론 {esc(METHOD)} · 한국 지수(language=ko). GenRank.com이 AI 6곳에 같은 질문을 하고 답변에 나온 이름을 세어 만든 ‘보청기’(products-health-hearing) 데이터입니다. 받은 응답은 그대로 <code>data/</code>에 저장해 두고 화면을 만들 때만 읽습니다.</p>
-<table class="data"><thead><tr><th>쓴 GenRank.com API v2 경로</th><th>무엇에 썼나</th></tr></thead><tbody>
-<tr><td><code>GET /api/v2/runs?language=ko</code></td><td>최신 완료 측정 주 확인</td></tr>
-<tr><td><code>GET /api/v2/categories/products-health-hearing</code></td><td>카테고리 정보(브랜드 {D["brands_total"]}개·질문 {n_q}개)</td></tr>
-<tr><td><code>GET /api/v2/categories/products-health-hearing/rankings</code></td><td>순위 40위까지·지난주 순위</td></tr>
-<tr><td><code>GET /api/v2/categories/products-health-hearing/history</code></td><td>10주 순위·방법론 버전</td></tr>
-<tr><td><code>GET /api/v2/categories/products-health-hearing/questions</code></td><td>질문 {n_q}개</td></tr>
-<tr><td><code>GET /api/v2/categories/products-health-hearing/matrix</code></td><td>AI별 언급 수(최근 4주 96번 답)</td></tr>
-<tr><td><code>GET /api/v2/questions/results?slugs=…</code></td><td>질문 4개의 답 {n_ok}편 원문·인용·개체</td></tr>
+<table class="data"><thead><tr><th>쓴 GenRank.com API v2 경로 (전부 https://www.genrank.com/api/v2)</th><th>무엇에 썼나</th></tr></thead><tbody>
+<tr><td><code>GET https://www.genrank.com/api/v2/runs?language=ko&amp;weeks=8</code></td><td>최신 완료 측정 주 확인</td></tr>
+<tr><td><code>GET https://www.genrank.com/api/v2/categories/products-health-hearing</code></td><td>카테고리 정보(브랜드 {D["brands_total"]}개·질문 {n_q}개)</td></tr>
+<tr><td><code>GET https://www.genrank.com/api/v2/categories/products-health-hearing/rankings?limit=100</code></td><td>순위 40위까지·지난주 순위</td></tr>
+<tr><td><code>GET https://www.genrank.com/api/v2/categories/products-health-hearing/history?weeks=10&amp;top=20</code></td><td>10주 순위·방법론 버전</td></tr>
+<tr><td><code>GET https://www.genrank.com/api/v2/categories/products-health-hearing/questions?limit=20</code></td><td>질문 {n_q}개</td></tr>
+<tr><td><code>GET https://www.genrank.com/api/v2/categories/products-health-hearing/matrix?limit=20</code></td><td>AI별 언급 수(최근 4주 96번 답)</td></tr>
+<tr><td><code>GET https://www.genrank.com/api/v2/questions/results?slugs=health-hearing-best-general,health-hearing-best-general-2,health-hearing-best-general-3,health-hearing-transactional-general</code></td><td>질문 4개의 답 {n_ok}편 원문·인용·개체</td></tr>
 </tbody></table>
+<p class="micro">모든 호출은 <code>scripts/fetch.py</code>의 <code>genrank()</code> 하나를 거쳐 <code>Authorization: Bearer &lt;환경변수 GENRANK_API_KEY&gt;</code>로 요청하고 2.2초 간격으로 부릅니다. 받은 응답은 <code>data/snapshot.json</code>·<code>data/answers.json</code>·<code>data/discovery.json</code>에 그대로 저장합니다.</p>
 <p class="micro">‘청력검사’ {foaf}편(25회) · Hz·kHz {hz_ans}편 · dB {db_ans}편 · 보조금·지원금 {subs}편 · ‘117만/131만’ {amt}편 · ‘만 원’ 가격 {price}편 — 모두 저장한 답 원문(<code>data/answers.json</code>)에서 <code>scripts/fetch.py</code>가 정규식으로 센 값이고 <code>data/discovery.json</code>에 그대로 남아 있습니다. 뜻을 바꾸지 않기 위해 원문은 질문 페이지에서 전문을 보여 줍니다.</p>
 
 <h3>고음 한계를 GenRank.com 데이터와 엮는 방법 — 맞춤 상담 카드</h3>
@@ -1226,7 +1256,7 @@ about_body = f"""<main class="site"><div class="wrap narrow">
 
 <h2>3. 키와 갱신</h2>
 <p>GenRank.com API 키는 빌드 환경변수 <code>GENRANK_API_KEY</code>(사용자 vault)에서만 읽으며 저장소·화면·<code>dist/</code> 어디에도 없습니다. <code>scripts/fetch.py</code>가 주 1회(일요일 00:00 KST 시작) 새 측정 주를 확인해 바뀐 주에만 다시 받고, <code>scripts/build.py</code>가 정적 HTML과 공유 그림을 다시 만듭니다. GitHub Actions(<code>.github/workflows/refresh.yml</code>)도 같은 순서로 매일 확인합니다.</p>
-<p>응답이 없거나 느리거나 빈 경우: 화면의 ‘저장된 스냅샷 다시 읽기’가 불러오는 중 → 4초 넘으면 느림 → 실패(지난 스냅샷을 보여 준다는 안내) 순으로 알립니다. 답이 비어 있는 주는 ‘이번 주에는 저장된 답이 비어 있습니다’로 알립니다. 주소에 <code>?state=error</code>, <code>?state=slow</code>, <code>?state=empty</code>를 붙여 그 화면을 볼 수 있습니다.</p>
+<p>응답이 없거나 느리거나 빈 경우: 화면의 ‘저장된 스냅샷 다시 읽기’가 불러오는 중 → 4초 넘으면 느림 → 실패(지난 스냅샷을 보여 준다는 안내) 순으로 알립니다. 답이 비어 있는 주는 ‘이번 주에는 저장된 답이 비어 있습니다’로 알립니다. 주소에 <code>?state=error</code>, <code>?state=slow</code>, <code>?state=empty</code>를 붙여 그 화면을 볼 수 있습니다. 상태는 화면 맨 위 띠(<code>#state-banner</code>)와 상태 줄(<code>#data-status</code>)에 동시에 뜨고, 문구는 <code>static/app.js</code>의 <code>loadData()</code>·<code>setBanner()</code> 한 곳에서 정합니다. 소리를 낼 수 없는 브라우저(Web Audio 없음)에는 “이 브라우저에서는 소리를 낼 수 없습니다…”를 보여 주고 <a href="../index.html#quick">소리 없이 바로 보기</a>로 같은 상담 카드를 쓸 수 있습니다.</p>
 
 <h2>4. 데이터 해석 주의</h2>
 <p>순위와 점수는 제품의 품질·판매량이 아니라 AI 답변에 이름이 나온 정도입니다. 점수(score)는 한 카테고리·한 주 안에서만 비교할 수 있는 값입니다. 이 사이트의 계산(편수 세기·참고 구간)은 GenRank.com의 발표가 아닙니다. GenRank.com 이용약관 3조에 따라 출처 “출처: GenRank.com”을 밝혀 쓰며, 원자료를 다시 파는 서비스가 아닙니다.</p>
